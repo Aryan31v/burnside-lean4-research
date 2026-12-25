@@ -1,0 +1,247 @@
+=== TEST 630 ===
+Timestamp (UTC): 2026-12-25T10:32:40.543936+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 1.3891
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4R24.olean Exp4R24.lean
+Hypothesis / Goal: Compile Exp4R24.lean (Restricted Burnside Theorem R_2_4_order_le_4096!)
+
+--- STDOUT ---
+Exp4R24.lean:187:59: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  quotMk ⋯ (comm (comm cb' b) a)
+in the target expression
+  π (comm (comm cb' b) a) * π (comm cb' c') = π (comm (comm cb b) a) * π (comm cb c)
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+N : Subgrp G := lcs G 5
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+c : G := comm b a
+ca : G := comm c a
+cb : G := comm c b
+c' : G := comm a b
+cb' : G := comm c' b
+hc_lcs1 : (lcs G 1).carrier c
+hca_lcs2 : (lcs G 2).carrier ca
+hcb_lcs2 : (lcs G 2).carrier cb
+hcaab_lcs4 : (lcs G 4).carrier (comm (comm ca a) b)
+hcca_lcs4 : (lcs G 4).carrier (comm ca c)
+hcbba_lcs4 : (lcs G 4).carrier (comm (comm cb b) a)
+hcbab_lcs4 : (lcs G 4).carrier (comm (comm cb a) b)
+hccb_lcs4 : (lcs G 4).carrier (comm cb c)
+hswap :
+  have c := comm a b;
+  have ca := comm c b;
+  quotMk ⋯ (comm (comm ca a) b) = quotMk ⋯ (comm (comm ca b) a) * quotMk ⋯ (comm ca c)
+h1 : quotMk ⋯ c' = (quotMk ⋯ c)⁻¹
+h2 : quotMk ⋯ (comm c' b) = (quotMk ⋯ (comm c b))⁻¹
+h3a : quotMk ⋯ (comm cb' a) = (quotMk ⋯ (comm cb a))⁻¹
+h4ab : quotMk ⋯ (comm (comm cb' a) b) = (quotMk ⋯ (comm (comm cb a) b))⁻¹
+h3b : quotMk ⋯ (comm cb' b) = (quotMk ⋯ (comm cb b))⁻¹
+h4ba : quotMk ⋯ (comm (comm cb' b) a) = (quotMk ⋯ (comm (comm cb b) a))⁻¹
+hccb'_eq : π (comm cb' c') = π (comm cb c)
+hl : quotMk ⋯ (comm (comm cb' a) b) = quotMk ⋯ (comm (comm cb a) b)
+hr1 : quotMk ⋯ (comm (comm cb' b) a) = quotMk ⋯ (comm (comm cb b) a)
+⊢ π (comm (comm cb' b) a) * π (comm cb' c') = π (comm (comm cb b) a) * π (comm cb c)
+Exp4R24.lean:196:20: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  π (comm (comm ca a) b) * π (comm ca c)
+in the target expression
+  π (comm (comm cb a) b) = π (comm (comm cb b) a) * (π (comm (comm ca a) b) * π (comm (comm cb a) b))
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+N : Subgrp G := lcs G 5
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+c : G := comm b a
+ca : G := comm c a
+cb : G := comm c b
+c' : G := comm a b
+cb' : G := comm c' b
+hc_lcs1 : (lcs G 1).carrier c
+hca_lcs2 : (lcs G 2).carrier ca
+hcb_lcs2 : (lcs G 2).carrier cb
+hcaab_lcs4 : (lcs G 4).carrier (comm (comm ca a) b)
+hcca_lcs4 : (lcs G 4).carrier (comm ca c)
+hcbba_lcs4 : (lcs G 4).carrier (comm (comm cb b) a)
+hcbab_lcs4 : (lcs G 4).carrier (comm (comm cb a) b)
+hccb_lcs4 : (lcs G 4).carrier (comm cb c)
+hswap :
+  have c := comm a b;
+  have ca := comm c b;
+  quotMk ⋯ (comm (comm ca a) b) = quotMk ⋯ (comm (comm ca b) a) * quotMk ⋯ (comm ca c)
+h1 : quotMk ⋯ c' = (quotMk ⋯ c)⁻¹
+h2 : quotMk ⋯ (comm c' b) = (quotMk ⋯ (comm c b))⁻¹
+h3a : quotMk ⋯ (comm cb' a) = (quotMk ⋯ (comm cb a))⁻¹
+h4ab : quotMk ⋯ (comm (comm cb' a) b) = (quotMk ⋯ (comm (comm cb a) b))⁻¹
+h3b : quotMk ⋯ (comm cb' b) = (quotMk ⋯ (comm cb b))⁻¹
+h4ba : quotMk ⋯ (comm (comm cb' b) a) = (quotMk ⋯ (comm (comm cb b) a))⁻¹
+hccb'_eq : π (comm cb' c') = π (comm cb c)
+hrel : π (comm (comm cb a) b) = π (comm (comm cb b) a) * π (comm cb c)
+hcbab_eq : π (comm (comm cb a) b) = π (comm ca c)
+hccb_eq : π (comm cb c) = π (comm (comm ca a) b) * π (comm ca c)
+⊢ π (comm (comm cb a) b) = π (comm (comm cb b) a) * (π (comm (comm ca a) b) * π (comm (comm cb a) b))
+Exp4R24.lean:231:21: error: Tactic `rcases` failed: `ih : (lcs G (k + 1)).carrier ((evalGenList4 A ws)⁻¹ * x) →
+  ∃ wb, π (evalGenList4 B wb) = π (evalGenList4 A ws)` is not an inductive datatype
+Exp4R24.lean:275:48: warning: Variable name `hMN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hMN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exp4R24.lean:344:21: error: Tactic `rcases` failed: `[comm a b].append [comm b a, comm b b]` is not a free variable
+Exp4R24.lean:370:21: error: Tactic `rcases` failed: `[comm ca b].append [comm cb a, comm cb b]` is not a free variable
+Exp4R24.lean:395:21: error: Tactic `rcases` failed: `[comm caa b].append
+  ([comm cab a, comm cab b] ++ [comm cbb a, comm cbb b])` is not a free variable
+Exp4R24.lean:343:25: warning: This simp argument is unused:
+  List.mem_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.flatMap_cons, List.flatMap_nil, List.map_cons, List.map_nil, List.append_nil,
+    List.not_mem_nil, or_false] at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4R24.lean:343:40: warning: This simp argument is unused:
+  List.not_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.flatMap_cons, List.flatMap_nil, List.map_cons, List.map_nil, List.append_nil, List.mem_cons,
+    or_false] at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4R24.lean:343:58: warning: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.flatMap_cons, List.flatMap_nil, List.map_cons, List.map_nil, List.append_nil, List.mem_cons,
+    List.not_mem_nil] at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4R24.lean:369:25: warning: This simp argument is unused:
+  List.mem_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.flatMap_cons, List.flatMap_nil, List.map_cons, List.map_nil, List.append_nil,
+    List.not_mem_nil, or_false] at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4R24.lean:369:40: warning: This simp argument is unused:
+  List.not_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.flatMap_cons, List.flatMap_nil, List.map_cons, List.map_nil, List.append_nil, List.mem_cons,
+    or_false] at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4R24.lean:369:58: warning: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.flatMap_cons, List.flatMap_nil, List.map_cons, List.map_nil, List.append_nil, List.mem_cons,
+    List.not_mem_nil] at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4R24.lean:394:25: warning: This simp argument is unused:
+  List.mem_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.flatMap_cons, List.flatMap_nil, List.map_cons, List.map_nil, List.append_nil,
+    List.not_mem_nil, or_false] at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4R24.lean:394:40: warning: This simp argument is unused:
+  List.not_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.flatMap_cons, List.flatMap_nil, List.map_cons, List.map_nil, List.append_nil, List.mem_cons,
+    or_false] at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4R24.lean:394:58: warning: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.flatMap_cons, List.flatMap_nil, List.map_cons, List.map_nil, List.append_nil, List.mem_cons,
+    List.not_mem_nil] at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4R24.lean:453:23: error: Tactic `cases` failed with a nested error:
+Dependent elimination failed: Failed to solve equation
+  inst✝.toMul.1 (comm (comm (comm (comm b a) a) a) b * a * (comm (comm (comm (comm b a) a) a) b)⁻¹) a⁻¹ =
+    (List.flatMap (fun a_1 => List.map (fun g => comm a_1 g) [a, b])
+          [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)]).get
+      i
+at case `List.Mem.head`
+Exp4R24.lean:452:25: warning: This simp argument is unused:
+  List.mem_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.flatMap_cons, List.flatMap_nil, List.map_cons, List.map_nil, List.append_nil,
+    List.not_mem_nil, or_false] at hmem
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4R24.lean:452:40: warning: This simp argument is unused:
+  List.not_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.flatMap_cons, List.flatMap_nil, List.map_cons, List.map_nil, List.append_nil, List.mem_cons,
+    or_false] at hmem
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4R24.lean:452:58: warning: This simp argument is unused:
+  or_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.flatMap_cons, List.flatMap_nil, List.map_cons, List.map_nil, List.append_nil, List.mem_cons,
+    List.not_mem_nil] at hmem
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4R24.lean:497:2: error: Expected type must not contain free variables
+  4 ^ [a, b].length * 2 ^ [comm b a].length * 2 ^ [comm (comm b a) a, comm (comm b a) b].length *
+        2 ^ [comm (comm (comm b a) a) a, comm (comm (comm b a) a) b, comm (comm (comm b a) b) b].length *
+      2 ^ [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)].length =
+    4096
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:520:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  quotMk ⋯ g
+in the target expression
+  Quotient.mk (cosetSetoid (lcs G k)) g ∈ List.map (quotMk ⋯) C5
+
+case refine_2
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+hgen : ∀ (g : G), ∃ w, evalGenList4 [a, b] w = g
+k : Nat
+C5 : List G
+hlen : C5.length = 4096
+hcov : ∀ (g : G), ∃ r, r ∈ C5 ∧ (lcs G 5).carrier (r⁻¹ * g)
+hle : ∀ (x : G), (lcs G 5).carrier x → (lcs G k).carrier x
+q : QuotG (lcs G k) ⋯
+g r : G
+hr : r ∈ C5
+hmem : (lcs G 5).carrier (r⁻¹ * g)
+heq : quotMk ⋯ r = quotMk ⋯ g
+⊢ Quotient.mk (cosetSetoid (lcs G k)) g ∈ List.map (quotMk ⋯) C5
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    Quotient.mk (cosetSetoid (lcs G k)) g
+  has type
+    Quotient (cosetSetoid (lcs G k))
+  but is expected to have type
+    QuotG (lcs G k) ⋯
+  in the application
+    Quotient.mk (cosetSetoid (lcs G k)) g ∈ List.map (quotMk ⋯) C5
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

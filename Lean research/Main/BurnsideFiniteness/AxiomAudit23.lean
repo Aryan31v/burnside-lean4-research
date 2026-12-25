@@ -1,0 +1,9 @@
+import Exp4R24
+
+#print axioms BurnsideFiniteness.exp4_cbba_eq_caab_mod_lcs5
+#print axioms BurnsideFiniteness.exp4_2gen_lcs4_gen
+#print axioms BurnsideFiniteness.exp4_2gen_lcs5_eq_lcs6
+#print axioms BurnsideFiniteness.exp4_2gen_lcs_stabilizes
+#print axioms BurnsideFiniteness.exp4_2gen_lcs5_cover_4096
+#print axioms BurnsideFiniteness.R_2_4_order_le_4096
+#print axioms BurnsideFiniteness.B_2_4_finite_of_nilpotent

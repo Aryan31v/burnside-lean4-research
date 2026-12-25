@@ -1,0 +1,42 @@
+=== TEST 561 ===
+Timestamp (UTC): 2026-12-25T09:43:06.061167+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 1.4626
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/SanovCentral.olean SanovCentral.lean
+Hypothesis / Goal: Verify SanovCentral.lean (complete finiteness bound for m-gen nilpotent class-2 exp-4 groups) with zero sorry
+
+--- STDOUT ---
+SanovCentral.lean:108:20: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  gs.get j * evalExp4 gs ds
+in the target expression
+  gpow g ↑d * (gs[↑j] * evalExp4 gs ds) * comm gs[↑j] (gpow g ↑d) =
+    gpow g ↑d * (evalExp4 gs (incMod4 (↑j) ds) * c) * comm gs[↑j] (gpow g ↑d)
+
+G : Type u
+inst✝ : Class2Exp4Group G
+g : G
+gs : List G
+ih :
+  ∀ (ds : List (Fin 4)) (i : Fin gs.length),
+    ds.length = gs.length → ∃ c, inCenter c ∧ gs.get i * evalExp4 gs ds = evalExp4 gs (incMod4 (↑i) ds) * c
+d : Fin 4
+ds : List (Fin 4)
+hlen : (d :: ds).length = (g :: gs).length
+hlen' : ds.length = gs.length
+j : Fin gs.length
+c : G
+hc : inCenter c
+heq : gs.get j * evalExp4 gs ds = evalExp4 gs (incMod4 (↑j) ds) * c
+k : G := gpow (comm gs[↑j] (gpow g ↑d)) 1
+hne : (↑j + 1 == 0) = false
+hsub : ↑j + 1 - 1 = ↑j
+⊢ gpow g ↑d * (gs[↑j] * evalExp4 gs ds) * comm gs[↑j] (gpow g ↑d) =
+    gpow g ↑d * (evalExp4 gs (incMod4 (↑j) ds) * c) * comm gs[↑j] (gpow g ↑d)
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

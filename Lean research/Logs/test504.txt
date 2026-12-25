@@ -1,0 +1,17 @@
+=== TEST 504 ===
+Timestamp (UTC): 2026-12-25T09:28:36.229504+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.3396
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/Exp4.olean Exp4.lean
+Hypothesis / Goal: Verify Exp4.lean (Sanov exponent-4 identities, involution commutators, coset reduction) with zero sorry
+
+--- STDOUT ---
+Exp4.lean:198:20: error(lean.unknownIdentifier): Unknown constant `Nat.strong_induction_on`
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

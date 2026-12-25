@@ -1,0 +1,23 @@
+=== TEST 615 ===
+Timestamp (UTC): 2026-12-25T10:16:45.934309+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 2.7026
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Class5Rels.olean Exp4Class5Rels.lean
+Hypothesis / Goal: Compile Exp4Class5Rels.lean: exact weight-5 relations R1 (caaa≡cabb) and R4 (cbbb≡cbaa) mod γ_6
+
+--- STDOUT ---
+Exp4Class5Rels.lean:426:10: error: invalid `▸` notation, expected result type of cast is 
+  quotMk ⋯ (comm (comm ca b) b) * quotMk ⋯ (comm m2 b) = quotMk hN (comm (comm ca b) b)
+however, the equality 
+  hm2b1
+of type 
+  π (comm m2 b) = 1
+does not contain the expected result type on either the left or the right hand side
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

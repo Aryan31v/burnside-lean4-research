@@ -1,0 +1,18 @@
+=== TEST 10 ===
+Timestamp (UTC): 2026-12-25T08:56:26.549729+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.0736
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: python3 run_test.py --group B25_trunc_L1 --mode hlt --max-cosets 1500
+Hypothesis / Goal: Probe B25_trunc_L1 (<a,b | a^5=b^5=1>) with HLT up to 1500 cosets
+
+--- STDOUT ---
+group=B25_trunc_L1 policy=hlt_wc-1.0_wu0.0_eps0.0_s0 converged=False index=None live=1500 total_def=1500 max_live=1500 coinc=0 steps=5 time=0.0065s relators=4 subgens=0
+notes=Exceeded max_cosets during HLT scan
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

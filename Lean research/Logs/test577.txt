@@ -1,0 +1,17 @@
+=== TEST 577 ===
+Timestamp (UTC): 2026-12-25T09:51:24.480464+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.9271
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovCosetPush.olean SanovCosetPush.lean
+Hypothesis / Goal: Compile SanovCosetPush.lean cleanly
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 10: zero sorry, zero native_decide.

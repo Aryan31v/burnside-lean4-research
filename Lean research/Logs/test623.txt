@@ -1,0 +1,52 @@
+=== TEST 623 ===
+Timestamp (UTC): 2026-12-25T10:21:54.440131+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.6485
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Class5R2R3.olean Exp4Class5R2R3.lean
+Hypothesis / Goal: Compile Exp4Class5R2R3.lean (R2, R3, and combined weight-5 identities)
+
+--- STDOUT ---
+Exp4Class5R2R3.lean:126:43: error: Application type mismatch: The argument
+  trivial
+has type
+  True
+but is expected to have type
+  (lcs ?m.400 j).carrier ?m.404
+in the application
+  lcs_le_of_le (Nat.zero_le j) trivial
+Exp4Class5R2R3.lean:171:19: error: Application type mismatch: The argument
+  comm (comm (comm ca' a) a)
+has type
+  G → G
+but is expected to have type
+  G
+in the application
+  π (comm (comm (comm ca' a) a))
+Exp4Class5R2R3.lean:182:16: error: Application type mismatch: The argument
+  comm (comm (comm ca' a) a)
+has type
+  G → G
+but is expected to have type
+  G
+in the application
+  π (comm (comm (comm ca' a) a))
+Exp4Class5R2R3.lean:216:4: error: Type mismatch
+  Eq.symm h
+has type
+  π (comm caa b) * π (comm cab a) * π (comm cab b) = 1
+but is expected to have type
+  π (comm caa b) * (π (comm cab a) * π (comm cab b)) = 1
+Exp4Class5R2R3.lean:281:52: error: Type mismatch
+  h3b
+has type
+  quotMk ⋯ (comm cb' c') = (quotMk ⋯ (comm cb c'))⁻¹
+but is expected to have type
+  quotMk ⋯ (comm cb' c') = (quotMk ⋯ (comm cb c'))⁻¹
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

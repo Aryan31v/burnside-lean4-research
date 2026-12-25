@@ -1,0 +1,12 @@
+import Exp4Class6
+
+#print axioms BurnsideFiniteness.exp4_involution_comm_sq_eq_one
+#print axioms BurnsideFiniteness.exp4_caa_sq_eq_one_mod_lcs6
+#print axioms BurnsideFiniteness.exp4_caa_sq_eq_caaaa_mod_lcs6
+#print axioms BurnsideFiniteness.exp4_caaaa_eq_one_mod_lcs6
+#print axioms BurnsideFiniteness.exp4_cca_a_eq_one_mod_lcs6
+#print axioms BurnsideFiniteness.exp4_ccb_b_eq_one_mod_lcs6
+#print axioms BurnsideFiniteness.exp4_cab_sq_eq_one_mod_lcs6
+#print axioms BurnsideFiniteness.exp4_cca_b_eq_one_mod_lcs6
+#print axioms BurnsideFiniteness.exp4_caab_b_eq_one_mod_lcs6
+#print axioms BurnsideFiniteness.exp4_caab_a_eq_one_mod_lcs6

@@ -1,0 +1,6 @@
+import Exp4Class4
+
+#print axioms BurnsideFiniteness.exp4_comm_sq_eq_triple_abstract
+#print axioms BurnsideFiniteness.exp4_comm_sq_eq_triple_mod_lcs5
+#print axioms BurnsideFiniteness.exp4_ca_sq_eq_caaa_mod_lcs5
+#print axioms BurnsideFiniteness.exp4_cb_sq_eq_cbbb_mod_lcs5

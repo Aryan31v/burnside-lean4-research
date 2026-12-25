@@ -1,0 +1,19 @@
+=== TEST 207 ===
+Timestamp (UTC): 2026-12-25T09:09:47.259453+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0024
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group B25_nilp_class3_collapse_c --mode felsch --max-cosets 500 --expected-index 25 --export-lean /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/Cert_B25_nilp_class3_collapse_c.lean
+Hypothesis / Goal: Export real Todd-Coxeter coset table certificate for B25_nilp_class3_collapse_c (order 25) to Lean 4
+
+--- STDOUT ---
+engine=rust group=B25_nilp_class3_collapse_c policy=felsch_wc-1_wu0 converged=true index=25 live=25 total_def=25 max_live=25 coinc=0 steps=25 time=0.000064s relators=5 subgens=0
+VERIFIED: index == 25
+exported_lean=/home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/Cert_B25_nilp_class3_collapse_c.lean
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Generates closed, deterministic, relator-checked Lean 4 table via tc_rust --export-lean.

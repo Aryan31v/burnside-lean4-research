@@ -1,0 +1,139 @@
+=== TEST 595 ===
+Timestamp (UTC): 2026-12-25T10:00:34.971960+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 2.1182
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovLCS.olean SanovLCS.lean
+Hypothesis / Goal: Compile SanovLCS.lean: commutator algebra, Hall-Witt identity, lower central series, factor cover step, sanov_lcs_nilpotent_finite
+
+--- STDOUT ---
+SanovLCS.lean:65:70: error: unsolved goals
+case calc.step
+G : Type u
+inst✝ : MyGroup G
+x y : G
+⊢ x⁻¹ * (y * x * y⁻¹ * x⁻¹) * x⁻¹⁻¹ = x⁻¹ * (y * x * y⁻¹ * x⁻¹) * x
+SanovLCS.lean:74:71: error: unsolved goals
+case calc.step
+G : Type u
+inst✝ : MyGroup G
+x y : G
+⊢ y⁻¹ * (y * x * y⁻¹ * x⁻¹) * y⁻¹⁻¹ = y⁻¹ * (y * x * y⁻¹ * x⁻¹) * y
+SanovLCS.lean:89:7: error: invalid 'calc' step, left-hand side is
+  a * (c * (a⁻¹ * b * a * b⁻¹) * c⁻¹ * (b * a⁻¹ * b⁻¹ * a)) * a⁻¹ : G
+but is expected to be
+  a * (c * (a⁻¹ * b * a * b⁻¹) * c⁻¹ * (b * (a⁻¹ * (b⁻¹ * a)))) * a⁻¹ : G
+SanovLCS.lean:93:4: error: invalid 'calc' step, right-hand side is
+  a * c * a⁻¹ * b * a * (b⁻¹ * c⁻¹ * a * b * c)⁻¹ : G
+but is expected to be
+  a * c * a⁻¹ * b * a * (c⁻¹ * (b⁻¹ * (a⁻¹ * (c * b)))) : G
+SanovLCS.lean:108:9: error: invalid 'calc' step, left-hand side is
+  x * (z * (x⁻¹ * y * x * y⁻¹) * z⁻¹ * (y * x⁻¹ * y⁻¹ * x)) * x⁻¹ : G
+but is expected to be
+  x * (z * (x⁻¹ * y * x * y⁻¹) * z⁻¹ * (y * (x⁻¹ * (y⁻¹ * x)))) * x⁻¹ : G
+SanovLCS.lean:111:6: error: invalid 'calc' step, right-hand side is
+  x * z * x⁻¹ * y * x * (z⁻¹ * x⁻¹ * z * y⁻¹ * z⁻¹) : G
+but is expected to be
+  x * z * x⁻¹ * y * x * (z⁻¹ * (x⁻¹ * (z * (y⁻¹ * z⁻¹)))) : G
+SanovLCS.lean:111:63: error: unsolved goals
+G : Type u
+inst✝ : MyGroup G
+x y z : G
+u : G := x * z * x⁻¹ * y * x
+v : G := y * x * y⁻¹ * z * y
+w : G := z * y * z⁻¹ * x * z
+⊢ x * (z * (x⁻¹ * (y * (x * (y⁻¹ * (z⁻¹ * (y * (x⁻¹ * y⁻¹)))))))) =
+    x * (z * (x⁻¹ * (y * (x * (z⁻¹ * (x⁻¹ * (z * (y⁻¹ * z⁻¹))))))))
+SanovLCS.lean:115:9: error: invalid 'calc' step, left-hand side is
+  y * (x * (y⁻¹ * z * y * z⁻¹) * x⁻¹ * (z * y⁻¹ * z⁻¹ * y)) * y⁻¹ : G
+but is expected to be
+  y * (x * (y⁻¹ * z * y * z⁻¹) * x⁻¹ * (z * (y⁻¹ * (z⁻¹ * y)))) * y⁻¹ : G
+SanovLCS.lean:118:6: error: invalid 'calc' step, right-hand side is
+  y * x * y⁻¹ * z * y * (x⁻¹ * y⁻¹ * x * z⁻¹ * x⁻¹) : G
+but is expected to be
+  y * x * y⁻¹ * z * y * (x⁻¹ * (y⁻¹ * (x * (z⁻¹ * x⁻¹)))) : G
+SanovLCS.lean:118:63: error: unsolved goals
+G : Type u
+inst✝ : MyGroup G
+x y z : G
+u : G := x * z * x⁻¹ * y * x
+v : G := y * x * y⁻¹ * z * y
+w : G := z * y * z⁻¹ * x * z
+h1 : conj x (comm z (comm x⁻¹ y)) = u * w⁻¹
+⊢ y * (x * (y⁻¹ * (z * (y * (z⁻¹ * (x⁻¹ * (z * (y⁻¹ * z⁻¹)))))))) =
+    y * (x * (y⁻¹ * (z * (y * (x⁻¹ * (y⁻¹ * (x * (z⁻¹ * x⁻¹))))))))
+SanovLCS.lean:122:9: error: invalid 'calc' step, left-hand side is
+  z * (y * (z⁻¹ * x * z * x⁻¹) * y⁻¹ * (x * z⁻¹ * x⁻¹ * z)) * z⁻¹ : G
+but is expected to be
+  z * (y * (z⁻¹ * x * z * x⁻¹) * y⁻¹ * (x * (z⁻¹ * (x⁻¹ * z)))) * z⁻¹ : G
+SanovLCS.lean:125:6: error: invalid 'calc' step, right-hand side is
+  z * y * z⁻¹ * x * z * (y⁻¹ * z⁻¹ * y * x⁻¹ * y⁻¹) : G
+but is expected to be
+  z * y * z⁻¹ * x * z * (y⁻¹ * (z⁻¹ * (y * (x⁻¹ * y⁻¹)))) : G
+SanovLCS.lean:125:63: error: unsolved goals
+G : Type u
+inst✝ : MyGroup G
+x y z : G
+u : G := x * z * x⁻¹ * y * x
+v : G := y * x * y⁻¹ * z * y
+w : G := z * y * z⁻¹ * x * z
+h1 : conj x (comm z (comm x⁻¹ y)) = u * w⁻¹
+h2 : conj y (comm x (comm y⁻¹ z)) = v * u⁻¹
+⊢ z * (y * (z⁻¹ * (x * (z * (x⁻¹ * (y⁻¹ * (x * (z⁻¹ * x⁻¹)))))))) =
+    z * (y * (z⁻¹ * (x * (z * (y⁻¹ * (z⁻¹ * (y * (x⁻¹ * y⁻¹))))))))
+SanovLCS.lean:247:2: error: unsolved goals
+case refine_2.calc.step
+G : Type u
+inst✝ : Exp4Group G
+k : Nat
+x y : G
+hx : (lcs G k).carrier x
+hy : (lcs G k).carrier y
+⊢ y * x * (x⁻¹ * y⁻¹ * x * y) = y * (x * ((y * x)⁻¹ * (x * (y * (x⁻¹ * (y⁻¹ * (y * x)))))))
+SanovLCS.lean:332:78: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  π (gs[↑j] * evalExp4 gs ds)
+in the target expression
+  π (gpow g ↑d) * (π gs[↑j] * π (evalExp4 gs ds)) = π (gpow g ↑d) * π (evalExp4 gs (incMod4 (↑j) ds))
+
+G : Type u
+inst✝ : Exp4Group G
+k : Nat
+N : Subgrp G := lcs G (k + 1)
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+hmem_iff : ∀ (a b : G), N.carrier (a⁻¹ * b) ↔ π a = π b
+hcomm_π : ∀ {x y : G}, (lcs G k).carrier x → (lcs G k).carrier y → π x * π y = π y * π x
+hpow_π : ∀ (x : G) (n : Nat), π (gpow x n) = gpow (π x) n
+hcomm_pow_π : ∀ {x y : G} (n : Nat), (lcs G k).carrier x → (lcs G k).carrier y → π x * π (gpow y n) = π (gpow y n) * π x
+g : G
+gs : List G
+ih :
+  (∀ (g : G), g ∈ gs → (lcs G k).carrier g) →
+    ∀ (ds : List (Fin 4)) (i : Fin gs.length),
+      ds.length = gs.length → π (gs.get i * evalExp4 gs ds) = π (evalExp4 gs (incMod4 (↑i) ds))
+hgs : ∀ (g_1 : G), g_1 ∈ g :: gs → (lcs G k).carrier g_1
+d : Fin 4
+ds : List (Fin 4)
+hlen : (d :: ds).length = (g :: gs).length
+hg : (lcs G k).carrier g
+hgs' : ∀ (x : G), x ∈ gs → (lcs G k).carrier x
+hlen' : ds.length = gs.length
+j : Fin gs.length
+hsub : ↑j + 1 - 1 = ↑j
+hne : (↑j + 1 == 0) = false
+hih : π (gs[↑j] * evalExp4 gs ds) = π (evalExp4 gs (incMod4 (↑j) ds))
+hgj : (lcs G k).carrier gs[↑j]
+⊢ π (gpow g ↑d) * (π gs[↑j] * π (evalExp4 gs ds)) = π (gpow g ↑d) * π (evalExp4 gs (incMod4 (↑j) ds))
+SanovLCS.lean:359:31: error: Type mismatch
+  trivial
+has type
+  True
+but is expected to have type
+  (lcs G k).carrier x✝¹
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 14: Path B lower central series foundation.

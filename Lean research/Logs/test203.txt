@@ -1,0 +1,19 @@
+=== TEST 203 ===
+Timestamp (UTC): 2026-12-25T09:09:45.976700+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0021
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group C5xC5 --mode felsch --max-cosets 200 --expected-index 25 --export-lean /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/Cert_C5xC5.lean
+Hypothesis / Goal: Export real Todd-Coxeter coset table certificate for C5xC5 (order 25) to Lean 4
+
+--- STDOUT ---
+engine=rust group=C5xC5 policy=felsch_wc-1_wu0 converged=true index=25 live=25 total_def=25 max_live=25 coinc=0 steps=25 time=0.000038s relators=3 subgens=0
+VERIFIED: index == 25
+exported_lean=/home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/Cert_C5xC5.lean
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Generates closed, deterministic, relator-checked Lean 4 table via tc_rust --export-lean.

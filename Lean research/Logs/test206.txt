@@ -1,0 +1,17 @@
+=== TEST 206 ===
+Timestamp (UTC): 2026-12-25T09:09:46.649879+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.5142
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean Main/Cert_Heisenberg_F5.lean
+Hypothesis / Goal: Verify exported Lean 4 coset-table certificate Cert_Heisenberg_F5.lean (order 125) under Lean 4.37.0
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Checks row bounds, inverse-pair bijection, and every relator on every coset.

@@ -1,0 +1,18 @@
+=== TEST 455 ===
+Timestamp (UTC): 2026-12-25T09:20:33.579548+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.0057
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/kb_rust/target/release/kb_rust --group Heisenberg_F5 --order weighted --policy len_diff --max-rules 150 --max-rule-len 20 --max-steps 3000
+Hypothesis / Goal: KB sweep on Heisenberg_F5: order=weighted, policy=len_diff
+
+--- STDOUT ---
+engine=kb_rust group=Heisenberg_F5 order=weighted policy=len_diff converged=false active_rules=29 rules_created=60 pairs_processed=71 max_rule_len=19 time=0.002341s
+notes=Exceeded rule cap or max_rule_len
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

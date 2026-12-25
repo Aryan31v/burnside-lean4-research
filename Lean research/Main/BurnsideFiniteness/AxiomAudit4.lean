@@ -1,0 +1,22 @@
+/-
+  AxiomAudit4.lean - Machine-checks axioms for SanovAlternation.lean and SanovExtension.lean.
+-/
+import CoreGroup
+import Exp2
+import Exp4
+import SanovQuotient
+import SanovAlternation
+import SanovExtension
+
+#print axioms BurnsideFiniteness.sanov_involution_mul_cube
+#print axioms BurnsideFiniteness.sanov_involution_sandwich
+#print axioms BurnsideFiniteness.comm_of_involutions_is_involution
+#print axioms BurnsideFiniteness.comm_of_involutions_commutes_left
+#print axioms BurnsideFiniteness.comm_of_involutions_commutes_right
+#print axioms BurnsideFiniteness.sanov_sq_comm_is_central_involution
+#print axioms BurnsideFiniteness.sanov_double_comm_involutions_left
+#print axioms BurnsideFiniteness.sanov_double_comm_involutions_right
+#print axioms BurnsideFiniteness.finite_of_cosets_and_subgroup
+#print axioms BurnsideFiniteness.sanov_finite_of_sqSubgrp_finite
+#print axioms BurnsideFiniteness.exp4_abelian_finite_bound
+#print axioms BurnsideFiniteness.exp4_abelian_list_card

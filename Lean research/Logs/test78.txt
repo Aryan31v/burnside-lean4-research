@@ -1,0 +1,18 @@
+=== TEST 78 ===
+Timestamp (UTC): 2026-12-25T08:58:24.712083+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 2.5916
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /usr/bin/python3 run_test.py --group B25_trunc_L2 --mode felsch --max-cosets 500 --max-steps 500
+Hypothesis / Goal: B25_trunc_L2 probe: mode=felsch, max_cosets=500
+
+--- STDOUT ---
+group=B25_trunc_L2 policy=felsch_wc-1.0_wu0.0_eps0.0_s0 converged=False index=None live=500 total_def=500 max_live=500 coinc=0 steps=500 time=2.5249s relators=16 subgens=0
+notes=Exceeded max_cosets during Felsch definition
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Check whether finite-index collapse or growth occurs at word-length-2 fifth powers.

@@ -1,0 +1,74 @@
+=== TEST 602 ===
+Timestamp (UTC): 2026-12-25T10:02:48.720404+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.6748
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovLCSGen.olean SanovLCSGen.lean
+Hypothesis / Goal: Compile SanovLCSGen.lean: three-subgroup lemma, bilinearity mod gamma_{k+2}, finite gen of all LCS factors, sanov_exp4_fgen_nilpotent_finite
+
+--- STDOUT ---
+SanovLCSGen.lean:247:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  π (comm (A.get i) (evalGenList4 B wb))
+in the target expression
+  quotMk ⋯ (comm (A.get i) (evalGenList4 B wb)) * quotMk ⋯ (comm (evalGenList4 A ws) (evalGenList4 B wb)) =
+    quotMk ⋯ (evalGenList4 AB w1) * quotMk ⋯ (evalGenList4 AB w2)
+
+case cons
+G : Type u
+inst✝ : Exp4Group G
+k : Nat
+A B : List G
+hA : ∀ (a : G), a ∈ A → (lcs G k).carrier a
+wb : List (Fin B.length)
+AB : List G := List.flatMap (fun a => List.map (fun b => comm a b) B) A
+π : G → QuotG (lcs G (k + 2)) ⋯ := quotMk ⋯
+hmem_AB : ∀ (i : Fin A.length) (j : Fin B.length), ∃ idx, AB.get idx = comm (A.get i) (B.get j)
+hgen_lcs : ∀ (wa : List (Fin A.length)), (lcs G k).carrier (evalGenList4 A wa)
+hsingle :
+  ∀ (i : Fin A.length) (wb : List (Fin B.length)), ∃ w, π (comm (A.get i) (evalGenList4 B wb)) = π (evalGenList4 AB w)
+i : Fin A.length
+ws : List (Fin A.length)
+w1 : List (Fin AB.length)
+hw1 : π (comm (A.get i) (evalGenList4 B wb)) = π (evalGenList4 AB w1)
+w2 : List (Fin (List.flatMap (fun a => List.map (fun b => comm a b) B) A).length)
+hw2 :
+  quotMk ⋯ (comm (evalGenList4 A ws) (evalGenList4 B wb)) =
+    quotMk ⋯ (evalGenList4 (List.flatMap (fun a => List.map (fun b => comm a b) B) A) w2)
+⊢ quotMk ⋯ (comm (A.get i) (evalGenList4 B wb)) * quotMk ⋯ (comm (evalGenList4 A ws) (evalGenList4 B wb)) =
+    quotMk ⋯ (evalGenList4 AB w1) * quotMk ⋯ (evalGenList4 AB w2)
+SanovLCSGen.lean:292:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  π (comm n (evalGenList4 gens wg))
+in the target expression
+  quotMk ⋯ (comm (evalGenList4 A wa) (evalGenList4 gens wg)) * quotMk ⋯ (comm n (evalGenList4 gens wg)) =
+    quotMk ⋯ (comm (evalGenList4 A wa) (evalGenList4 gens wg))
+
+G : Type u
+inst✝ : Exp4Group G
+k : Nat
+gens A : List G
+hG_gen : ∀ (g : G), ∃ w, evalGenList4 gens w = g
+hA_gen : GenLCSMod k A
+AB : List G := List.flatMap (fun a => List.map (fun g => comm a g) gens) A
+π : G → QuotG (lcs G (k + 2)) ⋯ := quotMk ⋯
+hAB_mem : ∀ (z : G), z ∈ AB → (lcs G (k + 1)).carrier z
+x a g : G
+ha : (lcs G k).carrier a
+left✝ : (topSubgrp G).carrier g
+wa : List (Fin A.length)
+hwa : (lcs G (k + 1)).carrier ((evalGenList4 A wa)⁻¹ * a)
+wg : List (Fin gens.length)
+hwg : evalGenList4 gens wg = g
+hwa_lcs : (lcs G k).carrier (evalGenList4 A wa)
+ha_eq : a = evalGenList4 A wa * ((evalGenList4 A wa)⁻¹ * a)
+n : G := (evalGenList4 A wa)⁻¹ * a
+hn_mem : (lcs G (k + 1)).carrier n
+h1 : π (comm n (evalGenList4 gens wg)) = 1
+⊢ quotMk ⋯ (comm (evalGenList4 A wa) (evalGenList4 gens wg)) * quotMk ⋯ (comm n (evalGenList4 gens wg)) =
+    quotMk ⋯ (comm (evalGenList4 A wa) (evalGenList4 gens wg))
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 14: unfolded π and cleared hwa before induction.

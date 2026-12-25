@@ -1,0 +1,26 @@
+=== TEST 210 ===
+Timestamp (UTC): 2026-12-25T09:09:47.997613+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 5.9534
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean Main/Cert_B25_nilp_class3.lean
+Hypothesis / Goal: Verify exported Lean 4 coset-table certificate Cert_B25_nilp_class3.lean (order 3125) under Lean 4.37.0
+
+--- STDOUT ---
+Main/Cert_B25_nilp_class3.lean:7:4: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+Main/Cert_B25_nilp_class3.lean:3137:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'table', which is 'noncomputable'
+Main/Cert_B25_nilp_class3.lean:3140:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'step', which is 'noncomputable'
+Main/Cert_B25_nilp_class3.lean:3143:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'table', which is 'noncomputable'
+Main/Cert_B25_nilp_class3.lean:3146:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'step', which is 'noncomputable'
+Main/Cert_B25_nilp_class3.lean:3152:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'applyWord', which is 'noncomputable'
+Main/Cert_B25_nilp_class3.lean:3156:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'checkRelators', which is 'noncomputable'
+Main/Cert_B25_nilp_class3.lean:3158:42: error: Tactic `native_decide` failed. Error: failed to compile definition, consider marking it as 'noncomputable' because it depends on 'isValid', which is 'noncomputable'
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Checks row bounds, inverse-pair bijection, and every relator on every coset.

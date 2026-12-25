@@ -1,0 +1,23 @@
+=== TEST 578 ===
+Timestamp (UTC): 2026-12-25T09:51:25.544539+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2645
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit9.lean
+Hypothesis / Goal: Axiom audit of SanovCosetPush.lean: confirm zero sorryAx, zero native_decide, zero custom axioms
+
+--- STDOUT ---
+'BurnsideFiniteness.normInter' depends on axioms: [propext]
+'BurnsideFiniteness.sq_mem_normInter' depends on axioms: [propext]
+'BurnsideFiniteness.normInter_conj_mem_normInter' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_ext_normInter_finite' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.sanov_ext_C4_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.sanov_ext_C4_bound_eq_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.sanov_coset_rep_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 10 axiom audit.

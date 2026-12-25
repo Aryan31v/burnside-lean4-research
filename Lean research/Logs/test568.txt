@@ -1,0 +1,17 @@
+=== TEST 568 ===
+Timestamp (UTC): 2026-12-25T09:47:09.165582+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 1.4099
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovAltWords.olean SanovAltWords.lean
+Hypothesis / Goal: Compile SanovAltWords.lean cleanly with zero errors and zero sorry
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 9: zero sorry, zero native_decide.

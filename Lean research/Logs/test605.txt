@@ -1,0 +1,149 @@
+=== TEST 605 ===
+Timestamp (UTC): 2026-12-25T10:05:38.690123+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 2.4237
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Engel.olean Exp4Engel.lean
+Hypothesis / Goal: Compile Exp4Engel.lean: [x,y]^2 ∈ γ_3, universal exp-2 lower central factors (k≥1), sharpened 2^r cover, sharp |B(2,4)/γ_3| ≤ 32
+
+--- STDOUT ---
+Exp4Engel.lean:62:31: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hcx : comm y x * x = x * comm y x
+hcy : comm y x * y = y * comm y x
+c : G := comm y x
+hyx : y * x = x * y * c
+⊢ x * (x * (y * (y * comm y x))) = x * (x * (y * (y * c)))
+Exp4Engel.lean:74:35: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hcx : comm y x * x = x * comm y x
+hcy : comm y x * y = y * comm y x
+c : G := comm y x
+hyx : y * x = x * y * c
+hsq : x * y * (x * y) = x * x * y * y * c
+hcy2 : c * (y * y) = y * y * c
+hcx2 : c * (x * x) = x * x * c
+⊢ x * (y * (y * (comm y x * c))) = x * (y * (y * (c * c)))
+Exp4Engel.lean:108:24: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a⁻¹⁻¹
+in the target expression
+  (comm y x)⁻¹ = c⁻¹
+
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hcx : comm y x * x = x * comm y x
+hcy : comm y x * y = y * comm y x
+c : G := comm y x
+hyx : y * x = x * y * c
+hsq : x * y * (x * y) = x * x * y * y * c
+hcy2 : c * (y * y) = y * y * c
+hcx2 : c * (x * x) = x * x * c
+hy2x : y * y * x = x * (y * y) * (c * c)
+hy2x2 : y * y * (x * x) = x * x * (y * y) * (c * c * c * c)
+h4 : x * y * (x * y) * (x * y * (x * y)) = c * c
+hxy4 : x * y * (x * y) * (x * y * (x * y)) = 1
+hc2 : c * c = 1
+this : (comm y x)⁻¹ = comm x y
+⊢ (comm y x)⁻¹ = c⁻¹
+Exp4Engel.lean:186:28: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  π (u * u)
+in the target expression
+  π u * π u * (π v * π v) = 1 * 1
+
+G : Type u
+inst✝ : Exp4Group G
+x : G
+m : Nat
+hk : 1 ≤ m + 1
+N : Subgrp G := lcs G (m + 2)
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+u v : G
+hx' : SubgrpGen (fun z => ∃ a b, (lcs G m).carrier a ∧ (topSubgrp G).carrier b ∧ z = comm a b) u
+hy' : SubgrpGen (fun z => ∃ a b, (lcs G m).carrier a ∧ (topSubgrp G).carrier b ∧ z = comm a b) v
+ihx : π (u * u) = 1
+ihy : π (v * v) = 1
+hu : (lcs G (m + 1)).carrier u
+hv : (lcs G (m + 1)).carrier v
+hcomm : π u * π v = π v * π u
+⊢ π u * π u * (π v * π v) = 1 * 1
+Exp4Engel.lean:190:15: error: Application type mismatch: The argument
+  u
+has type
+  SubgrpGen (fun z => ∃ a b, (lcs G m).carrier a ∧ (topSubgrp G).carrier b ∧ z = comm a b) x✝
+of sort `Prop` but is expected to have type
+  G
+of sort `Type u` in the application
+  u⁻¹
+Exp4Engel.lean:190:23: error: Application type mismatch: The argument
+  u
+has type
+  SubgrpGen (fun z => ∃ a b, (lcs G m).carrier a ∧ (topSubgrp G).carrier b ∧ z = comm a b) x✝
+of sort `Prop` but is expected to have type
+  G
+of sort `Type u` in the application
+  u⁻¹
+Exp4Engel.lean:283:21: error: 'change' tactic failed, pattern
+  π g * (1 * π (evalExp2Gen gs ds)) = π g * π (evalExp2Gen gs ds)
+is not definitionally equal to target
+  π (g * (gpow g 0 * evalExp2Gen gs ds)) = π (gpow g ((0 + 1) % 2) * evalExp2Gen gs ds)
+Exp4Engel.lean:285:21: error: 'change' tactic failed, pattern
+  π g * (π g * π (evalExp2Gen gs ds)) = 1 * π (evalExp2Gen gs ds)
+is not definitionally equal to target
+  π (g * (gpow g 1 * evalExp2Gen gs ds)) = π (gpow g ((1 + 1) % 2) * evalExp2Gen gs ds)
+Exp4Engel.lean:302:47: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  π (gs[↑j] * evalExp2Gen gs ds)
+in the target expression
+  π (gpow g ↑d) * (π gs[↑j] * π (evalExp2Gen gs ds)) = π (gpow g ↑d) * π (evalExp2Gen gs (incMod2 (↑j) ds))
+
+case cons.cons.succ
+G : Type u
+inst✝ : Exp4Group G
+k : Nat
+hk : 1 ≤ k
+gens : List G
+hgs✝ : ∀ (g : G), g ∈ gens → (lcs G k).carrier g
+hgen : ∀ (x : G), (lcs G k).carrier x → ∃ w, (lcs G (k + 1)).carrier ((evalGenList4 gens w)⁻¹ * x)
+N : Subgrp G := lcs G (k + 1)
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+hsq1 : ∀ (x : G), (lcs G k).carrier x → π x * π x = 1
+hcomm_π : ∀ (x y : G), (lcs G k).carrier x → (lcs G k).carrier y → π x * π y = π y * π x
+g : G
+gs : List G
+ih :
+  (∀ (g : G), g ∈ gs → (lcs G k).carrier g) →
+    ∀ (ds : List (Fin 2)) (i : Fin gs.length),
+      ds.length = gs.length → π (gs.get i * evalExp2Gen gs ds) = π (evalExp2Gen gs (incMod2 (↑i) ds))
+hgs : ∀ (g_1 : G), g_1 ∈ g :: gs → (lcs G k).carrier g_1
+d : Fin 2
+ds : List (Fin 2)
+hlen : (d :: ds).length = (g :: gs).length
+hg : (lcs G k).carrier g
+hgs' : ∀ (z : G), z ∈ gs → (lcs G k).carrier z
+hlen' : ds.length = gs.length
+j : Fin gs.length
+hsub : ↑j + 1 - 1 = ↑j
+hne : (↑j + 1 == 0) = false
+hih : π (gs[↑j] * evalExp2Gen gs ds) = π (evalExp2Gen gs (incMod2 (↑j) ds))
+hgj : (lcs G k).carrier gs[↑j]
+hcomm_d : π gs[↑j] * π (gpow g ↑d) = π (gpow g ↑d) * π gs[↑j]
+⊢ π (gpow g ↑d) * (π gs[↑j] * π (evalExp2Gen gs ds)) = π (gpow g ↑d) * π (evalExp2Gen gs (incMod2 (↑j) ds))
+Exp4Engel.lean:341:4: error: Type mismatch
+  Class2Exp4Group.comm_central
+has type
+  ∀ (x y z : ?m.34), @comm ?m.34 (@Exp4Group.toMyGroup ?m.34 Class2Exp4Group.toExp4Group) x y * z = z * comm x y
+but is expected to have type
+  ∀ (x y z : G), @comm G (@Exp4Group.toMyGroup G inst✝¹) x y * z = z * comm x y
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 15: universal exponent-4 Lie ring theorem.

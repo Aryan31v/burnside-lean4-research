@@ -1,0 +1,31 @@
+=== TEST 505 ===
+Timestamp (UTC): 2026-12-25T09:29:01.359577+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.7697
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/Exp2.olean Exp2.lean
+Hypothesis / Goal: Verify fixed Exp2.lean (exponent-2 abelian + B(m,2) finite bound <= 2^m) with zero sorry
+
+--- STDOUT ---
+Exp2.lean:134:19: error: unsolved goals
+case nil.cons
+G : Type u
+inst✝ : Exp2Group G
+g : G
+gs : List G
+ih : evalGenList gs [] = evalMask gs (List.replicate gs.length false)
+⊢ 1 = evalMask gs (List.replicate gs.length false)
+Exp2.lean:135:65: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [evalGenList, evalMask, List.replicate_succ, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

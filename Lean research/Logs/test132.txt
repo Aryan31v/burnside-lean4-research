@@ -1,0 +1,18 @@
+=== TEST 132 ===
+Timestamp (UTC): 2026-12-25T09:06:11.522215+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.0032
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group B25_nilp_class3 --mode hlt --max-cosets 5000 --max-steps 2000 --w-coset -1.0 --w-undef 0.0
+Hypothesis / Goal: Rust B25_nilp_class3 (5^5=3125) probe: mode=hlt, max_c=5000, wc=-1.0, wu=0.0
+
+--- STDOUT ---
+engine=rust group=B25_nilp_class3 policy=hlt_wc-1_wu0 converged=false index=None live=4416 total_def=5000 max_live=4416 coinc=584 steps=3 time=0.000675s relators=8 subgens=0
+notes=Exceeded max_cosets in HLT scan
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

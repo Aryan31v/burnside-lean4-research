@@ -1,0 +1,17 @@
+=== TEST 621 ===
+Timestamp (UTC): 2026-12-25T10:19:04.553921+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.8280
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Class5HW.olean Exp4Class5HW.lean
+Hypothesis / Goal: Compile Exp4Class5HW.lean after removing duplicate change line
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

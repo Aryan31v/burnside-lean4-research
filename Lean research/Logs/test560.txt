@@ -1,0 +1,28 @@
+=== TEST 560 ===
+Timestamp (UTC): 2026-12-25T09:42:41.521403+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2127
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean AxiomAudit4.lean
+Hypothesis / Goal: Audit axioms of SanovAlternation.lean and SanovExtension.lean (confirm zero sorryAx, zero native_decide)
+
+--- STDOUT ---
+'BurnsideFiniteness.sanov_involution_mul_cube' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_involution_sandwich' depends on axioms: [propext]
+'BurnsideFiniteness.comm_of_involutions_is_involution' depends on axioms: [propext]
+'BurnsideFiniteness.comm_of_involutions_commutes_left' depends on axioms: [propext]
+'BurnsideFiniteness.comm_of_involutions_commutes_right' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_sq_comm_is_central_involution' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_double_comm_involutions_left' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_double_comm_involutions_right' depends on axioms: [propext]
+'BurnsideFiniteness.finite_of_cosets_and_subgroup' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.sanov_finite_of_sqSubgrp_finite' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.exp4_abelian_finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp4_abelian_list_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

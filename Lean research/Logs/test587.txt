@@ -1,0 +1,55 @@
+=== TEST 587 ===
+Timestamp (UTC): 2026-12-25T09:56:36.419291+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.5382
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovIndex3.olean SanovIndex3.lean
+Hypothesis / Goal: Compile SanovIndex3.lean proving sanov_ext_index_le_3 ([H : normInter H a] <= 3 => |<H,a>| <= |H| + 15*|H|^2)
+
+--- STDOUT ---
+SanovIndex3.lean:154:71: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+a r1 r2 : G
+L : List G
+hl1 : (List.flatMap (fun h0 => List.map (fun h1 => h0 * a * h1) L) L).length = L.length * L.length
+hl2 :
+  (List.flatMap (fun h0 => List.flatMap (fun x1 => List.map (fun h2 => h0 * a * (x1 * a * h2)) L) [r1, r2]) L).length =
+    L.length * (2 * L.length)
+hl3 :
+  (List.flatMap
+        (fun h0 =>
+          List.flatMap
+            (fun x1 => List.flatMap (fun x2 => List.map (fun h3 => h0 * a * (x1 * a * (x2 * a * h3))) L) [r1, r2])
+            [r1, r2])
+        L).length =
+    L.length * (2 * (2 * L.length))
+hl4 :
+  (List.flatMap
+        (fun h0 =>
+          List.flatMap
+            (fun x1 =>
+              List.flatMap
+                (fun x2 =>
+                  List.flatMap (fun x3 => List.map (fun h4 => h0 * a * (x1 * a * (x2 * a * (x3 * a * h4)))) L) [r1, r2])
+                [r1, r2])
+            [r1, r2])
+        L).length =
+    L.length * (2 * (2 * (2 * L.length)))
+m : Nat
+⊢ m + m * m + m * (2 * m) + m * (2 * (2 * m)) + m * (2 * (2 * (2 * m))) =
+    m + m * m + m * (2 * m) + m * (4 * m) + m * (8 * m)
+SanovIndex3.lean:155:55: warning: This simp argument is unused:
+  Nat.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.one_mul, Nat.mul_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 13: fixed Nat arith and simp bounds.

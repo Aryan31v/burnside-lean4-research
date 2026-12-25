@@ -1,0 +1,17 @@
+=== TEST 558 ===
+Timestamp (UTC): 2026-12-25T09:42:40.536264+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2606
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/SanovAlternation.olean SanovAlternation.lean
+Hypothesis / Goal: Verify fixed SanovAlternation.lean (involution-commutators, double-comm vanishing, Sanov rewrites) with zero sorry
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

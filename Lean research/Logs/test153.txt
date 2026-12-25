@@ -1,0 +1,18 @@
+=== TEST 153 ===
+Timestamp (UTC): 2026-12-25T09:06:16.479087+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.4309
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group B25_nilp_class3 --mode felsch --max-cosets 15000 --max-steps 2000 --w-coset -1.0 --w-undef 1.0
+Hypothesis / Goal: Rust B25_nilp_class3 (5^5=3125) probe: mode=felsch, max_c=15000, wc=-1.0, wu=1.0
+
+--- STDOUT ---
+engine=rust group=B25_nilp_class3 policy=felsch_wc-1_wu1 converged=false index=None live=2001 total_def=2001 max_live=2001 coinc=0 steps=2000 time=0.429488s relators=8 subgens=0
+notes=Reached max_steps
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

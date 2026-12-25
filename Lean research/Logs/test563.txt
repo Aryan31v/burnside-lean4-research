@@ -1,0 +1,17 @@
+=== TEST 563 ===
+Timestamp (UTC): 2026-12-25T09:43:25.246388+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 1.4696
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/SanovCentral.olean SanovCentral.lean
+Hypothesis / Goal: Verify fixed SanovCentral.lean (m-gen nilpotent class-2 exp-4 finite cover bound) with zero sorry
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

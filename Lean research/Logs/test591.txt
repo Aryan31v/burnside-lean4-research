@@ -1,0 +1,94 @@
+=== TEST 591 ===
+Timestamp (UTC): 2026-12-25T09:58:13.802805+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.6014
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovNilpotent.olean SanovNilpotent.lean
+Hypothesis / Goal: Compile SanovNilpotent.lean: QuotG Exp4Group instance, finite_of_normal_and_quot, cover-chain finiteness theorem
+
+--- STDOUT ---
+SanovNilpotent.lean:37:32: warning: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SanovNilpotent.lean:64:78: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+N : Subgrp G
+hN : IsNormalSubgrp N
+x1 x2 y1 y2 : G
+hx : N.carrier (x1⁻¹ * x2)
+hy : N.carrier (y1⁻¹ * y2)
+⊢ y1⁻¹ * (x1⁻¹ * (x2 * y2)) = y1⁻¹ * (x1⁻¹ * (x2 * (y1 * (y1⁻¹ * y2))))
+SanovNilpotent.lean:76:30: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a⁻¹⁻¹
+in the target expression
+  x * y⁻¹ = x * (y⁻¹ * x) * x⁻¹
+
+G : Type u
+inst✝ : Exp4Group G
+N : Subgrp G
+hN : IsNormalSubgrp N
+x y : G
+hxy : N.carrier (x⁻¹ * y)
+⊢ x * y⁻¹ = x * (y⁻¹ * x) * x⁻¹
+SanovNilpotent.lean:119:19: error: unsolved goals
+case cons
+G : Type u
+inst✝ : Exp4Group G
+N : Subgrp G
+nElems : List G
+hn : ∀ (x : G), N.carrier x → x ∈ nElems
+r : G
+rs : List G
+ih :
+  (∀ (g : G), ∃ r, r ∈ rs ∧ N.carrier (r⁻¹ * g)) →
+    let L := List.flatMap (fun r => List.map (fun n => r * n) nElems) rs;
+    (List.flatMap (fun r => List.map (fun n => r * n) nElems) rs).length = rs.length * nElems.length
+hq : ∀ (g : G), ∃ r_1, r_1 ∈ r :: rs ∧ N.carrier (r_1⁻¹ * g)
+L : List G := List.flatMap (fun r => List.map (fun n => r * n) nElems) (r :: rs)
+⊢ ∀ (g : G), ∃ r, r ∈ rs ∧ N.carrier (r⁻¹ * g)
+SanovNilpotent.lean:151:37: error: Function expected at
+  IsFiniteSubgrp
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  K
+
+Hint: The identifier `IsFiniteSubgrp` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+SanovNilpotent.lean:174:10: error(lean.unknownIdentifier): Unknown identifier `allExp4Elems`
+SanovNilpotent.lean:174:29: error(lean.unknownIdentifier): Unknown identifier `allExp4Elems_length`
+SanovNilpotent.lean:176:27: error(lean.unknownIdentifier): Unknown identifier `evalExp4_mem_allExp4Elems`
+SanovNilpotent.lean:183:8: warning: declaration uses `sorry`
+SanovNilpotent.lean:183:8: error: (kernel) unknown constant 'BurnsideFiniteness.sanov_exp4_finite_of_cover_chain'
+SanovNilpotent.lean:194:4: error: Type mismatch: After simplification, term
+  this
+ has type
+  gpow x 4 = 1
+but is expected to have type
+  x * (x * (x * x)) = 1
+SanovNilpotent.lean:199:51: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+⊢ x * (y * (y * (x⁻¹ * (y * y)))) = x⁻¹ * (y * (y * (x * (y * y))))
+SanovNilpotent.lean:210:4: error: Type mismatch: After simplification, term
+  this
+ has type
+  gpow y 4 = 1
+but is expected to have type
+  y * (y * (y * y)) = 1
+SanovNilpotent.lean:215:51: error: invalid binder annotation, type is not a class instance
+  ?m.2
+
+Note: Use the command `set_option checkBinderAnnotations false` to disable the check
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 13: Wright 1961 nilpotent-chain route setup.

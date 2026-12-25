@@ -1,0 +1,18 @@
+=== TEST 20 ===
+Timestamp (UTC): 2026-12-25T08:56:48.475834+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0664
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /usr/bin/python3 run_test.py --group C5xC5 --mode felsch --w-coset -0.5 --w-undef 0.0 --expected-index 25
+Hypothesis / Goal: C5xC5 policy sweep: mode=felsch, w_coset=-0.5, w_undef=0.0
+
+--- STDOUT ---
+group=C5xC5 policy=felsch_wc-0.5_wu0.0_eps0.0_s0 converged=True index=25 live=25 total_def=25 max_live=25 coinc=0 steps=25 time=0.0016s relators=3 subgens=0
+VERIFIED: index == 25
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Measure total_def, max_live, and coincidences vs baseline.

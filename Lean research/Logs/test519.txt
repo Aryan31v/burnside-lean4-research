@@ -1,0 +1,17 @@
+=== TEST 519 ===
+Timestamp (UTC): 2026-12-25T09:30:59.872644+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.4538
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/SanovStep.olean SanovStep.lean
+Hypothesis / Goal: Verify SanovStep.lean (Sanov ⟨H, a⟩ subgroup extension with a^2 ∈ H) with zero sorry
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

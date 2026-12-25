@@ -1,0 +1,7 @@
+import Exp4Engel
+
+#print axioms BurnsideFiniteness.exp4_comm_sq_eq_one_of_central
+#print axioms BurnsideFiniteness.exp4_comm_sq_mem_lcs2
+#print axioms BurnsideFiniteness.exp4_lcs_sq_mem_next
+#print axioms BurnsideFiniteness.exp4_lcs_factor_cover_exp2
+#print axioms BurnsideFiniteness.exp4_class2_2gen_order_le_32

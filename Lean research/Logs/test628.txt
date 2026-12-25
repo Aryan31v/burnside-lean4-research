@@ -1,0 +1,17 @@
+=== TEST 628 ===
+Timestamp (UTC): 2026-12-25T10:26:36.065353+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.8410
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Class6.olean Exp4Class6.lean
+Hypothesis / Goal: Compile Exp4Class6.lean (all 4 generators of γ_6/γ_7 = 1 mod γ_7!)
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

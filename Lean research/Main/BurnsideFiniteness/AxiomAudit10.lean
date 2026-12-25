@@ -1,0 +1,9 @@
+import SanovCosetCollapse
+
+#print axioms BurnsideFiniteness.sanov_ainv_mul_a_eq_sq_conj
+#print axioms BurnsideFiniteness.sanov_conj_ainv_eq_sq_conj
+#print axioms BurnsideFiniteness.sanov_conj_ainv_eq_conj_of_central_sq
+#print axioms BurnsideFiniteness.sanov_same_left_coset_collapse
+#print axioms BurnsideFiniteness.sanov_same_left_coset_collapse_pos
+#print axioms BurnsideFiniteness.sanov_evalAlt_left_coset_collapse
+#print axioms BurnsideFiniteness.sanov_reduce_to_coset_reduced

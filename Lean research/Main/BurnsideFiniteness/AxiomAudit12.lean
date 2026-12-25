@@ -1,0 +1,5 @@
+import SanovIndex3
+
+#print axioms BurnsideFiniteness.sanov_index3_normal_form
+#print axioms BurnsideFiniteness.index3Cover_length
+#print axioms BurnsideFiniteness.sanov_ext_index_le_3

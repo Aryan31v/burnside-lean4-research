@@ -1,0 +1,18 @@
+=== TEST 127 ===
+Timestamp (UTC): 2026-12-25T09:06:10.885927+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0109
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group B25_nilp_class3_collapse_c --mode hlt --w-coset 0.5 --w-undef 1.0 --max-cosets 5000 --expected-index 25
+Hypothesis / Goal: Rust collapse test B25_nilp_class3_collapse_c -> expected index 25: mode=hlt, wc=0.5, wu=1.0
+
+--- STDOUT ---
+engine=rust group=B25_nilp_class3_collapse_c policy=hlt_wc0.5_wu1 converged=true index=25 live=25 total_def=84 max_live=71 coinc=59 steps=2 time=0.000021s relators=5 subgens=0
+VERIFIED: index == 25
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

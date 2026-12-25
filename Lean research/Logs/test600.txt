@@ -1,0 +1,28 @@
+=== TEST 600 ===
+Timestamp (UTC): 2026-12-25T10:02:23.722053+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.5537
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovLCSGen.olean SanovLCSGen.lean
+Hypothesis / Goal: Compile SanovLCSGen.lean: three-subgroup lemma, bilinearity mod gamma_{k+2}, finite gen of all LCS factors, sanov_exp4_fgen_nilpotent_finite
+
+--- STDOUT ---
+SanovLCSGen.lean:200:19: error: typeclass instance problem is stuck
+  Exp4Group ?m.78
+
+Note: Lean will not try to resolve this typeclass instance problem because the type argument to `Exp4Group` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+SanovLCSGen.lean:256:19: error: typeclass instance problem is stuck
+  Exp4Group ?m.50
+
+Note: Lean will not try to resolve this typeclass instance problem because the type argument to `Exp4Group` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 14: fixed calc/assoc and three_subgroup_lemma.

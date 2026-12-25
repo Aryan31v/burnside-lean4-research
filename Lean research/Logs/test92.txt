@@ -1,0 +1,18 @@
+=== TEST 92 ===
+Timestamp (UTC): 2026-12-25T08:58:39.774700+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 1.4727
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /usr/bin/python3 run_test.py --group B25_nilp_class3 --mode felsch --max-cosets 5000 --max-steps 500 --w-coset 0.0 --w-undef 0.0
+Hypothesis / Goal: B25_nilp_class3 (5^5=3125) probe: mode=felsch, w_coset=0.0, w_undef=0.0
+
+--- STDOUT ---
+group=B25_nilp_class3 policy=felsch_wc0.0_wu0.0_eps0.0_s0 converged=False index=None live=501 total_def=501 max_live=501 coinc=0 steps=500 time=1.4084s relators=8 subgens=0
+notes=Reached max_steps=500
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Probe convergence / peak live cosets on 2-gen nilpotent class-3 exponent-5 quotient.

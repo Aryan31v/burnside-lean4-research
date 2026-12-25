@@ -1,0 +1,18 @@
+=== TEST 359 ===
+Timestamp (UTC): 2026-12-25T09:15:28.866349+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0060
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group B25_nilp_class3 --mode hlt --max-cosets 25000 --max-steps 3000 --w-coset -1.38 --w-undef 0.0 --expected-index 3125
+Hypothesis / Goal: B25_nilp_class3 (5^5=3125) HLT policy grid: wc=-1.38, wu=0.0
+
+--- STDOUT ---
+engine=rust group=B25_nilp_class3 policy=hlt_wc-1.38_wu0 converged=true index=3125 live=3125 total_def=9042 max_live=5492 coinc=5917 steps=4 time=0.003989s relators=8 subgens=0
+VERIFIED: index == 3125
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

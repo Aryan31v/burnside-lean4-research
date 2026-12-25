@@ -1,0 +1,18 @@
+=== TEST 57 ===
+Timestamp (UTC): 2026-12-25T08:58:21.177655+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0654
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /usr/bin/python3 run_test.py --group Heisenberg_F5 --mode hlt --max-cosets 2000 --w-coset -1.0 --w-undef 1.0 --epsilon 0.05 --seed 1 --expected-index 125
+Hypothesis / Goal: Heisenberg_F5 epsilon-greedy exploration: mode=hlt, eps=0.05, seed=1
+
+--- STDOUT ---
+group=Heisenberg_F5 policy=hlt_wc-1.0_wu1.0_eps0.05_s1 converged=True index=125 live=125 total_def=180 max_live=150 coinc=55 steps=3 time=0.0016s relators=4 subgens=0
+VERIFIED: index == 125
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Stochastic policy rollout for Todd-Coxeter coset definition ordering.

@@ -1,0 +1,6 @@
+import Exp4Class3
+
+#print axioms BurnsideFiniteness.exp4_comm_sq_eq_one_class3
+#print axioms BurnsideFiniteness.exp4_comm_sq_mem_lcs3
+#print axioms BurnsideFiniteness.lcs_comm_lcs_mem
+#print axioms BurnsideFiniteness.exp4_lcs_sq_mem_add2

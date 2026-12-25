@@ -1,0 +1,18 @@
+=== TEST 196 ===
+Timestamp (UTC): 2026-12-25T09:06:28.238513+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 1.0014
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group Heisenberg_F5 --mode felsch --w-coset 0.25 --w-undef -0.5 --max-cosets 5000 --expected-index 125
+Hypothesis / Goal: Rust Heisenberg_F5 fine sweep: mode=felsch, wc=0.25, wu=-0.5
+
+--- STDOUT ---
+engine=rust group=Heisenberg_F5 policy=felsch_wc0.25_wu-0.5 converged=false index=None live=5000 total_def=5000 max_live=5000 coinc=0 steps=5000 time=0.999716s relators=4 subgens=0
+notes=Exceeded max_cosets during define
+
+--- STDERR ---
+MISMATCH: expected index=125, got converged=false index=None
+
+--- NOTES ---
+See status and output above.

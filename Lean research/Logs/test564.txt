@@ -1,0 +1,21 @@
+=== TEST 564 ===
+Timestamp (UTC): 2026-12-25T09:43:26.807592+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2362
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean AxiomAudit5.lean
+Hypothesis / Goal: Audit axioms of SanovCentral.lean (confirm zero sorryAx, zero native_decide)
+
+--- STDOUT ---
+'BurnsideFiniteness.c2_mul_pow_swap' depends on axioms: [propext]
+'BurnsideFiniteness.c2_evalExp4_incMod4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.c2_word_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.c2_exp4_finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.c2_exp4_cover_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

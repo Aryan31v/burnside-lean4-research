@@ -1,0 +1,123 @@
+=== TEST 567 ===
+Timestamp (UTC): 2026-12-25T09:46:48.652373+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 1.4951
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovAltWords.olean SanovAltWords.lean
+Hypothesis / Goal: Compile SanovAltWords.lean with h0:=h2 tail recursion and clean rw in ext2
+
+--- STDOUT ---
+SanovAltWords.lean:335:57: error: Application type mismatch: The argument
+  hm
+has type
+  h = r0⁻¹ * r2 ∨ h ∈ rs''
+but is expected to have type
+  h ∈ r0⁻¹ * r2 :: rs''
+in the application
+  htail2 h hm
+SanovAltWords.lean:345:40: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a * ?b * ?c
+in the target expression
+  evalAlt a (h0 * (a * (h1 * (r0⁻¹ * (a * (a * (a * (r0⁻¹ * r2)))))))) rs'' =
+    evalAlt a (h0 * (a * (h1 * (a * (r0⁻¹ * (a * (a * (a * (r0⁻¹ * r2))))))))) rs''
+
+G : Type u
+inst✝ : Exp4Group G
+H : Subgrp G
+a : G
+ha2 : H.carrier (a * a)
+h0✝ : G
+hs : List G
+hh0✝ : H.carrier h0✝
+hhs✝ : ∀ (h : G), h ∈ hs → H.carrier h
+n : Nat
+ih :
+  ∀ (m : Nat),
+    m < n →
+      ∀ (h0 : G) (l : List G),
+        l.length ≤ m →
+          H.carrier h0 →
+            (∀ (h : G), h ∈ l → H.carrier h) →
+              ∃ h0' hs',
+                H.carrier h0' ∧
+                  (∀ (h : G), h ∈ hs' → H.carrier h) ∧
+                    hs'.length ≤ l.length ∧ isSanovReduced a hs' ∧ evalAlt a h0 l = evalAlt a h0' hs'
+h0 : G
+l : List G
+hh0 : H.carrier h0
+h1 h2 : G
+rest : List G
+hh1 : H.carrier h1
+hh2 : H.carrier h2
+h1_eq_1 : ¬h1 = 1
+h1_eq_sq : ¬h1 = a * a
+h3 : G
+rest' : List G
+hlen_n : (h1 :: h2 :: h3 :: rest').length ≤ n
+hhs : ∀ (h : G), h ∈ h1 :: h2 :: h3 :: rest' → H.carrier h
+hrest : ∀ (h : G), h ∈ h3 :: rest' → H.carrier h
+hh3 : H.carrier h3
+hrest' : ∀ (h : G), h ∈ rest' → H.carrier h
+h12 : ¬h1 = h2
+h2_sq : ¬h2 = h1 * (a * a)
+r0 : G
+hr0 : H.carrier r0
+hr0_1 : ¬r0 = 1
+hr0_sq : ¬r0 = a * a
+h1r0 : ¬h1 = r0
+hr0_h1sq : ¬r0 = h1 * (a * a)
+r2 : G
+rs'' : List G
+hrs' : ∀ (h : G), h ∈ r2 :: rs'' → H.carrier h
+hr2 : H.carrier r2
+hrs'' : ∀ (h : G), h ∈ rs'' → H.carrier h
+hr1 : H.carrier r0
+hrs : ∀ (h : G), h ∈ r0 :: r2 :: rs'' → H.carrier h
+hlen : (r0 :: r2 :: rs'').length ≤ (h3 :: rest').length
+hred : isSanovReduced a (r0 :: r2 :: rs'')
+heq : evalAlt a h2 (h3 :: rest') = evalAlt a r0 (r0 :: r2 :: rs'')
+hrew : evalAlt a h0 (h1 :: h2 :: h3 :: rest') = evalAlt a h0 (h1 :: r0 :: r0 :: r2 :: rs'')
+hshr : ¬(r0 :: r2 :: rs'').length < (h3 :: rest').length
+hnew_len : (h1 :: r0 :: r0 :: r2 :: rs'').length ≤ (h1 :: h2 :: h3 :: rest').length
+htail2 : ∀ (h : G), h ∈ r0⁻¹ * r2 :: rs'' → H.carrier h
+s0 : G
+ss : List G
+hs0 : H.carrier s0
+hss : ∀ (h : G), h ∈ ss → H.carrier h
+hlen2 : ss.length ≤ (h1 :: r0⁻¹ * (a * a) :: r0⁻¹ * r2 :: rs'').length
+hred2 : isSanovReduced a ss
+heq2 : evalAlt a h0 (h1 :: r0⁻¹ * (a * a) :: r0⁻¹ * r2 :: rs'') = evalAlt a s0 ss
+⊢ evalAlt a (h0 * (a * (h1 * (r0⁻¹ * (a * (a * (a * (r0⁻¹ * r2)))))))) rs'' =
+    evalAlt a (h0 * (a * (h1 * (a * (r0⁻¹ * (a * (a * (a * (r0⁻¹ * r2))))))))) rs''
+SanovAltWords.lean:358:57: error: Application type mismatch: The argument
+  hm
+has type
+  h = r0⁻¹ * r2 ∨ h ∈ rs''
+but is expected to have type
+  h ∈ r0⁻¹ * r2 :: rs''
+in the application
+  htail2 h hm
+SanovAltWords.lean:361:42: error: Insufficient number of fields for `⟨...⟩` constructor: Constructor `Eq.refl` does not have explicit fields, but 7 were provided
+SanovAltWords.lean:380:59: error: Application type mismatch: The argument
+  hm
+has type
+  h = r0⁻¹ * (a * a) * r2 ∨ h ∈ rs''
+but is expected to have type
+  h ∈ r0⁻¹ * (a * a) * r2 :: rs''
+in the application
+  htail2 h hm
+SanovAltWords.lean:391:52: error: Application type mismatch: The argument
+  hm
+has type
+  h = r1 ∨ h = r2 ∨ h ∈ rs''
+but is expected to have type
+  h ∈ r1 :: r2 :: rs''
+in the application
+  hrs h hm
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 9: zero sorry, zero native_decide.

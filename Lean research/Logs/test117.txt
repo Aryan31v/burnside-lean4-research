@@ -1,0 +1,18 @@
+=== TEST 117 ===
+Timestamp (UTC): 2026-12-25T09:06:05.203297+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0040
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group Heisenberg_F5 --mode felsch --w-coset -1.0 --w-undef 1.0 --max-cosets 5000 --expected-index 125
+Hypothesis / Goal: Rust Heisenberg_F5 policy sweep: mode=felsch, w_coset=-1.0, w_undef=1.0
+
+--- STDOUT ---
+engine=rust group=Heisenberg_F5 policy=felsch_wc-1_wu1 converged=true index=125 live=125 total_def=125 max_live=125 coinc=0 steps=125 time=0.000992s relators=4 subgens=0
+VERIFIED: index == 125
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

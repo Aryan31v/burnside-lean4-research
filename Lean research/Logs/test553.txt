@@ -1,0 +1,21 @@
+=== TEST 553 ===
+Timestamp (UTC): 2026-12-25T09:40:47.683392+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.1580
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean AxiomAudit3.lean
+Hypothesis / Goal: Audit axioms of SanovQuotient.lean and SanovD8.lean (confirm zero sorryAx, zero native_decide)
+
+--- STDOUT ---
+AxiomAudit3.lean:4:0: error: unknown module prefix 'SanovQuotient'
+
+No directory 'SanovQuotient' or file 'SanovQuotient.olean' in the search path entries:
+/home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness/.build
+/home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/lib/lean
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

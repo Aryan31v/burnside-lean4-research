@@ -1,0 +1,17 @@
+=== TEST 406 ===
+Timestamp (UTC): 2026-12-25T09:20:27.463988+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2170
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean Main/KBCert_B25_trunc_L1.lean
+Hypothesis / Goal: Verify Lean 4 KB certificate KBCert_B25_trunc_L1.lean under Lean 4.37.0
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Verifies every exported rewrite rule strictly reduces under shortlex.

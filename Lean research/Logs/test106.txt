@@ -1,0 +1,18 @@
+=== TEST 106 ===
+Timestamp (UTC): 2026-12-25T09:06:03.931906+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0014
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group Heisenberg_F5 --mode hlt --max-cosets 5000 --expected-index 125
+Hypothesis / Goal: Rust TC benchmark on Heisenberg_F5 (expected index 125), mode=hlt
+
+--- STDOUT ---
+engine=rust group=Heisenberg_F5 policy=hlt_wc-1_wu0 converged=true index=125 live=125 total_def=180 max_live=150 coinc=55 steps=3 time=0.000040s relators=4 subgens=0
+VERIFIED: index == 125
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Compare tc_rust --release runtime and coset stats against Phase 1 Python engine.

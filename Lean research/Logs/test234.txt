@@ -1,0 +1,18 @@
+=== TEST 234 ===
+Timestamp (UTC): 2026-12-25T09:10:00.549578+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.8794
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group B25_nilp_class3 --mode felsch --max-cosets 20000 --max-steps 3000 --w-coset 0.99 --w-undef -0.29 --expected-index 3125
+Hypothesis / Goal: Bandit search on B25_nilp_class3 (5^5=3125): mode=felsch, wc=0.99, wu=-0.29
+
+--- STDOUT ---
+engine=rust group=B25_nilp_class3 policy=felsch_wc0.99_wu-0.29 converged=false index=None live=2987 total_def=3001 max_live=2987 coinc=14 steps=3000 time=0.877271s relators=8 subgens=0
+notes=Reached max_steps
+
+--- STDERR ---
+MISMATCH: expected index=3125, got converged=false index=None
+
+--- NOTES ---
+See status and output above.

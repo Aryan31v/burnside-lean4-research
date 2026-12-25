@@ -1,0 +1,17 @@
+=== TEST 589 ===
+Timestamp (UTC): 2026-12-25T09:56:57.436820+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.6447
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovIndex3.olean SanovIndex3.lean
+Hypothesis / Goal: Compile SanovIndex3.lean proving sanov_ext_index_le_3 ([H : normInter H a] <= 3 => |<H,a>| <= |H| + 15*|H|^2)
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 13: fixed rw order (h8 : 2*(4*m) = 8*m).

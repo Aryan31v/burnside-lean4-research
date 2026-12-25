@@ -1,0 +1,18 @@
+=== TEST 45 ===
+Timestamp (UTC): 2026-12-25T08:56:52.224189+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.1432
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /usr/bin/python3 run_test.py --group Heisenberg_F5 --mode felsch --max-cosets 2000 --w-coset 0.0 --w-undef -1.0 --expected-index 125
+Hypothesis / Goal: Heisenberg_F5 (5^3) policy sweep: mode=felsch, w_coset=0.0, w_undef=-1.0
+
+--- STDOUT ---
+group=Heisenberg_F5 policy=felsch_wc0.0_wu-1.0_eps0.0_s0 converged=True index=125 live=125 total_def=149 max_live=125 coinc=24 steps=149 time=0.0711s relators=4 subgens=0
+VERIFIED: index == 125
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Compare coset-definition efficiency (total_def, coinc, elapsed_s).

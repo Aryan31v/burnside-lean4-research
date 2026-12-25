@@ -1,0 +1,18 @@
+=== TEST 178 ===
+Timestamp (UTC): 2026-12-25T09:06:23.436772+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.0054
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group B25_trunc_L2 --mode hlt --max-cosets 50000 --max-steps 1000
+Hypothesis / Goal: Rust B25_trunc_L2 probe: mode=hlt, max_cosets=50000
+
+--- STDOUT ---
+engine=rust group=B25_trunc_L2 policy=hlt_wc-1_wu0 converged=false index=None live=50000 total_def=50000 max_live=50000 coinc=0 steps=4 time=0.004126s relators=16 subgens=0
+notes=Exceeded max_cosets in HLT scan
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

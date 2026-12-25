@@ -1,0 +1,17 @@
+=== TEST 434 ===
+Timestamp (UTC): 2026-12-25T09:20:30.711532+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0015
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/kb_rust/target/release/kb_rust --group C5xC5 --order shortlex --policy shortest --max-rules 150 --max-rule-len 20 --max-steps 3000
+Hypothesis / Goal: KB sweep on C5xC5: order=shortlex, policy=shortest
+
+--- STDOUT ---
+engine=kb_rust group=C5xC5 order=shortlex policy=shortest converged=true active_rules=12 rules_created=20 pairs_processed=189 max_rule_len=5 time=0.000170s
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

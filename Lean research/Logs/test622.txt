@@ -1,0 +1,20 @@
+=== TEST 622 ===
+Timestamp (UTC): 2026-12-25T10:19:17.292874+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.1848
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit20.lean
+Hypothesis / Goal: Axiom audit of Exp4Class5HW.lean (Hall-Witt weight-5 identities)
+
+--- STDOUT ---
+'BurnsideFiniteness.exp4_caba_eq_caab_cca_mod_lcs5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp4_cab_eq_cba_mod_lcs4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp4_cbaa_eq_caab_cca_mod_lcs5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp4_cbbb_eq_caab_cca_mod_lcs5' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

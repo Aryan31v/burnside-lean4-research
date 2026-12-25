@@ -1,0 +1,30 @@
+=== TEST 576 ===
+Timestamp (UTC): 2026-12-25T09:51:10.540501+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.7924
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovCosetPush.olean SanovCosetPush.lean
+Hypothesis / Goal: Compile SanovCosetPush.lean: general N = H ∩ a⁻¹ H a subgroup, ⟨N,a⟩ finite, |⟨C4,a⟩| ≤ 28, and general coset-rep reduction
+
+--- STDOUT ---
+SanovCosetPush.lean:93:78: error(lean.unknownIdentifier): Unknown identifier `c`
+SanovCosetPush.lean:162:60: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 2
+  b - d ≤ 0
+where
+ b := ↑n
+ c := ↑rest.length
+ d := ↑(h2 :: rest).length
+SanovCosetPush.lean:172:33: error: No goals to be solved
+SanovCosetPush.lean:209:36: error(lean.unknownIdentifier): Unknown identifier `r'`
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 10: pure Lean 4.37.0, zero sorry, zero native_decide.

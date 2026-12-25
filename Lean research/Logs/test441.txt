@@ -1,0 +1,18 @@
+=== TEST 441 ===
+Timestamp (UTC): 2026-12-25T09:20:31.523168+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.0027
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/kb_rust/target/release/kb_rust --group C5xC5 --order weighted --policy fifo --max-rules 150 --max-rule-len 20 --max-steps 3000
+Hypothesis / Goal: KB sweep on C5xC5: order=weighted, policy=fifo
+
+--- STDOUT ---
+engine=kb_rust group=C5xC5 order=weighted policy=fifo converged=false active_rules=29 rules_created=32 pairs_processed=221 max_rule_len=20 time=0.001406s
+notes=Exceeded rule cap or max_rule_len
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

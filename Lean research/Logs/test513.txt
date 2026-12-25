@@ -1,0 +1,22 @@
+=== TEST 513 ===
+Timestamp (UTC): 2026-12-25T09:30:26.222625+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.4131
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/SanovStep.olean SanovStep.lean
+Hypothesis / Goal: Verify SanovStep.lean (Sanov ⟨H, a⟩ subgroup extension with a^2 ∈ H) with zero sorry
+
+--- STDOUT ---
+SanovStep.lean:72:71: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+a h0 h2 : G
+hs : List G
+⊢ h0 * (a * (a * evalAlt a h2 hs)) = h0 * evalAlt a (a * (a * h2)) hs
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

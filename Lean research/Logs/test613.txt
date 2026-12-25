@@ -1,0 +1,17 @@
+=== TEST 613 ===
+Timestamp (UTC): 2026-12-25T10:12:55.443601+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 1.6159
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Class4.olean Exp4Class4.lean
+Hypothesis / Goal: Compile Exp4Class4.lean after removing unused hypothesis
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

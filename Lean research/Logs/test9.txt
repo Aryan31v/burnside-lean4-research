@@ -1,0 +1,18 @@
+=== TEST 9 ===
+Timestamp (UTC): 2026-12-25T08:56:26.352143+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.1226
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: python3 run_test.py --group Heisenberg_F5 --mode felsch --max-cosets 1000 --expected-index 125
+Hypothesis / Goal: Verify Heisenberg_F5 has exact index 125 (5^3) under Todd-Coxeter Felsch
+
+--- STDOUT ---
+group=Heisenberg_F5 policy=felsch_wc-1.0_wu0.0_eps0.0_s0 converged=True index=125 live=125 total_def=125 max_live=125 coinc=0 steps=125 time=0.0525s relators=4 subgens=0
+VERIFIED: index == 125
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

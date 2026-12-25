@@ -1,0 +1,18 @@
+=== TEST 105 ===
+Timestamp (UTC): 2026-12-25T09:06:03.809598+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0016
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group C5xC5 --mode felsch --max-cosets 5000 --expected-index 25
+Hypothesis / Goal: Rust TC benchmark on C5xC5 (expected index 25), mode=felsch
+
+--- STDOUT ---
+engine=rust group=C5xC5 policy=felsch_wc-1_wu0 converged=true index=25 live=25 total_def=25 max_live=25 coinc=0 steps=25 time=0.000035s relators=3 subgens=0
+VERIFIED: index == 25
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Compare tc_rust --release runtime and coset stats against Phase 1 Python engine.

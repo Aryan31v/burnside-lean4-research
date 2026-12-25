@@ -1,0 +1,24 @@
+=== TEST 569 ===
+Timestamp (UTC): 2026-12-25T09:47:23.064183+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2266
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit6.lean
+Hypothesis / Goal: Axiom audit of SanovAltWords.lean: confirm zero sorryAx, zero native_decide, zero custom axioms
+
+--- STDOUT ---
+'BurnsideFiniteness.sanov_ahaha_collapse' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_ahaha_collapse_pos' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_ahaha_sq_collapse' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_collapse_same_middle' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_collapse_same_sq_middle' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_collapse_conj_middle' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_reduce_to_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.sanov_ext_of_order_le_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 9 axiom audit.

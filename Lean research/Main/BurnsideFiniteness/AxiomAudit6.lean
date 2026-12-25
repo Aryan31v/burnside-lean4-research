@@ -1,0 +1,10 @@
+import SanovAltWords
+
+#print axioms BurnsideFiniteness.sanov_ahaha_collapse
+#print axioms BurnsideFiniteness.sanov_ahaha_collapse_pos
+#print axioms BurnsideFiniteness.sanov_ahaha_sq_collapse
+#print axioms BurnsideFiniteness.sanov_collapse_same_middle
+#print axioms BurnsideFiniteness.sanov_collapse_same_sq_middle
+#print axioms BurnsideFiniteness.sanov_collapse_conj_middle
+#print axioms BurnsideFiniteness.sanov_reduce_to_reduced
+#print axioms BurnsideFiniteness.sanov_ext_of_order_le_2

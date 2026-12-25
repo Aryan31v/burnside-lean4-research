@@ -1,0 +1,17 @@
+=== TEST 101 ===
+Timestamp (UTC): 2026-12-25T09:06:02.686322+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.6415
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean Main/Theorem.lean
+Hypothesis / Goal: Verify enhanced Main/Theorem.lean (word_invert_nil, word_invert_length, HeisenbergF5_order < NilpClass3_order < R25_order)
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 2 Lean 4.37.0 check with order-chain theorems (no sorry, no Mathlib).

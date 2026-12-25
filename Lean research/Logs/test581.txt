@@ -1,0 +1,23 @@
+=== TEST 581 ===
+Timestamp (UTC): 2026-12-25T09:53:05.046140+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2245
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit10.lean
+Hypothesis / Goal: Axiom audit of SanovCosetCollapse.lean: confirm zero sorryAx, zero native_decide, zero custom axioms
+
+--- STDOUT ---
+'BurnsideFiniteness.sanov_ainv_mul_a_eq_sq_conj' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_conj_ainv_eq_sq_conj' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_conj_ainv_eq_conj_of_central_sq' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_same_left_coset_collapse' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_same_left_coset_collapse_pos' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_evalAlt_left_coset_collapse' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_reduce_to_coset_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 11 axiom audit.

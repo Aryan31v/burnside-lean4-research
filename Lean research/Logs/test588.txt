@@ -1,0 +1,53 @@
+=== TEST 588 ===
+Timestamp (UTC): 2026-12-25T09:56:47.369472+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.4876
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovIndex3.olean SanovIndex3.lean
+Hypothesis / Goal: Compile SanovIndex3.lean proving sanov_ext_index_le_3 ([H : normInter H a] <= 3 => |<H,a>| <= |H| + 15*|H|^2)
+
+--- STDOUT ---
+SanovIndex3.lean:155:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  2 * (2 * (2 * m))
+in the target expression
+  m + m * m + m * (2 * m) + m * (4 * m) + m * (2 * (4 * m)) = m + 15 * (m * m)
+
+G : Type u
+inst✝ : Exp4Group G
+a r1 r2 : G
+L : List G
+hl1 : (List.flatMap (fun h0 => List.map (fun h1 => h0 * a * h1) L) L).length = L.length * L.length
+hl2 :
+  (List.flatMap (fun h0 => List.flatMap (fun x1 => List.map (fun h2 => h0 * a * (x1 * a * h2)) L) [r1, r2]) L).length =
+    L.length * (2 * L.length)
+hl3 :
+  (List.flatMap
+        (fun h0 =>
+          List.flatMap
+            (fun x1 => List.flatMap (fun x2 => List.map (fun h3 => h0 * a * (x1 * a * (x2 * a * h3))) L) [r1, r2])
+            [r1, r2])
+        L).length =
+    L.length * (2 * (2 * L.length))
+hl4 :
+  (List.flatMap
+        (fun h0 =>
+          List.flatMap
+            (fun x1 =>
+              List.flatMap
+                (fun x2 =>
+                  List.flatMap (fun x3 => List.map (fun h4 => h0 * a * (x1 * a * (x2 * a * (x3 * a * h4)))) L) [r1, r2])
+                [r1, r2])
+            [r1, r2])
+        L).length =
+    L.length * (2 * (2 * (2 * L.length)))
+m : Nat
+h4 : 2 * (2 * m) = 4 * m
+h8 : 2 * (2 * (2 * m)) = 8 * m
+⊢ m + m * m + m * (2 * m) + m * (4 * m) + m * (2 * (4 * m)) = m + 15 * (m * m)
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 13: unfolded 2*(2*m) and 2*(2*(2*m)) with omega.

@@ -1,0 +1,18 @@
+=== TEST 620 ===
+Timestamp (UTC): 2026-12-25T10:18:41.914749+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.6691
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Class5HW.olean Exp4Class5HW.lean
+Hypothesis / Goal: Compile Exp4Class5HW.lean after removing dead h1 and unfolding quotMk
+
+--- STDOUT ---
+Exp4Class5HW.lean:265:21: error(lean.unknownIdentifier): Unknown identifier `cab`
+Exp4Class5HW.lean:265:53: error(lean.unknownIdentifier): Unknown identifier `cab`
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

@@ -1,0 +1,18 @@
+=== TEST 102 ===
+Timestamp (UTC): 2026-12-25T09:06:03.435795+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0014
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group C5 --mode hlt --max-cosets 5000 --expected-index 5
+Hypothesis / Goal: Rust TC benchmark on C5 (expected index 5), mode=hlt
+
+--- STDOUT ---
+engine=rust group=C5 policy=hlt_wc-1_wu0 converged=true index=5 live=5 total_def=5 max_live=5 coinc=0 steps=1 time=0.000003s relators=1 subgens=0
+VERIFIED: index == 5
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Compare tc_rust --release runtime and coset stats against Phase 1 Python engine.

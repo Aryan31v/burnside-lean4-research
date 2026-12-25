@@ -1,0 +1,22 @@
+=== TEST 632 ===
+Timestamp (UTC): 2026-12-25T10:33:21.283742+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.9159
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4R24.olean Exp4R24.lean
+Hypothesis / Goal: Compile Exp4R24.lean (Restricted Burnside Theorem R_2_4_order_le_4096!)
+
+--- STDOUT ---
+Exp4R24.lean:361:10: error: Type mismatch
+  Eq.symm (inv_eq_of_mul_eq_one h4)
+has type
+  c⁻¹ = c * (c * c)
+but is expected to have type
+  c * (c * c) = c⁻¹
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

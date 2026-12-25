@@ -1,0 +1,25 @@
+=== TEST 539 ===
+Timestamp (UTC): 2026-12-25T09:31:46.532161+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.1655
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean AxiomAudit2.lean
+Hypothesis / Goal: Axiom audit for SanovNormalForm.lean (zero sorryAx, zero native_decide)
+
+--- STDOUT ---
+'BurnsideFiniteness.sanov_normalized_collapse' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_normalized_finite_bound' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.sanov_doubling_list_card' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_normalized_step_summary' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.sanov_two_step_list_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.sanov_conj_involution_of_central_sq' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_comm_order4' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_coset_a_mul_mem' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_coset_ainv_mul_mem' depends on axioms: [propext]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

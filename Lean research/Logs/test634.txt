@@ -1,0 +1,23 @@
+=== TEST 634 ===
+Timestamp (UTC): 2026-12-25T10:33:34.839061+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2083
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit23.lean
+Hypothesis / Goal: Axiom audit of Exp4R24.lean (R_2_4_order_le_4096 & B_2_4_finite_of_nilpotent)
+
+--- STDOUT ---
+'BurnsideFiniteness.exp4_cbba_eq_caab_mod_lcs5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp4_2gen_lcs4_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp4_2gen_lcs5_eq_lcs6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp4_2gen_lcs_stabilizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp4_2gen_lcs5_cover_4096' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.R_2_4_order_le_4096' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.B_2_4_finite_of_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

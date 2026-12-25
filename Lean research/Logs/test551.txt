@@ -1,0 +1,27 @@
+=== TEST 551 ===
+Timestamp (UTC): 2026-12-25T09:40:46.498253+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.4560
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/SanovQuotient.olean SanovQuotient.lean
+Hypothesis / Goal: Verify SanovQuotient.lean (G/G^2 is an Exp2Group, hence abelian with <= 2^m cosets) with zero sorry
+
+--- STDOUT ---
+SanovQuotient.lean:108:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  x⁻¹ * y * x⁻¹
+in the target expression
+  x⁻¹ * (y * x⁻¹) * x⁻¹⁻¹ = x⁻¹ * y
+
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+h : InSqSubgrp (x * y⁻¹)
+hc : InSqSubgrp (conj x⁻¹ (y * x⁻¹))
+⊢ x⁻¹ * (y * x⁻¹) * x⁻¹⁻¹ = x⁻¹ * y
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

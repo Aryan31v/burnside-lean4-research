@@ -1,0 +1,9 @@
+import SanovSubgrpChain
+
+#print axioms BurnsideFiniteness.sanov_ext_trivial_finite
+#print axioms BurnsideFiniteness.sanov_ext_order_le_2_finite
+#print axioms BurnsideFiniteness.sanov_ext_normalized_finite
+#print axioms BurnsideFiniteness.sanov_add_any_generator
+#print axioms BurnsideFiniteness.sanov_exists_finite_subgrp_containing
+#print axioms BurnsideFiniteness.sanov_B_m_4_finite_of_ext
+#print axioms BurnsideFiniteness.sanov_B_m_4_subgrp_finite_of_ext

@@ -1,0 +1,17 @@
+=== TEST 580 ===
+Timestamp (UTC): 2026-12-25T09:53:03.674742+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 1.2532
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovCosetCollapse.olean SanovCosetCollapse.lean
+Hypothesis / Goal: Compile SanovCosetCollapse.lean cleanly
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 11: zero sorry, zero native_decide.

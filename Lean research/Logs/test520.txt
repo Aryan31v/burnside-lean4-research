@@ -1,0 +1,33 @@
+=== TEST 520 ===
+Timestamp (UTC): 2026-12-25T09:31:00.399898+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.1991
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean AxiomAudit.lean
+Hypothesis / Goal: Audit axioms of all BurnsideFiniteness theorems (confirm zero sorryAx, zero native_decide)
+
+--- STDOUT ---
+'BurnsideFiniteness.mul_left_cancel' does not depend on any axioms
+'BurnsideFiniteness.mul_inv_rev' does not depend on any axioms
+'BurnsideFiniteness.conj_mul' depends on axioms: [propext]
+'BurnsideFiniteness.comm_eq_one_iff' does not depend on any axioms
+'BurnsideFiniteness.exp2_mul_comm' does not depend on any axioms
+'BurnsideFiniteness.exp2_B_m_2_finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp2_B_m_2_list_card' depends on axioms: [propext]
+'BurnsideFiniteness.exp4_inv_eq_pow3' does not depend on any axioms
+'BurnsideFiniteness.sanov_ab_sq_eq_inv_sq' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_aba' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_two_involutions_center_a' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_two_involutions_center_b' depends on axioms: [propext]
+'BurnsideFiniteness.exp4_gpow_mod4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.sanov_aha_via_sq_left' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_step_middle' depends on axioms: [propext]
+'BurnsideFiniteness.sanovExtSubgroup' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_b24_involution_pair' depends on axioms: [propext]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

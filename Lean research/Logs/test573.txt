@@ -1,0 +1,23 @@
+=== TEST 573 ===
+Timestamp (UTC): 2026-12-25T09:48:17.842911+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.1713
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit7.lean
+Hypothesis / Goal: Axiom audit of SanovSubgrpChain.lean: confirm zero sorryAx, zero native_decide, zero custom axioms
+
+--- STDOUT ---
+'BurnsideFiniteness.sanov_ext_trivial_finite' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.sanov_ext_order_le_2_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.sanov_ext_normalized_finite' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.sanov_add_any_generator' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_exists_finite_subgrp_containing' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_B_m_4_finite_of_ext' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_B_m_4_subgrp_finite_of_ext' depends on axioms: [propext]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 9 axiom audit.

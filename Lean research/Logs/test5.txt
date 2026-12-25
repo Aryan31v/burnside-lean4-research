@@ -1,0 +1,32 @@
+=== TEST 5 ===
+Timestamp (UTC): 2026-12-25T08:55:48.453264+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 37.3935
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean Main/Theorem.lean
+Hypothesis / Goal: Verify Main/Theorem.lean using direct Lean 4.37.0 binary (bypassing elan lock)
+
+--- STDOUT ---
+Main/Theorem.lean:36:17: error: unsolved goals
+case cons
+x : Letter
+xs : List Letter
+ih : (Word.invert xs).invert = xs
+⊢ List.map (Letter.invert ∘ Letter.invert) xs = xs
+Main/Theorem.lean:37:63: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Word.invert, List.map_reverse, List.reverse_reverse, invert_involutive]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main/Theorem.lean:59:3: error: unknown tactic
+Main/Theorem.lean:57:41: error: unsolved goals
+⊢ 0 < 5 ^ 34
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Bypassed elan shim after test3.txt timed out on stale elan lock.

@@ -1,0 +1,21 @@
+=== TEST 608 ===
+Timestamp (UTC): 2026-12-25T10:06:08.916766+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.1934
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit16.lean
+Hypothesis / Goal: Axiom audit of Exp4Engel.lean: confirm zero sorryAx, zero native_decide, zero custom axioms
+
+--- STDOUT ---
+'BurnsideFiniteness.exp4_comm_sq_eq_one_of_central' depends on axioms: [propext]
+'BurnsideFiniteness.exp4_comm_sq_mem_lcs2' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.exp4_lcs_sq_mem_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp4_lcs_factor_cover_exp2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp4_class2_2gen_order_le_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 15 axiom audit.

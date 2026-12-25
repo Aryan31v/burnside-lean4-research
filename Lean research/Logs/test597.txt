@@ -1,0 +1,17 @@
+=== TEST 597 ===
+Timestamp (UTC): 2026-12-25T10:01:27.971027+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 1.6838
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovLCS.olean SanovLCS.lean
+Hypothesis / Goal: Compile SanovLCS.lean: commutator algebra, Hall-Witt identity, lower central series, factor cover step, sanov_lcs_nilpotent_finite
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 14: fixed inv_inv count, hcancel, and lcs_mul_swap.

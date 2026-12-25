@@ -1,0 +1,17 @@
+=== TEST 208 ===
+Timestamp (UTC): 2026-12-25T09:09:47.363850+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.3633
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean Main/Cert_B25_nilp_class3_collapse_c.lean
+Hypothesis / Goal: Verify exported Lean 4 coset-table certificate Cert_B25_nilp_class3_collapse_c.lean (order 25) under Lean 4.37.0
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Checks row bounds, inverse-pair bijection, and every relator on every coset.

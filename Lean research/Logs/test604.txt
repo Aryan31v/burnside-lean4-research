@@ -1,0 +1,26 @@
+=== TEST 604 ===
+Timestamp (UTC): 2026-12-25T10:03:01.429466+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2868
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit15.lean
+Hypothesis / Goal: Axiom audit of SanovLCSGen.lean: confirm zero sorryAx, zero native_decide, zero custom axioms
+
+--- STDOUT ---
+'BurnsideFiniteness.three_subgroup_lemma' depends on axioms: [propext]
+'BurnsideFiniteness.lcs_conj_eq_mod' depends on axioms: [propext]
+'BurnsideFiniteness.lcs_quot_central' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.lcs_comm_mul_left_mod' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.lcs_comm_mul_right_mod' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.lcs_comm_inv_left_mod' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.lcs_comm_inv_right_mod' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.lcs_factor_gen_step' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.lcs_all_factors_fgen' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.sanov_exp4_fgen_nilpotent_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 14 axiom audit.

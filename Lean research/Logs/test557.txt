@@ -1,0 +1,58 @@
+=== TEST 557 ===
+Timestamp (UTC): 2026-12-25T09:42:16.869935+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.6665
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/SanovExtension.olean SanovExtension.lean
+Hypothesis / Goal: Verify SanovExtension.lean (G^2->G finite-index bridge + abelian exp-4 <= 4^m bound) with zero sorry
+
+--- STDOUT ---
+SanovExtension.lean:25:17: error: unsolved goals
+case cons
+G : Type u
+inst✝ : MyGroup G
+subElems : List G
+r : G
+rs : List G
+ih : (productCover rs subElems).length = rs.length * subElems.length
+⊢ (List.map (fun a => subElems.length) rs).sum = rs.length * subElems.length
+SanovExtension.lean:26:80: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [productCover, List.flatMap_cons, List.length_append, List.length_map, Nat.succ_mul, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SanovExtension.lean:166:51: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Exp2Group G
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+SanovExtension.lean:179:24: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Exp2Group G
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+SanovExtension.lean:173:17: warning: This simp argument is unused:
+  evalGenList
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.foldr_nil, List.length_cons, List.replicate_succ, evalExp4, gpow_zero, one_mul] at ih ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SanovExtension.lean:173:30: warning: This simp argument is unused:
+  List.foldr_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [evalGenList, List.length_cons, List.replicate_succ, evalExp4, gpow_zero, one_mul] at ih ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SanovExtension.lean:188:4: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Exp2Group G
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

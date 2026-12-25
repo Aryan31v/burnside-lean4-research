@@ -1,0 +1,18 @@
+=== TEST 462 ===
+Timestamp (UTC): 2026-12-25T09:20:34.552721+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.0063
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/kb_rust/target/release/kb_rust --group B25_trunc_L2 --order inv_shortlex --policy shortest --max-rules 200 --max-rule-len 24 --max-steps 3000
+Hypothesis / Goal: KB hard probe on B25_trunc_L2: order=inv_shortlex, policy=shortest
+
+--- STDOUT ---
+engine=kb_rust group=B25_trunc_L2 order=inv_shortlex policy=shortest converged=false active_rules=34 rules_created=66 pairs_processed=3000 max_rule_len=11 time=0.004728s
+notes=Reached max_steps
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

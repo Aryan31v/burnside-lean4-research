@@ -1,0 +1,29 @@
+=== TEST 570 ===
+Timestamp (UTC): 2026-12-25T09:47:52.033635+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.3386
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovSubgrpChain.olean SanovSubgrpChain.lean
+Hypothesis / Goal: Compile SanovSubgrpChain.lean: complete 2m-step reduction from SanovExtPrinciple to full B(m,4) finiteness
+
+--- STDOUT ---
+SanovSubgrpChain.lean:32:20: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+x✝ : G
+hx : (trivialSubgrp G).carrier x✝
+⊢ x✝ = 1
+SanovSubgrpChain.lean:32:29: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 9: zero sorry, zero native_decide.

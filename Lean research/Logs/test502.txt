@@ -1,0 +1,17 @@
+=== TEST 502 ===
+Timestamp (UTC): 2026-12-25T09:28:35.121484+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.4899
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/CoreGroup.olean CoreGroup.lean
+Hypothesis / Goal: Verify fixed CoreGroup.lean (conj_mul via calc) compiles with zero sorry under Lean 4.37.0
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

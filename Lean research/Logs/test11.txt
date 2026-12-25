@@ -1,0 +1,17 @@
+=== TEST 11 ===
+Timestamp (UTC): 2026-12-25T08:56:47.003783+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2957
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean Main/Theorem.lean
+Hypothesis / Goal: Verify fixed Main/Theorem.lean typechecks cleanly under Lean 4.37.0 (pure std)
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Fixed word_invert_involutive via funext on Letter.invert ∘ Letter.invert and R25_order_pos via Nat.pow_pos (no Mathlib required).

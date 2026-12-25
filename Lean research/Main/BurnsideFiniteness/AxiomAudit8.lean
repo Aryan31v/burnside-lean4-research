@@ -1,0 +1,6 @@
+import SanovIndex2
+
+#print axioms BurnsideFiniteness.sanov_index2_triple_collapse
+#print axioms BurnsideFiniteness.sanov_index2_normal_form
+#print axioms BurnsideFiniteness.index2Cover_length
+#print axioms BurnsideFiniteness.sanov_ext_normalizer_index_le_2

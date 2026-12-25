@@ -1,0 +1,28 @@
+=== TEST 598 ===
+Timestamp (UTC): 2026-12-25T10:01:28.237357+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2657
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit14.lean
+Hypothesis / Goal: Axiom audit of SanovLCS.lean: confirm zero sorryAx, zero native_decide, zero custom axioms
+
+--- STDOUT ---
+'BurnsideFiniteness.comm_inv_swap' depends on axioms: [propext]
+'BurnsideFiniteness.conj_comm' depends on axioms: [propext]
+'BurnsideFiniteness.comm_mul_left' depends on axioms: [propext]
+'BurnsideFiniteness.comm_mul_right' depends on axioms: [propext]
+'BurnsideFiniteness.comm_inv_left' depends on axioms: [propext]
+'BurnsideFiniteness.comm_inv_right' depends on axioms: [propext]
+'BurnsideFiniteness.hall_witt' depends on axioms: [propext]
+'BurnsideFiniteness.lcs_normal' depends on axioms: [propext]
+'BurnsideFiniteness.lcs_antitone' depends on axioms: [propext]
+'BurnsideFiniteness.lcs_factor_abelian' does not depend on any axioms
+'BurnsideFiniteness.lcs_factor_cover_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.sanov_lcs_nilpotent_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 14 axiom audit.

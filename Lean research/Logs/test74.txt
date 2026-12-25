@@ -1,0 +1,18 @@
+=== TEST 74 ===
+Timestamp (UTC): 2026-12-25T08:58:23.527473+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.0700
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /usr/bin/python3 run_test.py --group B25_trunc_L2 --mode hlt --max-cosets 1000 --max-steps 500
+Hypothesis / Goal: B25_trunc_L2 probe: mode=hlt, max_cosets=1000
+
+--- STDOUT ---
+group=B25_trunc_L2 policy=hlt_wc-1.0_wu0.0_eps0.0_s0 converged=False index=None live=1000 total_def=1000 max_live=1000 coinc=0 steps=3 time=0.0056s relators=16 subgens=0
+notes=Exceeded max_cosets during HLT scan
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Check whether finite-index collapse or growth occurs at word-length-2 fifth powers.

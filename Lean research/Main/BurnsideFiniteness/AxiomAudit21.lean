@@ -1,0 +1,6 @@
+import Exp4Class5R2R3
+
+#print axioms BurnsideFiniteness.exp4_cabb_eq_cca_mod_lcs5
+#print axioms BurnsideFiniteness.exp4_caaa_eq_cca_mod_lcs5
+#print axioms BurnsideFiniteness.exp4_cbaa_eq_ccb_mod_lcs5
+#print axioms BurnsideFiniteness.exp4_ccb_eq_caab_cca_mod_lcs5

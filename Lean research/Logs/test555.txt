@@ -1,0 +1,23 @@
+=== TEST 555 ===
+Timestamp (UTC): 2026-12-25T09:41:12.987030+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2299
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean AxiomAudit3.lean
+Hypothesis / Goal: Audit axioms of SanovQuotient.lean and SanovD8.lean (confirm zero sorryAx, zero native_decide)
+
+--- STDOUT ---
+'BurnsideFiniteness.sqSubgrp_normal' depends on axioms: [propext]
+'BurnsideFiniteness.exp4_quotient_abelian' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.exp4_comm_mem_sqSubgrp' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.sanov_B_m_4_mod_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.sanov_B_m_4_mod_sq_card' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.d8Elems_length' does not depend on any axioms
+'BurnsideFiniteness.sanov_D8_finite_bound' depends on axioms: [propext]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

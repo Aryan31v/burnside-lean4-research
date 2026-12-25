@@ -1,0 +1,18 @@
+=== TEST 3 ===
+Timestamp (UTC): 2026-12-25T08:53:25.241219+00:00
+Status: FAIL
+Exit Code: -1
+Duration (s): 120.1083
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research
+Command: elan run leanprover/lean4:v4.37.0 lean Main/Theorem.lean
+Hypothesis / Goal: Verify Lean 4 foundations in Main/Theorem.lean typecheck under leanprover/lean4:v4.37.0
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+
+[TIMEOUT after 120s]
+
+--- NOTES ---
+First Lean 4 check (test1.txt and test2.txt were pre-existing 0-byte placeholders left untouched).

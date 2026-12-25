@@ -1,0 +1,42 @@
+=== TEST 506 ===
+Timestamp (UTC): 2026-12-25T09:29:02.219417+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.4114
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/Exp4.olean Exp4.lean
+Hypothesis / Goal: Verify fixed Exp4.lean (Sanov identities using Nat.strongRecOn) with zero sorry
+
+--- STDOUT ---
+Exp4.lean:204:41: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+x : G
+n : Nat
+ih : ∀ (m : Nat), m < n → gpow x m = gpow x (m % 4)
+hlt : ¬n < 4
+hge : 4 ≤ n
+hsub : n = 4 + (n - 4)
+⊢ (n - 4) % 4 = (4 + (n - 4) - 4) % 4
+Exp4.lean:206:46: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  n % 4
+in the target expression
+  gpow x (n - 4) = gpow x ((4 + (n - 4)) % 4)
+
+case neg
+G : Type u
+inst✝ : Exp4Group G
+x : G
+n : Nat
+ih : ∀ (m : Nat), m < n → gpow x m = gpow x (m % 4)
+hlt : ¬n < 4
+hge : 4 ≤ n
+hsub : n = 4 + (n - 4)
+hmod : n % 4 = (n - 4) % 4
+⊢ gpow x (n - 4) = gpow x ((4 + (n - 4)) % 4)
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

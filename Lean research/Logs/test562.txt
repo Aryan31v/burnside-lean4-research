@@ -1,0 +1,21 @@
+=== TEST 562 ===
+Timestamp (UTC): 2026-12-25T09:43:07.638325+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.1787
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean AxiomAudit5.lean
+Hypothesis / Goal: Audit axioms of SanovCentral.lean (confirm zero sorryAx, zero native_decide)
+
+--- STDOUT ---
+AxiomAudit5.lean:4:0: error: unknown module prefix 'SanovCentral'
+
+No directory 'SanovCentral' or file 'SanovCentral.olean' in the search path entries:
+/home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness/.build
+/home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/lib/lean
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

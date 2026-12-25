@@ -1,0 +1,59 @@
+=== TEST 509 ===
+Timestamp (UTC): 2026-12-25T09:29:50.730542+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.4774
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/SanovStep.olean SanovStep.lean
+Hypothesis / Goal: Verify SanovStep.lean (Sanov ⟨H, a⟩ subgroup extension with a^2 ∈ H) with zero sorry
+
+--- STDOUT ---
+SanovStep.lean:48:2: error: Tactic `rfl` failed: The left-hand side
+  evalAlt a h0 hs * g
+is not definitionally equal to the right-hand side
+  evalAlt a h0
+      (match hs with
+      | [] => []
+      | x => hs) *
+    g
+
+G : Type u
+inst✝ : Exp4Group G
+a h0 : G
+hs : List G
+g : G
+⊢ evalAlt a h0 hs * g =
+    evalAlt a h0
+        (match hs with
+        | [] => []
+        | x => hs) *
+      g
+SanovStep.lean:61:71: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+a h0 h2 : G
+hs : List G
+⊢ h0 * (a * (1 * (a * evalAlt a h2 hs))) = evalAlt a (h0 * (a * (a * h2))) hs
+SanovStep.lean:62:22: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [evalAlt, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SanovStep.lean:86:14: error: Application type mismatch: The argument
+  fun x hm => ?m.16
+has type
+  (x : ?m.13) → (hm : ?m.17 x) → ?m.18 x hm
+but is expected to have type
+  (∀ (h : G), h ∈ [] → H.carrier h) ∧ h = evalAlt a h []
+in the application
+  ⟨hh, fun x hm => ?m.16⟩
+SanovStep.lean:86:26: error: Missing cases:
+_, Eq.refl
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

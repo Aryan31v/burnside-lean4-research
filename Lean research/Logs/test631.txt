@@ -1,0 +1,147 @@
+=== TEST 631 ===
+Timestamp (UTC): 2026-12-25T10:33:02.435913+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 1.3117
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4R24.olean Exp4R24.lean
+Hypothesis / Goal: Compile Exp4R24.lean (Restricted Burnside Theorem R_2_4_order_le_4096!)
+
+--- STDOUT ---
+Exp4R24.lean:289:10: error(lean.unknownIdentifier): Unknown identifier `hMN`
+Exp4R24.lean:352:38: error: Type mismatch
+  (lcs G 2).one_mem
+has type
+  (lcs G 2).carrier 1
+but is expected to have type
+  (lcs G (1 + 1)).carrier ((evalGenList4 [c] [])⁻¹ * 1)
+Exp4R24.lean:353:24: error: Expected type must not contain free variables
+  0 < [comm b a].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:353:40: error: Expected type must not contain free variables
+  0 < [comm b a].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:353:56: error: Expected type must not contain free variables
+  0 < [comm b a].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:355:23: error(lean.unknownIdentifier): Unknown identifier `exp4_inv_eq_cube`
+Exp4R24.lean:359:23: error: Expected type must not contain free variables
+  0 < [comm b a].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:362:38: error: Type mismatch
+  (lcs G 2).one_mem
+has type
+  (lcs G 2).carrier 1
+but is expected to have type
+  (lcs G (1 + 1)).carrier ((evalGenList4 [c] [])⁻¹ * 1)
+Exp4R24.lean:379:23: error: Expected type must not contain free variables
+  0 < [comm (comm (comm b a) a) a, comm (comm (comm b a) a) b, comm (comm (comm b a) b) b].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:382:23: error: Expected type must not contain free variables
+  1 < [comm (comm (comm b a) a) a, comm (comm (comm b a) a) b, comm (comm (comm b a) b) b].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:385:23: error: Expected type must not contain free variables
+  1 < [comm (comm (comm b a) a) a, comm (comm (comm b a) a) b, comm (comm (comm b a) b) b].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:389:23: error: Expected type must not contain free variables
+  2 < [comm (comm (comm b a) a) a, comm (comm (comm b a) a) b, comm (comm (comm b a) b) b].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:406:23: error: Expected type must not contain free variables
+  1 < [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:412:23: error: Expected type must not contain free variables
+  0 < [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:416:23: error: Expected type must not contain free variables
+  0 < [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:416:39: error: Expected type must not contain free variables
+  1 < [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:422:23: error: Expected type must not contain free variables
+  1 < [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:428:23: error: Expected type must not contain free variables
+  0 < [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:434:23: error: Expected type must not contain free variables
+  0 < [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:434:39: error: Expected type must not contain free variables
+  1 < [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)].length
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Exp4R24.lean:455:19: error: unsolved goals
+case cons
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+hgen : ∀ (g : G), ∃ w, evalGenList4 [a, b] w = g
+left✝³ : GenLCSMod 0 [a, b]
+left✝² : GenLCSMod 1 [comm b a]
+left✝¹ : GenLCSMod 2 [comm (comm b a) a, comm (comm b a) b]
+left✝ : GenLCSMod 3 [comm (comm (comm b a) a) a, comm (comm (comm b a) a) b, comm (comm (comm b a) b) b]
+hG4 : GenLCSMod 4 [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)]
+hG5 :
+  GenLCSMod (4 + 1)
+    (List.flatMap (fun a_1 => List.map (fun g => comm a_1 g) [a, b])
+      [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)])
+x : G
+hx : (lcs G 5).carrier x
+i :
+  Fin
+    (List.flatMap (fun a_1 => List.map (fun g => comm a_1 g) [a, b])
+        [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)]).length
+ws :
+  List
+    (Fin
+      (List.flatMap (fun a_1 => List.map (fun g => comm a_1 g) [a, b])
+          [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)]).length)
+ih :
+  (lcs G (4 + 1 + 1)).carrier
+      ((evalGenList4
+            (List.flatMap (fun a_1 => List.map (fun g => comm a_1 g) [a, b])
+              [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)])
+            ws)⁻¹ *
+        x) →
+    quotMk ⋯
+        (evalGenList4
+          (List.flatMap (fun a_1 => List.map (fun g => comm a_1 g) [a, b])
+            [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)])
+          ws) =
+      1
+hw :
+  (lcs G (4 + 1 + 1)).carrier
+    ((evalGenList4
+          (List.flatMap (fun a_1 => List.map (fun g => comm a_1 g) [a, b])
+            [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)])
+          (i :: ws))⁻¹ *
+      x)
+⊢ (lcs G (4 + 1 + 1)).carrier
+    ((evalGenList4
+          (List.flatMap (fun a_1 => List.map (fun g => comm a_1 g) [a, b])
+            [comm (comm (comm (comm b a) a) a) b, comm (comm (comm b a) a) (comm b a)])
+          ws)⁻¹ *
+      x)
+Exp4R24.lean:508:2: error: No goals to be solved
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

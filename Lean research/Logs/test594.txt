@@ -1,0 +1,23 @@
+=== TEST 594 ===
+Timestamp (UTC): 2026-12-25T09:58:50.260791+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2158
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit13.lean
+Hypothesis / Goal: Axiom audit of SanovNilpotent.lean: confirm zero sorryAx, zero native_decide, zero custom axioms
+
+--- STDOUT ---
+'BurnsideFiniteness.quotExp4Group' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.finite_of_normal_and_quot' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.sanov_exp4_finite_of_cover_chain' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.exp4_abelian_coset_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.sanov_nilpotent_chain_finite' depends on axioms: [propext, Quot.sound]
+'BurnsideFiniteness.exp4_comm_sq_eq_mul_involutions' does not depend on any axioms
+'BurnsideFiniteness.exp4_abelian_has_cover_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 13 axiom audit.

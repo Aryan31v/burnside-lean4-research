@@ -1,0 +1,64 @@
+=== TEST 606 ===
+Timestamp (UTC): 2026-12-25T10:05:56.888825+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 2.6977
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Engel.olean Exp4Engel.lean
+Hypothesis / Goal: Compile Exp4Engel.lean: [x,y]^2 ∈ γ_3, universal exp-2 lower central factors (k≥1), sharpened 2^r cover, sharp |B(2,4)/γ_3| ≤ 32
+
+--- STDOUT ---
+Exp4Engel.lean:364:44: error: No goals to be solved
+Exp4Engel.lean:388:66: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 2
+  d ≥ 0
+  d - e ≥ 1
+where
+ d := ↑[a, b].length
+ e := ↑↑i
+Exp4Engel.lean:439:16: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  comm b (gpow a ↑d0)
+in the target expression
+  b * gpow a ↑d0 = gpow a ↑d0 * b * gpow (comm b a) ↑d0
+
+case inr
+G : Type u
+inst✝ : Class2Exp4Group G
+a b : G
+hgen : ∀ (g : G), ∃ w, evalGenList4 [a, b] w = g
+hcz : ∀ (x y z : G), comm x y * z = z * comm x y
+hsq : comm a b * comm a b = 1
+qReps : List G := List.map (evalExp4 [a, b]) (allExp4 2)
+zElems : List G := [1, comm a b]
+w : List (Fin [a, b].length)
+hba : comm b a = comm a b
+i : Fin [a, b].length
+us : List (Fin [a, b].length)
+ds : List (Fin 4)
+z : G
+hz : z = 1 ∨ z = comm a b
+c : G
+hc : inCenter c
+d0 d1 : Fin 4
+hlen : [d0, d1].length = 2
+heq : evalGenList4 [a, b] us = evalExp4 [a, b] [d0, d1] * z
+hstep : [a, b].get i * evalExp4 [a, b] [d0, d1] = evalExp4 [a, b] (incMod4 ↑i [d0, d1]) * c
+hpow_comm : ∀ (n : Nat), comm b (gpow a n) = gpow (comm a b) n
+hpow_z : ∀ (n : Nat), gpow (comm a b) n = 1 ∨ gpow (comm a b) n = comm a b
+hz_mul : ∀ (x y : G), x = 1 ∨ x = comm a b → y = 1 ∨ y = comm a b → x * y = 1 ∨ x * y = comm a b
+hi1 : ↑i = 1
+hgi : [a, b].get i = b
+hmod : b * gpow b ↑d1 = gpow b ((↑d1 + 1) % 4)
+hswap : b * gpow a ↑d0 = gpow a ↑d0 * b * gpow (comm b a) ↑d0
+⊢ b * (gpow a ↑d0 * (gpow b ↑d1 * 1) * z) =
+    evalExp4 [a, b]
+        (if (1 == 0) = true then [⟨(↑d0 + 1) % 4, ⋯⟩, d1]
+        else d0 :: if (1 - 1 == 0) = true then [⟨(↑d1 + 1) % 4, ⋯⟩] else [d1]) *
+      (gpow (comm a b) ↑d0 * z)
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 15: fixed section instance, calc steps, and incMod2 cases.

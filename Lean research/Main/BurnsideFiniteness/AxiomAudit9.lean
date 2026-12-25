@@ -1,0 +1,9 @@
+import SanovCosetPush
+
+#print axioms BurnsideFiniteness.normInter
+#print axioms BurnsideFiniteness.sq_mem_normInter
+#print axioms BurnsideFiniteness.normInter_conj_mem_normInter
+#print axioms BurnsideFiniteness.sanov_ext_normInter_finite
+#print axioms BurnsideFiniteness.sanov_ext_C4_finite
+#print axioms BurnsideFiniteness.sanov_ext_C4_bound_eq_28
+#print axioms BurnsideFiniteness.sanov_coset_rep_reduce

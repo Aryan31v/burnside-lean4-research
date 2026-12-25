@@ -1,0 +1,73 @@
+=== TEST 596 ===
+Timestamp (UTC): 2026-12-25T10:01:05.826923+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 1.5080
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovLCS.olean SanovLCS.lean
+Hypothesis / Goal: Compile SanovLCS.lean: commutator algebra, Hall-Witt identity, lower central series, factor cover step, sanov_lcs_nilpotent_finite
+
+--- STDOUT ---
+SanovLCS.lean:67:15: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a⁻¹⁻¹
+in the target expression
+  x⁻¹ * y * x * y⁻¹ = x⁻¹ * (y * x * y⁻¹ * x⁻¹) * x
+
+G : Type u
+inst✝ : MyGroup G
+x y : G
+⊢ x⁻¹ * y * x * y⁻¹ = x⁻¹ * (y * x * y⁻¹ * x⁻¹) * x
+SanovLCS.lean:76:15: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a⁻¹⁻¹
+in the target expression
+  x * y⁻¹ * x⁻¹ * y = y⁻¹ * (y * x * y⁻¹ * x⁻¹) * y
+
+G : Type u
+inst✝ : MyGroup G
+x y : G
+⊢ x * y⁻¹ * x⁻¹ * y = y⁻¹ * (y * x * y⁻¹ * x⁻¹) * y
+SanovLCS.lean:98:3: error: unknown tactic
+SanovLCS.lean:96:40: error: unsolved goals
+G : Type u
+inst✝ : MyGroup G
+x y z : G
+⊢ x * z * x⁻¹ * y * x * (y * x * y⁻¹ * z * y)⁻¹ * (y * x * y⁻¹ * z * y * (z * y * z⁻¹ * x * z)⁻¹) *
+      (z * y * z⁻¹ * x * z * (x * z * x⁻¹ * y * x)⁻¹) =
+    1
+SanovLCS.lean:225:63: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+k : Nat
+x y : G
+hx : (lcs G k).carrier x
+hy : (lcs G k).carrier y
+⊢ y * (x * (x⁻¹ * (y⁻¹ * (x * y)))) = y * (x * (x⁻¹ * (y⁻¹ * (x * (y * (x⁻¹ * (y⁻¹ * (y * x))))))))
+SanovLCS.lean:221:2: error: unsolved goals
+case refine_2.calc.step
+G : Type u
+inst✝ : Exp4Group G
+k : Nat
+x y : G
+hx : (lcs G k).carrier x
+hy : (lcs G k).carrier y
+⊢ y * x * (x⁻¹ * y⁻¹ * x * y * (y * x)⁻¹ * (y * x)) = y * x * (x⁻¹ * y⁻¹ * (x * y * x⁻¹ * y⁻¹) * (y * x))
+SanovLCS.lean:226:52: warning: This simp argument is unused:
+  mul_left_inv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SanovLCS.lean:226:66: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, mul_left_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 14: fixed hall_witt factorization and lcs_mul_swap.

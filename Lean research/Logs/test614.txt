@@ -1,0 +1,20 @@
+=== TEST 614 ===
+Timestamp (UTC): 2026-12-25T10:13:06.306767+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.1757
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit18.lean
+Hypothesis / Goal: Axiom audit of Exp4Class4.lean
+
+--- STDOUT ---
+'BurnsideFiniteness.exp4_comm_sq_eq_triple_abstract' depends on axioms: [propext]
+'BurnsideFiniteness.exp4_comm_sq_eq_triple_mod_lcs5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp4_ca_sq_eq_caaa_mod_lcs5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.exp4_cb_sq_eq_cbbb_mod_lcs5' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

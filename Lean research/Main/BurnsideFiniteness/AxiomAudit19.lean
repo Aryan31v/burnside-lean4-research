@@ -1,0 +1,8 @@
+import Exp4Class5Rels
+
+#print axioms BurnsideFiniteness.exp4_sq_mul_eq_dyy_abstract
+#print axioms BurnsideFiniteness.exp4_comm_b_asq_mem_lcs2
+#print axioms BurnsideFiniteness.exp4_b_asq_eq_ca_mod_lcs3
+#print axioms BurnsideFiniteness.exp4_comm_asq_mem_add2
+#print axioms BurnsideFiniteness.exp4_caaa_eq_cabb_mod_lcs5
+#print axioms BurnsideFiniteness.exp4_cbbb_eq_cbaa_mod_lcs5

@@ -1,0 +1,18 @@
+=== TEST 87 ===
+Timestamp (UTC): 2026-12-25T08:58:36.267269+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.0861
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /usr/bin/python3 run_test.py --group B25_nilp_class3 --mode hlt --max-cosets 5000 --max-steps 500 --w-coset 0.5 --w-undef 1.0
+Hypothesis / Goal: B25_nilp_class3 (5^5=3125) probe: mode=hlt, w_coset=0.5, w_undef=1.0
+
+--- STDOUT ---
+group=B25_nilp_class3 policy=hlt_wc0.5_wu1.0_eps0.0_s0 converged=False index=None live=4381 total_def=5000 max_live=4381 coinc=619 steps=3 time=0.0210s relators=8 subgens=0
+notes=Exceeded max_cosets during HLT scan
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Probe convergence / peak live cosets on 2-gen nilpotent class-3 exponent-5 quotient.

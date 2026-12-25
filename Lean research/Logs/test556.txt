@@ -1,0 +1,22 @@
+=== TEST 556 ===
+Timestamp (UTC): 2026-12-25T09:42:16.409866+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.3654
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/SanovAlternation.olean SanovAlternation.lean
+Hypothesis / Goal: Verify SanovAlternation.lean (involution-commutators, double-comm vanishing, Sanov rewrites) with zero sorry
+
+--- STDOUT ---
+SanovAlternation.lean:70:59: error: unsolved goals
+case calc.step
+G : Type u
+inst✝ : Exp4Group G
+a h : G
+⊢ h⁻¹ * a⁻¹ * h⁻¹ * a⁻¹ * h⁻¹ * (a * a) = h⁻¹ * (a * (a * a)) * h⁻¹ * (a * (a * a)) * h⁻¹ * (a * a)
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

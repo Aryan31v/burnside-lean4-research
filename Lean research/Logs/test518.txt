@@ -1,0 +1,21 @@
+=== TEST 518 ===
+Timestamp (UTC): 2026-12-25T09:30:49.533485+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.1200
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean AxiomAudit.lean
+Hypothesis / Goal: Audit axioms of all BurnsideFiniteness theorems (confirm zero sorryAx, zero native_decide)
+
+--- STDOUT ---
+AxiomAudit.lean:5:0: error: unknown module prefix 'SanovStep'
+
+No directory 'SanovStep' or file 'SanovStep.olean' in the search path entries:
+/home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness/.build
+/home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/lib/lean
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

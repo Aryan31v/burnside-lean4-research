@@ -1,0 +1,210 @@
+=== TEST 626 ===
+Timestamp (UTC): 2026-12-25T10:26:08.061485+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.8988
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Class6.olean Exp4Class6.lean
+Hypothesis / Goal: Compile Exp4Class6.lean (all 4 generators of γ_6/γ_7 vanish!)
+
+--- STDOUT ---
+Exp4Class6.lean:127:38: error: Type mismatch
+  Eq.symm (comm_inv_swap c x)
+has type
+  comm x c = (comm c x)⁻¹
+but is expected to have type
+  d⁻¹ = comm x c
+Exp4Class6.lean:169:34: error: Type mismatch
+  Eq.symm (comm_inv_swap ca a)
+has type
+  comm a ca = (comm ca a)⁻¹
+but is expected to have type
+  caa⁻¹ = comm a ca
+Exp4Class6.lean:291:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c'
+in the target expression
+  quotMk ⋯ cb' = (quotMk ⋯ cb)⁻¹
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+hswap :
+  have c := comm a b;
+  have ca := comm c b;
+  quotMk ⋯ (comm (comm ca c) b) = 1
+c : G := comm b a
+cb : G := comm c b
+c' : G := comm a b
+cb' : G := comm c' b
+hc_lcs1 : (lcs G 1).carrier c
+hcb_lcs2 : (lcs G 2).carrier cb
+hccb_lcs4 : (lcs G 4).carrier (comm cb c)
+h1 : quotMk ⋯ c' = (quotMk ⋯ c)⁻¹
+hm : (lcs G 2).carrier (c⁻¹⁻¹ * c')
+n : G := c⁻¹⁻¹ * c'
+hc'_eq : c' = c⁻¹ * n
+⊢ quotMk ⋯ cb' = (quotMk ⋯ cb)⁻¹
+Exp4Class6.lean:324:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  quotMk ⋯ (conj cb (comm cb⁻¹ c'))
+in the target expression
+  quotMk ⋯ (conj cb (comm cb⁻¹ c') * comm cb c') = quotMk ⋯ 1
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+hswap :
+  have c := comm a b;
+  have ca := comm c b;
+  quotMk ⋯ (comm (comm ca c) b) = 1
+c : G := comm b a
+cb : G := comm c b
+c' : G := comm a b
+cb' : G := comm c' b
+hc_lcs1 : (lcs G 1).carrier c
+hcb_lcs2 : (lcs G 2).carrier cb
+hccb_lcs4 : (lcs G 4).carrier (comm cb c)
+h1 : quotMk ⋯ c' = (quotMk ⋯ c)⁻¹
+hcb'_eq : quotMk ⋯ cb' = (quotMk ⋯ cb)⁻¹
+hcb'_mem : (lcs G 2).carrier cb'
+hdiff_cb : (lcs G 3).carrier (cb⁻¹⁻¹ * cb')
+n1 : G := cb⁻¹⁻¹ * cb'
+hcb_eq : cb' = cb⁻¹ * n1
+hn1_1 : quotMk ⋯ (conj cb⁻¹ (comm n1 c')) = 1
+hmul : comm (cb * cb⁻¹) c' = 1
+h0 : quotMk ⋯ (conj cb (comm cb⁻¹ c') * comm cb c') = quotMk ⋯ 1
+hconj : quotMk ⋯ (conj cb (comm cb⁻¹ c')) = quotMk ⋯ (comm cb⁻¹ c')
+⊢ quotMk ⋯ (comm cb⁻¹ c') = (quotMk ⋯ (comm cb c'))⁻¹
+Exp4Class6.lean:351:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  quotMk ⋯ (conj c (comm cb c⁻¹))
+in the target expression
+  quotMk ⋯ (comm cb c * conj c (comm cb c⁻¹)) = quotMk ⋯ 1
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+hswap :
+  have c := comm a b;
+  have ca := comm c b;
+  quotMk ⋯ (comm (comm ca c) b) = 1
+c : G := comm b a
+cb : G := comm c b
+c' : G := comm a b
+cb' : G := comm c' b
+hc_lcs1 : (lcs G 1).carrier c
+hcb_lcs2 : (lcs G 2).carrier cb
+hccb_lcs4 : (lcs G 4).carrier (comm cb c)
+h1 : quotMk ⋯ c' = (quotMk ⋯ c)⁻¹
+hcb'_eq : quotMk ⋯ cb' = (quotMk ⋯ cb)⁻¹
+hcb'_mem : (lcs G 2).carrier cb'
+hdiff_cb : (lcs G 3).carrier (cb⁻¹⁻¹ * cb')
+n1 : G := cb⁻¹⁻¹ * cb'
+hcb_eq : cb' = cb⁻¹ * n1
+hstep1 : quotMk ⋯ (comm cb' c') = (quotMk ⋯ (comm cb c'))⁻¹
+hdiff_c : (lcs G 2).carrier (c⁻¹⁻¹ * c')
+n2 : G := c⁻¹⁻¹ * c'
+hc'_eq : c' = c⁻¹ * n2
+hn2_1 : quotMk ⋯ (conj c⁻¹ (comm cb n2)) = 1
+hmul : comm cb (c * c⁻¹) = 1
+h0 : quotMk ⋯ (comm cb c * conj c (comm cb c⁻¹)) = quotMk ⋯ 1
+hconj : quotMk ⋯ (conj c (comm cb c⁻¹)) = quotMk ⋯ (comm cb c⁻¹)
+⊢ quotMk ⋯ (comm cb c⁻¹) = (quotMk ⋯ (comm cb c))⁻¹
+Exp4Class6.lean:389:40: error: Type mismatch
+  Eq.symm (comm_inv_swap x b)
+has type
+  comm b x = (comm x b)⁻¹
+but is expected to have type
+  (comm x b)⁻¹ = comm b x
+Exp4Class6.lean:498:4: error: Type mismatch
+  exp4_ccb_b_eq_one_mod_lcs6 a b
+has type
+  have c := comm b a;
+  have cb := comm c b;
+  quotMk ⋯ (comm (comm cb c) b) = 1
+but is expected to have type
+  quotMk ⋯ (comm (comm (comm (comm b a) b) (comm b a)) b) = quotMk ⋯ (comm (comm (comm (comm b a) a) (comm b a)) b)
+Exp4Class6.lean:537:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  quotMk ⋯ (conj ca (comm ca⁻¹ c))
+in the target expression
+  quotMk ⋯ (conj ca (comm ca⁻¹ c) * comm ca c) = quotMk ⋯ 1
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+N : Subgrp G := lcs G 6
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+c : G := comm b a
+ca : G := comm c a
+hc_lcs1 : (lcs G 1).carrier c
+hca_lcs2 : (lcs G 2).carrier ca
+hcaa_lcs3 : (lcs G 3).carrier (comm ca a)
+hcca_lcs4 : (lcs G 4).carrier (comm ca c)
+hconj5 : ∀ (z : G), (lcs G 5).carrier z → ∀ (g : G), π (conj g z) = π z
+hw_π : π (conj ca (comm a (comm ca⁻¹ c))) * π (conj c (comm ca (comm c⁻¹ a))) * π (conj a (comm c (comm a⁻¹ ca))) = 1
+hmem : (lcs G 5).carrier (comm a (comm ca⁻¹ c))
+hmul : comm (ca * ca⁻¹) c = 1
+h0 : quotMk ⋯ (conj ca (comm ca⁻¹ c) * comm ca c) = quotMk ⋯ 1
+hconj : quotMk ⋯ (conj ca (comm ca⁻¹ c)) = quotMk ⋯ (comm ca⁻¹ c)
+⊢ quotMk ⋯ (comm ca⁻¹ c) = (quotMk ⋯ (comm ca c))⁻¹
+Exp4Class6.lean:580:47: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a⁻¹ * ?a
+in the target expression
+  1 * ca⁻¹ * ca = 1
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+N : Subgrp G := lcs G 6
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+c : G := comm b a
+ca : G := comm c a
+hc_lcs1 : (lcs G 1).carrier c
+hca_lcs2 : (lcs G 2).carrier ca
+hcaa_lcs3 : (lcs G 3).carrier (comm ca a)
+hcca_lcs4 : (lcs G 4).carrier (comm ca c)
+hconj5 : ∀ (z : G), (lcs G 5).carrier z → ∀ (g : G), π (conj g z) = π z
+hw_π : π (conj ca (comm a (comm ca⁻¹ c))) * π (conj c (comm ca (comm c⁻¹ a))) * π (conj a (comm c (comm a⁻¹ ca))) = 1
+ht1 : π (conj ca (comm a (comm ca⁻¹ c))) = π (comm (comm ca c) a)
+hmem : (lcs G 5).carrier (comm ca (comm c⁻¹ a))
+h1 : quotMk ⋯ (comm c⁻¹ a) = (quotMk ⋯ ca)⁻¹
+hdiff : (lcs G 3).carrier (ca⁻¹⁻¹ * comm c⁻¹ a)
+n : G := ca⁻¹⁻¹ * comm c⁻¹ a
+heq_n : comm c⁻¹ a = ca⁻¹ * n
+hn1 : π (conj ca⁻¹ (comm ca n)) = 1
+⊢ 1 * ca⁻¹ * ca = 1
+Exp4Class6.lean:681:22: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  quotMk ⋯ (comm (comm (comm (comm b a) a) a) (comm b a))
+in the target expression
+  π (comm caa c) = 1
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+N : Subgrp G := lcs G 6
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+c : G := comm b a
+ca : G := comm c a
+caa : G := comm ca a
+hc_lcs1 : (lcs G 1).carrier c
+hca_lcs2 : (lcs G 2).carrier ca
+hcaa_lcs3 : (lcs G 3).carrier caa
+hcaaa_lcs4 : (lcs G 4).carrier (comm caa a)
+hcaab_lcs4 : (lcs G 4).carrier (comm caa b)
+hconj5 : ∀ (z : G), (lcs G 5).carrier z → ∀ (g : G), π (conj g z) = π z
+hw_π :
+  π (conj caa (comm b (comm caa⁻¹ a))) * π (conj a (comm caa (comm a⁻¹ b))) * π (conj b (comm a (comm b⁻¹ caa))) = 1
+ht1 : π (conj caa (comm b (comm caa⁻¹ a))) = 1
+hmem : (lcs G 5).carrier (comm caa (comm a⁻¹ b))
+hdiff : (lcs G 2).carrier (c⁻¹ * comm a⁻¹ b)
+n : G := c⁻¹ * comm a⁻¹ b
+heq_n : comm a⁻¹ b = c * n
+hn1 : π (conj c (comm caa n)) = 1
+⊢ π (comm caa c) = 1
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

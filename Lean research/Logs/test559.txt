@@ -1,0 +1,17 @@
+=== TEST 559 ===
+Timestamp (UTC): 2026-12-25T09:42:40.923891+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.5102
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/SanovExtension.olean SanovExtension.lean
+Hypothesis / Goal: Verify fixed SanovExtension.lean (G^2->G finite-index bridge + abelian exp-4 <= 4^m bound) with zero sorry
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

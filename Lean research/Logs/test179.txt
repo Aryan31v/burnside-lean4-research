@@ -1,0 +1,18 @@
+=== TEST 179 ===
+Timestamp (UTC): 2026-12-25T09:06:23.521925+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.1887
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group B25_trunc_L2 --mode felsch --max-cosets 1000 --max-steps 1000
+Hypothesis / Goal: Rust B25_trunc_L2 probe: mode=felsch, max_cosets=1000
+
+--- STDOUT ---
+engine=rust group=B25_trunc_L2 policy=felsch_wc-1_wu0 converged=false index=None live=1000 total_def=1000 max_live=1000 coinc=0 steps=1000 time=0.187349s relators=16 subgens=0
+notes=Exceeded max_cosets during define
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

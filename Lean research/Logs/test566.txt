@@ -1,0 +1,126 @@
+=== TEST 566 ===
+Timestamp (UTC): 2026-12-25T09:46:00.996808+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 1.2695
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovAltWords.olean SanovAltWords.lean
+Hypothesis / Goal: Compile SanovAltWords.lean after fixing conj rewrite, Nat.strongRecOn, and subst r1
+
+--- STDOUT ---
+SanovAltWords.lean:256:70: error: Type mismatch
+  rfl
+has type
+  ?m.1491 = ?m.1491
+but is expected to have type
+  h0 * a * evalAlt a h1 (r1 :: rs') = evalAlt a h0 (h1 :: h1 :: r1 :: rs')
+SanovAltWords.lean:282:84: error: Type mismatch
+  rfl
+has type
+  ?m.1870 = ?m.1870
+but is expected to have type
+  h0 * a * evalAlt a (h1 * (a * a)) (r1 :: rs') = evalAlt a h0 (h1 :: h1 * (a * a) :: r1 :: rs')
+SanovAltWords.lean:294:57: error: Application type mismatch: The argument
+  hred
+has type
+  isSanovReduced a rs
+but is expected to have type
+  isSanovReduced a (r0 :: rs)
+in the application
+  ⟨?m.1988, hred⟩
+SanovAltWords.lean:298:86: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  d ≥ 2
+  d - e ≥ 0
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 0
+where
+ b := ↑n
+ c := ↑(h1 :: h2 :: h3 :: rest').length
+ d := ↑rs.length
+ e := ↑(h2 :: h3 :: rest').length
+SanovAltWords.lean:302:63: error: Type mismatch
+  rfl
+has type
+  ?m.2091 = ?m.2091
+but is expected to have type
+  h0 * a * evalAlt a r0 rs = evalAlt a h0 (h1 :: r0 :: rs)
+SanovAltWords.lean:390:4: error: unsolved goals
+case inl.inl
+G : Type u
+inst✝ : Exp4Group G
+H : Subgrp G
+a h : G
+ha2 : H.carrier (a * a)
+hH2 : ∀ (x : G), H.carrier x → x = 1 ∨ x = h
+hh : H.carrier h
+hh2 : h * h = 1
+hhi : h⁻¹ = h
+h_ahah : a * h * a * h = h * a * h * a ∨ a * h * a * h = h
+h0 : G
+hs : List G
+hh0 : H.carrier h0
+hhs : ∀ (h : G), h ∈ hs → H.carrier h
+rs : List G
+hr1_cases : h = 1 ∨ h = h
+hr1_ne1 : h ≠ 1
+left✝² : h ≠ a * a
+hr0 : H.carrier 1
+right✝ : isSanovReduced a [1]
+hrs : ∀ (h_1 : G), h_1 ∈ [h, 1] → H.carrier h_1
+left✝¹ : [h, 1].length ≤ hs.length
+hlen : [h, 1].length ≤ 2
+left✝ :
+  match [] with
+  | [] => True
+  | head :: tail => h ≠ 1 ∧ 1 ≠ h * (a * a)
+heq : evalAlt a h0 hs = evalAlt a 1 [h, 1]
+⊢ 1 * (a * (h * a)) = 1 ∨
+    1 * (a * (h * a)) = h ∨
+      1 * (a * (h * a)) = a ∨
+        1 * (a * (h * a)) = a * h ∨
+          1 * (a * (h * a)) = h * a ∨
+            1 * (a * (h * a)) = h * (a * h) ∨ 1 * (a * (h * a)) = a * (h * a) ∨ 1 * (a * (h * a)) = h * (a * (h * a))
+SanovAltWords.lean:392:33: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:392:36: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:392:41: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:392:49: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:396:33: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:396:36: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:396:41: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:402:30: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:402:33: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:402:36: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:402:45: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:403:25: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:403:28: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:403:31: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:404:16: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:404:25: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:404:33: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:405:16: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:405:21: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:405:29: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:406:17: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:406:21: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:406:31: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:407:20: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:409:30: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:409:33: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:409:36: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:410:25: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:410:28: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:410:31: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:411:16: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:411:25: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:411:33: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:412:16: error(lean.unknownIdentifier): Unknown identifier `h`
+SanovAltWords.lean:412:20: error(lean.unknownIdentifier): Unknown identifier `h`
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 9: zero sorry, zero native_decide.

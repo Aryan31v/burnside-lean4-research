@@ -1,0 +1,137 @@
+=== TEST 582 ===
+Timestamp (UTC): 2026-12-25T09:54:18.951784+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.6930
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/SanovSquareFree.olean SanovSquareFree.lean
+Hypothesis / Goal: Compile SanovSquareFree.lean: general block-square collapse law (any d ≥ 1), length-preserving evalAlt inverse, and binary-coset length-drop lemma
+
+--- STDOUT ---
+SanovSquareFree.lean:59:57: error: Application type mismatch: The argument
+  Eq.symm (evalAlt_mul_left a h0 k0 ks)
+has type
+  evalAlt a (h0 * k0) ks = h0 * evalAlt a k0 ks
+but is expected to have type
+  evalAlt a h0 [] * evalAlt a k0 ks = evalAlt a (h0 * k0) ks
+in the application
+  ⟨?m.78, Eq.symm (evalAlt_mul_left a h0 k0 ks)⟩
+SanovSquareFree.lean:97:33: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 1
+  b - c ≤ -1
+where
+ b := ↑ts.length
+ c := ↑(h1 :: hs).length
+SanovSquareFree.lean:157:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  evalAlt a h0 (r1 :: us ++ r1 :: (us ++ h_next :: tail))
+in the target expression
+  evalAlt a h0 (r1 :: us ++ (r1 :: us ++ h_next :: tail)) = h0 * (a * U * a * U * a) * evalAlt a h_next tail
+
+G : Type u
+inst✝ : Exp4Group G
+H : Subgrp G
+a : G
+ha2 : H.carrier (a * a)
+h0 r1 : G
+us : List G
+h_next : G
+tail : List G
+hh0 : H.carrier h0
+hr1 : H.carrier r1
+hus : ∀ (h : G), h ∈ us → H.carrier h
+hnext : H.carrier h_next
+htail : ∀ (h : G), h ∈ tail → H.carrier h
+U : G := evalAlt a r1 us
+u0 : G
+us' : List G
+hu0 : H.carrier u0
+hus' : ∀ (h : G), h ∈ us' → H.carrier h
+hulen : us'.length = us.length
+hu_eq : U⁻¹ = evalAlt a u0 us'
+p0 : G
+ps : List G
+hp0 : H.carrier p0
+hps : ∀ (h : G), h ∈ ps → H.carrier h
+hplen : ps.length = us.length
+hpeq : h0 * U⁻¹ = evalAlt a p0 ps
+q0 : G
+qs : List G
+hq0 : H.carrier q0
+hqs : ∀ (h : G), h ∈ qs → H.carrier h
+hqlen : qs.length = us.length + tail.length
+hqeq : U⁻¹ * evalAlt a h_next tail = evalAlt a q0 qs
+⊢ evalAlt a h0 (r1 :: us ++ (r1 :: us ++ h_next :: tail)) = h0 * (a * U * a * U * a) * evalAlt a h_next tail
+SanovSquareFree.lean:214:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  evalAlt a x1 ([x2] ++ [x2] ++ x4 :: x5 :: rest)
+in the target expression
+  h0 * a * evalAlt a x1 (x2 :: x2 :: x4 :: x5 :: rest) = h0 * a * evalAlt a s0 ss
+
+case inr.inl.refine_2
+G : Type u
+inst✝ : Exp4Group G
+H : Subgrp G
+a r1 r2 : G
+ha2 : H.carrier (a * a)
+hr1 : H.carrier r1
+hr2 : H.carrier r2
+h0 x1 x2 x4 x5 : G
+rest : List G
+hh0 : H.carrier h0
+hx1 : x1 = r1 ∨ x1 = r2
+hx2 : x2 = r1 ∨ x2 = r2
+hx4 : x4 = r1 ∨ x4 = r2
+hx5 : H.carrier x5
+hrest : ∀ (h : G), h ∈ rest → H.carrier h
+hx1m : H.carrier x1
+hx2m : H.carrier x2
+hx4m : H.carrier x4
+hx3 : x2 = r1 ∨ x2 = r2
+hx3m : H.carrier x2
+s0 : G
+ss : List G
+hs0 : H.carrier s0
+hss : ∀ (s : G), s ∈ ss → H.carrier s
+hlen : ss.length + 2 = ([x2] ++ [x2] ++ x4 :: x5 :: rest).length
+heq : evalAlt a x1 ([x2] ++ [x2] ++ x4 :: x5 :: rest) = evalAlt a s0 ss
+⊢ h0 * a * evalAlt a x1 (x2 :: x2 :: x4 :: x5 :: rest) = h0 * a * evalAlt a s0 ss
+SanovSquareFree.lean:225:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  evalAlt a x2 ([x3] ++ [x3] ++ x5 :: rest)
+in the target expression
+  h0 * a * (x1 * a * evalAlt a x2 (x3 :: x3 :: x5 :: rest)) = h0 * a * (x1 * a * evalAlt a s0 ss)
+
+case inr.inr.inl.refine_2
+G : Type u
+inst✝ : Exp4Group G
+H : Subgrp G
+a r1 r2 : G
+ha2 : H.carrier (a * a)
+hr1 : H.carrier r1
+hr2 : H.carrier r2
+h0 x1 x2 x3 x5 : G
+rest : List G
+hh0 : H.carrier h0
+hx1 : x1 = r1 ∨ x1 = r2
+hx2 : x2 = r1 ∨ x2 = r2
+hx3 : x3 = r1 ∨ x3 = r2
+hx5 : H.carrier x5
+hrest : ∀ (h : G), h ∈ rest → H.carrier h
+hx1m : H.carrier x1
+hx2m : H.carrier x2
+hx3m : H.carrier x3
+hx4 : x3 = r1 ∨ x3 = r2
+hx4m : H.carrier x3
+s0 : G
+ss : List G
+hs0 : H.carrier s0
+hss : ∀ (s : G), s ∈ ss → H.carrier s
+hlen : ss.length + 2 = ([x3] ++ [x3] ++ x5 :: rest).length
+heq : evalAlt a x2 ([x3] ++ [x3] ++ x5 :: rest) = evalAlt a s0 ss
+⊢ h0 * a * (x1 * a * evalAlt a x2 (x3 :: x3 :: x5 :: rest)) = h0 * a * (x1 * a * evalAlt a s0 ss)
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 12: pure Lean 4.37.0, zero sorry, zero native_decide.

@@ -1,0 +1,17 @@
+=== TEST 541 ===
+Timestamp (UTC): 2026-12-25T09:31:47.032523+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.3313
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean CoreGroup.lean
+Hypothesis / Goal: Clean kernel check: CoreGroup.lean
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

@@ -1,0 +1,18 @@
+=== TEST 263 ===
+Timestamp (UTC): 2026-12-25T09:10:10.874398+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.0035
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group B25_trunc_L1 --mode hlt --max-cosets 25000 --max-steps 2000
+Hypothesis / Goal: High-budget B25_trunc_L1 probe: mode=hlt, max_cosets=25000
+
+--- STDOUT ---
+engine=rust group=B25_trunc_L1 policy=hlt_wc-1_wu0 converged=false index=None live=25000 total_def=25000 max_live=25000 coinc=0 steps=7 time=0.001826s relators=4 subgens=0
+notes=Exceeded max_cosets in HLT scan
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

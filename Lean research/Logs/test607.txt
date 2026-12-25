@@ -1,0 +1,17 @@
+=== TEST 607 ===
+Timestamp (UTC): 2026-12-25T10:06:08.723139+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 1.7661
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Engel.olean Exp4Engel.lean
+Hypothesis / Goal: Compile Exp4Engel.lean: [x,y]^2 ∈ γ_3, universal exp-2 lower central factors (k≥1), sharpened 2^r cover, sharp |B(2,4)/γ_3| ≤ 32
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 15: fixed last 3 lines in exp4_class2_2gen_order_le_32.

@@ -1,0 +1,18 @@
+=== TEST 450 ===
+Timestamp (UTC): 2026-12-25T09:20:32.742698+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.0132
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/kb_rust/target/release/kb_rust --group Heisenberg_F5 --order inv_shortlex --policy shortest --max-rules 150 --max-rule-len 20 --max-steps 3000
+Hypothesis / Goal: KB sweep on Heisenberg_F5: order=inv_shortlex, policy=shortest
+
+--- STDOUT ---
+engine=kb_rust group=Heisenberg_F5 order=inv_shortlex policy=shortest converged=false active_rules=55 rules_created=89 pairs_processed=3000 max_rule_len=10 time=0.010722s
+notes=Reached max_steps
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

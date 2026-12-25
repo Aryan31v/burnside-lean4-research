@@ -1,0 +1,64 @@
+=== TEST 612 ===
+Timestamp (UTC): 2026-12-25T10:12:33.335126+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 2.8834
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Class4.olean Exp4Class4.lean
+Hypothesis / Goal: Compile Exp4Class4.lean: universal [c,a]^2 ≡ [c,a,a,a] (mod γ_6) for c ∈ γ_2
+
+--- STDOUT ---
+Exp4Class4.lean:50:5: warning: Variable name `hca_a_c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hca_a_c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exp4Class4.lean:272:45: error: No goals to be solved
+Exp4Class4.lean:272:13: error: unsolved goals
+case zero
+G : Type u
+inst✝ : Exp4Group G
+c : G
+hc : (lcs G 1).carrier c
+a : G
+N : Subgrp G := lcs G 5
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+hca_lcs : (lcs G 2).carrier (comm c a)
+hcaa_lcs : (lcs G 3).carrier (comm (comm c a) a)
+hcaaa_lcs : (lcs G 4).carrier (comm (comm (comm c a) a) a)
+hcca_lcs : (lcs G 4).carrier (comm (comm c a) c)
+hc2_lcs : (lcs G 3).carrier (c * c)
+hc2_a_lcs : (lcs G 4).carrier (comm (c * c) a)
+hsq1 : ∀ (k : Nat), 1 ≤ k → ∀ (z : G), (lcs G k).carrier z → (lcs G 5).carrier (z * z) → π z * π z = 1
+i j : Nat
+hi : 5 ≤ i + j + 1
+u v : G
+hu : (lcs G i).carrier u
+hv : (lcs G j).carrier v
+hswap : (u * v)⁻¹ * (v * u) = comm v⁻¹ u⁻¹
+hmem : (lcs G (j + i + 1)).carrier (comm v⁻¹ u⁻¹)
+hd : (lcs G 0).carrier (comm v⁻¹ u⁻¹)
+e : Nat
+hed : e ≤ 0
+he : e = 0
+⊢ (lcs G e).carrier (comm v⁻¹ u⁻¹)
+Exp4Class4.lean:298:4: error: Application type mismatch: The argument
+  hsq1 4 (of_decide_eq_true (id (Eq.refl true))) (comm (c * c) a) hc2_a_lcs
+    (exp4_lcs_sq_mem_next 4 (of_decide_eq_true (id (Eq.refl true))) (comm (c * c) a) hc2_a_lcs)
+has type
+  π (comm (c * c) a) * π (comm (c * c) a) = 1
+but is expected to have type
+  comm (?m.435 * ?m.435) ?m.434 * comm (?m.435 * ?m.435) ?m.434 = 1
+in the application
+  exp4_comm_sq_eq_triple_abstract ?m.443 ?m.451 ?m.461 ?m.473 ?m.487 ?m.496 ?m.504 ?m.512 ?m.522 ?m.534 ?m.543 ?m.549
+    ?m.555 ?m.564 ?m.570 ?m.576 ?m.582 ?m.590 ?m.602
+    (hsq1 4 (of_decide_eq_true (id (Eq.refl true))) (comm (c * c) a) hc2_a_lcs
+      (exp4_lcs_sq_mem_next 4 (of_decide_eq_true (id (Eq.refl true))) (comm (c * c) a) hc2_a_lcs))
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

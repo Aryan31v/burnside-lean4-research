@@ -1,0 +1,210 @@
+=== TEST 618 ===
+Timestamp (UTC): 2026-12-25T10:18:04.670300+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.6650
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Class5HW.olean Exp4Class5HW.lean
+Hypothesis / Goal: Compile Exp4Class5HW.lean: Hall-Witt weight-5 identities caba≡caab*cca, cab≡cba, cbaa≡caab*cca, cbbb≡caab*cca
+
+--- STDOUT ---
+Exp4Class5HW.lean:47:32: warning: Variable name `hu'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exp4Class5HW.lean:66:5: warning: Variable name `hdrop` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hdrop
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exp4Class5HW.lean:125:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  quotMk ⋯ (conj ca (comm b (comm ca⁻¹ a)))
+in the target expression
+  π (conj ca (comm b (comm ca⁻¹ a))) = π (comm caa b)
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+N : Subgrp G := lcs G 5
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+c : G := comm b a
+ca : G := comm c a
+caa : G := comm ca a
+cab : G := comm ca b
+hc_lcs1 : (lcs G 1).carrier c
+hca_lcs2 : (lcs G 2).carrier ca
+hcaa_lcs3 : (lcs G 3).carrier caa
+hcab_lcs3 : (lcs G 3).carrier cab
+hcaab_lcs4 : (lcs G 4).carrier (comm caa b)
+hcaba_lcs4 : (lcs G 4).carrier (comm cab a)
+hcca_lcs4 : (lcs G 4).carrier (comm ca c)
+hw : conj ca (comm b (comm ca⁻¹ a)) * conj a (comm ca (comm a⁻¹ b)) * conj b (comm a (comm b⁻¹ ca)) = 1
+hw_π : π (conj ca (comm b (comm ca⁻¹ a))) * π (conj a (comm ca (comm a⁻¹ b))) * π (conj b (comm a (comm b⁻¹ ca))) = 1
+hmem : (lcs G 4).carrier (comm b (comm ca⁻¹ a))
+⊢ π (conj ca (comm b (comm ca⁻¹ a))) = π (comm caa b)
+Exp4Class5HW.lean:139:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  quotMk ⋯ (conj a (comm ca (comm a⁻¹ b)))
+in the target expression
+  π (conj a (comm ca (comm a⁻¹ b))) = π (comm ca c)
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+N : Subgrp G := lcs G 5
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+c : G := comm b a
+ca : G := comm c a
+caa : G := comm ca a
+cab : G := comm ca b
+hc_lcs1 : (lcs G 1).carrier c
+hca_lcs2 : (lcs G 2).carrier ca
+hcaa_lcs3 : (lcs G 3).carrier caa
+hcab_lcs3 : (lcs G 3).carrier cab
+hcaab_lcs4 : (lcs G 4).carrier (comm caa b)
+hcaba_lcs4 : (lcs G 4).carrier (comm cab a)
+hcca_lcs4 : (lcs G 4).carrier (comm ca c)
+hw : conj ca (comm b (comm ca⁻¹ a)) * conj a (comm ca (comm a⁻¹ b)) * conj b (comm a (comm b⁻¹ ca)) = 1
+hw_π : π (conj ca (comm b (comm ca⁻¹ a))) * π (conj a (comm ca (comm a⁻¹ b))) * π (conj b (comm a (comm b⁻¹ ca))) = 1
+ht1 : π (conj ca (comm b (comm ca⁻¹ a))) = π (comm caa b)
+hmem : (lcs G 4).carrier (comm ca (comm a⁻¹ b))
+⊢ π (conj a (comm ca (comm a⁻¹ b))) = π (comm ca c)
+Exp4Class5HW.lean:146:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  quotMk ⋯ (conj b (comm a (comm b⁻¹ ca)))
+in the target expression
+  π (conj b (comm a (comm b⁻¹ ca))) = π (comm cab a)
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+N : Subgrp G := lcs G 5
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+c : G := comm b a
+ca : G := comm c a
+caa : G := comm ca a
+cab : G := comm ca b
+hc_lcs1 : (lcs G 1).carrier c
+hca_lcs2 : (lcs G 2).carrier ca
+hcaa_lcs3 : (lcs G 3).carrier caa
+hcab_lcs3 : (lcs G 3).carrier cab
+hcaab_lcs4 : (lcs G 4).carrier (comm caa b)
+hcaba_lcs4 : (lcs G 4).carrier (comm cab a)
+hcca_lcs4 : (lcs G 4).carrier (comm ca c)
+hw : conj ca (comm b (comm ca⁻¹ a)) * conj a (comm ca (comm a⁻¹ b)) * conj b (comm a (comm b⁻¹ ca)) = 1
+hw_π : π (conj ca (comm b (comm ca⁻¹ a))) * π (conj a (comm ca (comm a⁻¹ b))) * π (conj b (comm a (comm b⁻¹ ca))) = 1
+ht1 : π (conj ca (comm b (comm ca⁻¹ a))) = π (comm caa b)
+ht2 : π (conj a (comm ca (comm a⁻¹ b))) = π (comm ca c)
+hb_ca_lcs3 : (lcs G 3).carrier (comm b⁻¹ ca)
+hmem : (lcs G 4).carrier (comm a (comm b⁻¹ ca))
+⊢ π (conj b (comm a (comm b⁻¹ ca))) = π (comm cab a)
+Exp4Class5HW.lean:182:25: error: Application type mismatch: The argument
+  hw_π
+has type
+  π (comm caa b) * π (comm ca c) * π (comm cab a) = 1
+but is expected to have type
+  π (comm cab a) * (π (comm caa b) * π (comm ca c)) = 1
+in the application
+  eq_inv_of_mul_eq_one hw_π
+Exp4Class5HW.lean:233:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  quotMk ⋯ (comm (comm c⁻¹ a) b)
+in the target expression
+  (π (comm (comm c⁻¹ a) b))⁻¹ = π (comm ca b)
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+N : Subgrp G := lcs G 4
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+c : G := comm b a
+ca : G := comm c a
+cb : G := comm c b
+hc_lcs1 : (lcs G 1).carrier c
+hca_lcs2 : (lcs G 2).carrier ca
+hcb_lcs2 : (lcs G 2).carrier cb
+hcab_lcs3 : (lcs G 3).carrier (comm ca b)
+hcba_lcs3 : (lcs G 3).carrier (comm cb a)
+hconj3 : ∀ (z : G), (lcs G 3).carrier z → ∀ (g : G), π (conj g z) = π z
+hself3 : ∀ (z : G), (lcs G 3).carrier z → (π z)⁻¹ = π z
+hw_π : π (conj c (comm b (comm c⁻¹ a))) * π (conj a (comm c (comm a⁻¹ b))) * π (conj b (comm a (comm b⁻¹ c))) = 1
+hmem : (lcs G 3).carrier (comm b (comm c⁻¹ a))
+heq_c : quotMk ⋯ (comm c⁻¹ a) = (quotMk ⋯ ca)⁻¹
+hcomm : quotMk ⋯ (comm (comm c⁻¹ a) b) = (quotMk ⋯ (comm ca b))⁻¹
+⊢ (π (comm (comm c⁻¹ a) b))⁻¹ = π (comm ca b)
+Exp4Class5HW.lean:241:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  quotMk ⋯ (comm c (comm a⁻¹ b))
+in the target expression
+  π (comm c (comm a⁻¹ b)) = 1
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+N : Subgrp G := lcs G 4
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+c : G := comm b a
+ca : G := comm c a
+cb : G := comm c b
+hc_lcs1 : (lcs G 1).carrier c
+hca_lcs2 : (lcs G 2).carrier ca
+hcb_lcs2 : (lcs G 2).carrier cb
+hcab_lcs3 : (lcs G 3).carrier (comm ca b)
+hcba_lcs3 : (lcs G 3).carrier (comm cb a)
+hconj3 : ∀ (z : G), (lcs G 3).carrier z → ∀ (g : G), π (conj g z) = π z
+hself3 : ∀ (z : G), (lcs G 3).carrier z → (π z)⁻¹ = π z
+hw_π : π (conj c (comm b (comm c⁻¹ a))) * π (conj a (comm c (comm a⁻¹ b))) * π (conj b (comm a (comm b⁻¹ c))) = 1
+ht1 : π (conj c (comm b (comm c⁻¹ a))) = π (comm ca b)
+hmem : (lcs G 3).carrier (comm c (comm a⁻¹ b))
+h1 : quotMk ⋯ (comm c (comm a⁻¹ b)) = quotMk ⋯ (comm c c)
+⊢ π (comm c (comm a⁻¹ b)) = 1
+Exp4Class5HW.lean:269:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  π (comm n a)
+in the target expression
+  quotMk ⋯ (comm cb a) * quotMk ⋯ (comm n a) = quotMk hN (comm cb a)
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+N : Subgrp G := lcs G 4
+hN : IsNormalSubgrp N
+π : G → QuotG N hN := quotMk hN
+c : G := comm b a
+ca : G := comm c a
+cb : G := comm c b
+hc_lcs1 : (lcs G 1).carrier c
+hca_lcs2 : (lcs G 2).carrier ca
+hcb_lcs2 : (lcs G 2).carrier cb
+hcab_lcs3 : (lcs G 3).carrier (comm ca b)
+hcba_lcs3 : (lcs G 3).carrier (comm cb a)
+hconj3 : ∀ (z : G), (lcs G 3).carrier z → ∀ (g : G), π (conj g z) = π z
+hself3 : ∀ (z : G), (lcs G 3).carrier z → (π z)⁻¹ = π z
+hw_π : π (conj c (comm b (comm c⁻¹ a))) * π (conj a (comm c (comm a⁻¹ b))) * π (conj b (comm a (comm b⁻¹ c))) = 1
+ht1 : π (conj c (comm b (comm c⁻¹ a))) = π (comm ca b)
+ht2 : π (conj a (comm c (comm a⁻¹ b))) = 1
+hb_c_lcs2 : (lcs G 2).carrier (comm b⁻¹ c)
+hmem : (lcs G 3).carrier (comm a (comm b⁻¹ c))
+hb_eq : quotMk ⋯ (comm b⁻¹ c) = quotMk ⋯ cb
+hdiff : (lcs G 3).carrier (cb⁻¹ * comm b⁻¹ c)
+n : G := cb⁻¹ * comm b⁻¹ c
+heq_n : comm b⁻¹ c = cb * n
+hn1 : π (comm n a) = 1
+⊢ quotMk ⋯ (comm cb a) * quotMk ⋯ (comm n a) = quotMk hN (comm cb a)
+Exp4Class5HW.lean:273:47: error: Application type mismatch: The argument
+  hself3 (comm ca b) hcab_lcs3
+has type
+  (π (comm ca b))⁻¹ = π (comm ca b)
+but is expected to have type
+  π (comm ca b) = ?m.820
+in the application
+  Eq.trans (Eq.symm (eq_inv_of_mul_eq_one hw_π)) (hself3 (comm ca b) hcab_lcs3)
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

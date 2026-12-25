@@ -1,0 +1,26 @@
+=== TEST 627 ===
+Timestamp (UTC): 2026-12-25T10:26:25.433008+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.8477
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean -o .build/Exp4Class6.olean Exp4Class6.lean
+Hypothesis / Goal: Compile Exp4Class6.lean (fixed 10 tiny lines)
+
+--- STDOUT ---
+Exp4Class6.lean:503:27: error: Application type mismatch: The argument
+  exp4_ccb_b_eq_one_mod_lcs6 a b
+has type
+  have c := comm b a;
+  have cb := comm c b;
+  quotMk ⋯ (comm (comm cb c) b) = 1
+but is expected to have type
+  quotMk ⋯ (comm (comm (comm (comm b a) b) (comm b a)) b) = quotMk ⋯ (comm (comm (comm (comm b a) a) (comm b a)) b)
+in the application
+  Eq.trans (Eq.symm hstep) (exp4_ccb_b_eq_one_mod_lcs6 a b)
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

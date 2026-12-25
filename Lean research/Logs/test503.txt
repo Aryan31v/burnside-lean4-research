@@ -1,0 +1,74 @@
+=== TEST 503 ===
+Timestamp (UTC): 2026-12-25T09:28:35.716812+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.4385
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/Exp2.olean Exp2.lean
+Hypothesis / Goal: Verify Exp2.lean (exponent-2 groups are abelian; B(m,2) finite with bound <= 2^m) with zero sorry
+
+--- STDOUT ---
+Exp2.lean:48:18: error: unsolved goals
+case nil.cons
+G : Type u
+inst✝ : Exp2Group G
+g : G
+b b' : Bool
+bs' : List Bool
+⊢ (if b' = true then g else 1) = if b = true then g else 1
+Exp2.lean:51:10: error: unsolved goals
+case cons.nil
+G : Type u
+inst✝ : Exp2Group G
+g : G
+b : Bool
+x : G
+xs : List G
+ih : ∀ (bs : List Bool), evalMask (xs ++ [g]) (bs ++ [b]) = evalMask xs bs * if b = true then g else 1
+⊢ (if b = true then x else 1) * 1 = if b = true then g else 1
+Exp2.lean:96:25: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  gs.get j * if b = true then g else 1
+in the target expression
+  (gs[↑j] * if b = true then g else 1) * evalMask gs bs =
+    evalMask (g :: gs) (if false = true then (!b) :: bs else b :: flipBit (↑j + 1 - 1) bs)
+
+case cons.cons.succ
+G : Type u
+inst✝ : Exp2Group G
+g : G
+gs : List G
+ih :
+  ∀ (bs : List Bool) (i : Fin gs.length),
+    bs.length = gs.length → gs.get i * evalMask gs bs = evalMask gs (flipBit (↑i) bs)
+b : Bool
+bs : List Bool
+hlen : (b :: bs).length = (g :: gs).length
+hlen' : bs.length = gs.length
+j : Fin gs.length
+hne : (↑j + 1 == 0) = false
+hcomm : (gs.get j * if b = true then g else 1) = (if b = true then g else 1) * gs.get j
+⊢ (gs[↑j] * if b = true then g else 1) * evalMask gs bs =
+    evalMask (g :: gs) (if false = true then (!b) :: bs else b :: flipBit (↑j + 1 - 1) bs)
+Exp2.lean:89:25: warning: This simp argument is unused:
+  ← mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [one_mul]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp2.lean:93:92: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.get_eq_getElem, List.getElem_cons_succ, Fin.val_succ, flipBit, hne, evalMask]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp2.lean:129:10: error(lean.unknownIdentifier): Unknown identifier `w`
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

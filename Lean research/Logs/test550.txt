@@ -1,0 +1,17 @@
+=== TEST 550 ===
+Timestamp (UTC): 2026-12-25T09:31:50.793898+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2822
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean Main/Cert_B25_nilp_class3_collapse_c.lean
+Hypothesis / Goal: Regression check: Main/Cert_B25_nilp_class3_collapse_c.lean
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

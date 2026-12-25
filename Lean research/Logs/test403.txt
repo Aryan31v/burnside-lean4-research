@@ -1,0 +1,18 @@
+=== TEST 403 ===
+Timestamp (UTC): 2026-12-25T09:20:26.951369+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0017
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/kb_rust/target/release/kb_rust --group C5xC5 --order shortlex --policy shortest --max-rules 100 --max-rule-len 16 --max-steps 2000 --export-lean /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/KBCert_C5xC5.lean
+Hypothesis / Goal: KB completion + Lean export for C5xC5 (shortlex, shortest)
+
+--- STDOUT ---
+engine=kb_rust group=C5xC5 order=shortlex policy=shortest converged=true active_rules=12 rules_created=20 pairs_processed=189 max_rule_len=5 time=0.000169s
+exported_lean=/home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/KBCert_C5xC5.lean
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Knuth-Bendix completion targeting finite confluent rewriting system.

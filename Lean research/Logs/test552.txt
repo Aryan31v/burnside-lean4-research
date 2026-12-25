@@ -1,0 +1,17 @@
+=== TEST 552 ===
+Timestamp (UTC): 2026-12-25T09:40:47.053142+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.5151
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/SanovD8.olean SanovD8.lean
+Hypothesis / Goal: Verify SanovD8.lean (two involutions in exp-4 group generate subgroup of order <= 8) with zero sorry
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

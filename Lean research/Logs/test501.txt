@@ -1,0 +1,25 @@
+=== TEST 501 ===
+Timestamp (UTC): 2026-12-25T09:28:12.729723+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.5064
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/CoreGroup.olean CoreGroup.lean
+Hypothesis / Goal: Verify CoreGroup.lean (MyGroup, cancellation, gpow, conj, comm, Subgrp) with zero sorry under Lean 4.37.0
+
+--- STDOUT ---
+CoreGroup.lean:90:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  g * x * g⁻¹ * ?b * ?c
+in the target expression
+  g * (x * y) * g⁻¹ = g * x * g⁻¹ * (g * y * g⁻¹)
+
+G : Type u
+inst✝ : MyGroup G
+g x y : G
+⊢ g * (x * y) * g⁻¹ = g * x * g⁻¹ * (g * y * g⁻¹)
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 6 start: pure kernel-verified Lean 4.37.0 (no Mathlib, no sorry, no native_decide).

@@ -1,0 +1,18 @@
+=== TEST 298 ===
+Timestamp (UTC): 2026-12-25T09:10:22.174239+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.0021
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group Heisenberg_F5 --mode hlt --max-cosets 5000 --w-coset 0.32 --w-undef 0.17 --expected-index 125
+Hypothesis / Goal: Bandit search on Heisenberg_F5 (125): mode=hlt, wc=0.32, wu=0.17
+
+--- STDOUT ---
+engine=rust group=Heisenberg_F5 policy=hlt_wc0.32_wu0.17 converged=true index=125 live=125 total_def=172 max_live=148 coinc=47 steps=3 time=0.000058s relators=4 subgens=0
+VERIFIED: index == 125
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

@@ -1,0 +1,17 @@
+=== TEST 543 ===
+Timestamp (UTC): 2026-12-25T09:31:47.965723+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.3278
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean Exp4.lean
+Hypothesis / Goal: Clean kernel check: Exp4.lean (Sanov exponent-4 identities)
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

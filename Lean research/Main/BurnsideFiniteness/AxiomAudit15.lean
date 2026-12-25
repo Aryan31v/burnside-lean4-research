@@ -1,0 +1,12 @@
+import SanovLCSGen
+
+#print axioms BurnsideFiniteness.three_subgroup_lemma
+#print axioms BurnsideFiniteness.lcs_conj_eq_mod
+#print axioms BurnsideFiniteness.lcs_quot_central
+#print axioms BurnsideFiniteness.lcs_comm_mul_left_mod
+#print axioms BurnsideFiniteness.lcs_comm_mul_right_mod
+#print axioms BurnsideFiniteness.lcs_comm_inv_left_mod
+#print axioms BurnsideFiniteness.lcs_comm_inv_right_mod
+#print axioms BurnsideFiniteness.lcs_factor_gen_step
+#print axioms BurnsideFiniteness.lcs_all_factors_fgen
+#print axioms BurnsideFiniteness.sanov_exp4_fgen_nilpotent_finite

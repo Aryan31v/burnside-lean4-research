@@ -1,0 +1,23 @@
+=== TEST 585 ===
+Timestamp (UTC): 2026-12-25T09:54:57.132978+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.1816
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit11.lean
+Hypothesis / Goal: Axiom audit of SanovSquareFree.lean: confirm zero sorryAx, zero native_decide, zero custom axioms
+
+--- STDOUT ---
+'BurnsideFiniteness.evalAlt_append_cons' depends on axioms: [propext]
+'BurnsideFiniteness.evalAlt_mul_evalAlt_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.evalAlt_inv_same_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.sanov_block_square_collapse' depends on axioms: [propext]
+'BurnsideFiniteness.evalAlt_block_square_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.binary_has_square_at_head' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_binary_word_step_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 12 axiom audit.

@@ -1,0 +1,18 @@
+=== TEST 295 ===
+Timestamp (UTC): 2026-12-25T09:10:20.602568+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 1.2204
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/tc_rust/target/release/tc_rust --group Heisenberg_F5 --mode felsch --max-cosets 5000 --w-coset 1.71 --w-undef 1.14 --expected-index 125
+Hypothesis / Goal: Bandit search on Heisenberg_F5 (125): mode=felsch, wc=1.71, wu=1.14
+
+--- STDOUT ---
+engine=rust group=Heisenberg_F5 policy=felsch_wc1.71_wu1.14 converged=false index=None live=5000 total_def=5000 max_live=5000 coinc=0 steps=5000 time=1.218719s relators=4 subgens=0
+notes=Exceeded max_cosets during define
+
+--- STDERR ---
+MISMATCH: expected index=125, got converged=false index=None
+
+--- NOTES ---
+See status and output above.

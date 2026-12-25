@@ -1,0 +1,18 @@
+=== TEST 467 ===
+Timestamp (UTC): 2026-12-25T09:20:35.110371+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.0023
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main
+Command: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Simulation Research/Main/kb_rust/target/release/kb_rust --group B25_trunc_L2 --order weighted --policy len_diff --max-rules 200 --max-rule-len 24 --max-steps 3000
+Hypothesis / Goal: KB hard probe on B25_trunc_L2: order=weighted, policy=len_diff
+
+--- STDOUT ---
+engine=kb_rust group=B25_trunc_L2 order=weighted policy=len_diff converged=false active_rules=23 rules_created=48 pairs_processed=51 max_rule_len=24 time=0.000989s
+notes=Exceeded rule cap or max_rule_len
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

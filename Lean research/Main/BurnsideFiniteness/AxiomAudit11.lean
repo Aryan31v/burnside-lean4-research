@@ -1,0 +1,9 @@
+import SanovSquareFree
+
+#print axioms BurnsideFiniteness.evalAlt_append_cons
+#print axioms BurnsideFiniteness.evalAlt_mul_evalAlt_exact
+#print axioms BurnsideFiniteness.evalAlt_inv_same_len
+#print axioms BurnsideFiniteness.sanov_block_square_collapse
+#print axioms BurnsideFiniteness.evalAlt_block_square_collapse
+#print axioms BurnsideFiniteness.binary_has_square_at_head
+#print axioms BurnsideFiniteness.sanov_binary_word_step_down

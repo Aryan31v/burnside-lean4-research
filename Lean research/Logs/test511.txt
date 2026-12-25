@@ -1,0 +1,24 @@
+=== TEST 511 ===
+Timestamp (UTC): 2026-12-25T09:30:10.148688+00:00
+Status: FAIL
+Exit Code: 1
+Duration (s): 0.4837
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean -o .build/SanovStep.olean SanovStep.lean
+Hypothesis / Goal: Verify fixed SanovStep.lean (Sanov ⟨H, a⟩ subgroup extension with a^2 ∈ H) with zero sorry
+
+--- STDOUT ---
+SanovStep.lean:58:6: error: Type mismatch: After simplification, term
+  congrArg (fun x => h0 * a * x) hrec
+ has type
+  h0 * a * (evalAlt a h (h2 :: hs'') * g) = h0 * a * evalAlt a h ((h2 :: hs'').dropLast ++ [hs''.getLastD h2 * g])
+but is expected to have type
+  h0 * (a * (h * (a * (evalAlt a h2 hs'' * g)))) =
+    h0 * (a * evalAlt a h ((h2 :: hs'').dropLast ++ [hs''.getLastD h2 * g]))
+SanovStep.lean:74:2: error: `simp` made no progress
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

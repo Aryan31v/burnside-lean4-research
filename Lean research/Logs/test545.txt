@@ -1,0 +1,17 @@
+=== TEST 545 ===
+Timestamp (UTC): 2026-12-25T09:31:48.826619+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2478
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: /home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/bin/lean SanovNormalForm.lean
+Hypothesis / Goal: Clean kernel check: SanovNormalForm.lean (index-<=2 doubling bound)
+
+--- STDOUT ---
+<empty>
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+See status and output above.

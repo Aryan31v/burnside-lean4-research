@@ -1,0 +1,20 @@
+=== TEST 575 ===
+Timestamp (UTC): 2026-12-25T09:50:29.467969+00:00
+Status: PASS
+Exit Code: 0
+Duration (s): 0.2123
+CWD: /home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideFiniteness
+Command: bash -c LEAN_PATH=.build lean AxiomAudit8.lean
+Hypothesis / Goal: Axiom audit of SanovIndex2.lean: confirm zero sorryAx, zero native_decide, zero custom axioms
+
+--- STDOUT ---
+'BurnsideFiniteness.sanov_index2_triple_collapse' depends on axioms: [propext]
+'BurnsideFiniteness.sanov_index2_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.index2Cover_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideFiniteness.sanov_ext_normalizer_index_le_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- STDERR ---
+<empty>
+
+--- NOTES ---
+Phase 10 axiom audit.
