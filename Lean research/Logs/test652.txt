@@ -1,0 +1,55 @@
+=== Phase 22 - test652: Compiling Exp3.lean, Exp6.lean, AxiomAuditExp6.lean ===
+--- Exp3.lean ---
+Exp3.lean:30:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  x⁻¹⁻¹
+in the target expression
+  x⁻¹ * x⁻¹ = x
+
+G : Type u
+inst✝ : Exp3Group G
+x : G
+⊢ x⁻¹ * x⁻¹ = x
+Exp3.lean:32:72: error: unsolved goals
+G : Type u
+inst✝ : Exp3Group G
+x : G
+n : Nat
+hdiv : n = 3 * (n / 3) + n % 3
+hmul : ∀ (k : Nat), gpow x (3 * k) = 1
+⊢ gpow x (n % 3) = gpow x ((3 * (n / 3) + n % 3) % 3)
+Exp3.lean:163:47: warning: This simp argument is unused:
+  Nat.mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [gpow, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp3.lean:195:21: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  0 ≤ c - 3*d ≤ 2
+where
+ c := ↑i
+ d := ↑i / 3
+Exp3.lean:198:21: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  0 ≤ c - 3*d ≤ 2
+where
+ c := ↑j
+ d := ↑j / 3
+Exp3.lean:201:21: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  0 ≤ c - 3*d ≤ 2
+where
+ c := ↑k
+ d := ↑k / 3
+Exp3.lean:234:83: error: unsolved goals
+G : Type u
+inst✝ : Exp3Group G
+a b : G
+i j k : Nat
+hca : comm a b * a = a * comm a b
+⊢ gpow b j * a * gpow a i * gpow (comm (gpow b j * a) a) (2 * i) * gpow (comm a b) k =
+    gpow a i * (a * gpow b j * gpow (comm a b) (2 * j)) * gpow (comm a b) k

@@ -1,0 +1,11 @@
+=== Phase 25 - test672: Compiling Exp6HallRed.lean & AxiomAuditExp6_4.lean ===
+--- Exp6HallRed.lean ---
+Exp6HallRed.lean:324:39: error: Invalid `⟨...⟩` notation: The expected type of this term could not be determined
+Exp6HallRed.lean:324:56: error: Invalid `⟨...⟩` notation: The expected type of this term could not be determined
+Exp6HallRed.lean:327:2: error: 'change' tactic failed, pattern
+  InGen.{u} sSub ⟨n, hn⟩
+is not definitionally equal to target
+  InGen.{u_1} (List.map (fun x => ?m.23) S.attach) ?m.25
+Exp6HallRed.lean:368:40: error(lean.unknownIdentifier): Unknown identifier `InGen_lift_subgrp`
+Exp6HallRed.lean:398:40: error(lean.unknownIdentifier): Unknown identifier `InGen_lift_subgrp`
+Exp6HallRed.lean: FAIL (1)

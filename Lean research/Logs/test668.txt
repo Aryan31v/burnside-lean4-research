@@ -1,0 +1,11 @@
+=== Phase 25 - test668: Compiling Quotient.lean & Exp6HallRed.lean ===
+--- Quotient.lean ---
+Quotient.lean:60:19: error: Application type mismatch: The argument
+  Quotient.sound
+has type
+  ?m.23 ≈ ?m.24 → Quotient.mk ?m.22 ?m.23 = Quotient.mk ?m.22 ?m.24
+but is expected to have type
+  N.carrier (a * b⁻¹) → mkQuot N a = mkQuot N b
+in the application
+  { mp := Quotient.exact, mpr := Quotient.sound }
+Quotient.lean: FAIL (1)

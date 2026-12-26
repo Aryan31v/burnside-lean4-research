@@ -1,0 +1,169 @@
+=== Phase 27 - test677: Compiling SchreierTree.lean & AxiomAuditExp6_6.lean ===
+--- SchreierTree.lean ---
+SchreierTree.lean:27:40: error: unexpected token '}'; expected term
+SchreierTree.lean:76:33: error: unexpected token '}'; expected term
+SchreierTree.lean:94:51: error: unexpected token '}'; expected term
+SchreierTree.lean:121:43: error: unexpected token '}'; expected term
+SchreierTree.lean:147:41: error(lean.unknownIdentifier): Unknown constant `List.Nodup.nil`
+SchreierTree.lean:222:9: error: unknown tactic
+SchreierTree.lean:217:12: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+SchreierTree.lean:220:33: error: unsolved goals
+G : Type u
+inst✝ : MyGroup G
+H : Subgrp G
+gens qList : List G
+hq : ∀ (g : G), ∃ q, q ∈ qList ∧ H.carrier (g * q⁻¹)
+fuel : Nat
+st : TreeState H gens
+this : (a : Prop) → Decidable a := Classical.propDecidable
+h : ¬∃ t', t' ∈ st.reps ∧ ∃ s, s ∈ gens ∧ ∀ (t : G), t ∈ st.reps → ¬H.carrier (t' * s * t⁻¹)
+t' : G
+ht' : t' ∈ st.reps
+s : G
+hs : s ∈ gens
+⊢ ∃ t, t ∈ st.reps ∧ H.carrier (t' * s * t⁻¹)
+SchreierTree.lean:250:8: error(lean.unknownIdentifier): Unknown identifier `nodup_map_length_le`
+SchreierTree.lean:268:7: error: unknown tactic
+SchreierTree.lean:264:11: error: unsolved goals
+case zero
+G : Type u
+inst✝ : MyGroup G
+H : Subgrp G
+gens qList : List G
+hq : ∀ (g : G), ∃ q, q ∈ qList ∧ H.carrier (g * q⁻¹)
+st : TreeState H gens
+hk : qList.length - st.reps.length ≤ 0
+t' : G
+ht' : t' ∈ st.reps
+s : G
+hs : s ∈ gens
+⊢ ∃ t, t ∈ st.reps ∧ H.carrier (t' * s * t⁻¹)
+SchreierTree.lean:263:4: error: Alternative `succ` has not been provided
+SchreierTree.lean:256:79: error: unsolved goals
+G : Type u
+inst✝ : MyGroup G
+H : Subgrp G
+gens qList : List G
+hq : ∀ (g : G), ∃ q, q ∈ qList ∧ H.carrier (g * q⁻¹)
+aux :
+  ∀ (k : Nat) (st : TreeState H gens),
+    qList.length - st.reps.length ≤ k →
+      ∃ st', ∀ (t' : G), t' ∈ st'.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st'.reps ∧ H.carrier (t' * s * t⁻¹)
+⊢ ∃ st, ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s * t⁻¹)
+SchreierTree.lean:332:11: error(lean.unknownIdentifier): Unknown identifier `nodup_inj_surj`
+SchreierTree.lean:332:74: error: Tactic `rcases` failed: `x✝ : ?m.491` is not an inductive datatype
+SchreierTree.lean:364:87: error: Application type mismatch: The argument
+  hc2
+has type
+  H.carrier (t₁ * y✝ * t₂⁻¹)
+but is expected to have type
+  H.carrier (t₁ * ?m.674 * t₂⁻¹)
+in the application
+  H.mul_mem ?m.691 hc2
+SchreierTree.lean:435:28: error(lean.unknownIdentifier): Unknown constant `List.ne_of_mem_erase_of_nodup`
+SchreierTree.lean:436:28: error(lean.unknownIdentifier): Unknown constant `List.ne_of_mem_erase_of_nodup`
+SchreierTree.lean:444:19: error(lean.unknownIdentifier): Unknown constant `List.Nodup.nil`
+SchreierTree.lean:446:50: error: Application type mismatch: The argument
+  hnonOne_nd
+has type
+  nonOne.Nodup
+but is expected to have type
+  (?m.1330 :: ?m.1331).Nodup
+in the application
+  List.nodup_cons.mp hnonOne_nd
+SchreierTree.lean:458:26: error(lean.unknownIdentifier): Unknown constant `List.ne_of_mem_erase_of_nodup`
+SchreierTree.lean:465:26: error(lean.unknownIdentifier): Unknown constant `List.ne_of_mem_erase_of_nodup`
+SchreierTree.lean:473:4: error(lean.unknownIdentifier): Unknown identifier `filter_length_ge_of_nodup_subset`
+SchreierTree.lean:481:12: error: unsolved goals
+case nil
+G : Type u
+inst✝¹ : MyGroup G
+H : Subgrp G
+gens : List G
+hgen : ∀ (g : G), InGen gens g
+qList : List G
+hq : ∀ (g : G), ∃ q, q ∈ qList ∧ H.carrier (g * q⁻¹)
+st : TreeState H gens
+hclosed : ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s * t⁻¹)
+repIn : G → G := fun g => if h : ∃ t, t ∈ st.reps ∧ H.carrier (g * t⁻¹) then Classical.choose h else 1
+hrepIn_spec : ∀ {g : G}, (∃ t, t ∈ st.reps ∧ H.carrier (g * t⁻¹)) → repIn g ∈ st.reps ∧ H.carrier (g * (repIn g)⁻¹)
+hclosed_inv : ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s⁻¹ * t⁻¹)
+hcov : ∀ (g : G), ∃ t, t ∈ st.reps ∧ H.carrier (g * t⁻¹)
+hrep_mem : ∀ (g : G), repIn g ∈ st.reps
+hrep_cos : ∀ (g : G), H.carrier (g * (repIn g)⁻¹)
+hrep_idem : ∀ (t : G), t ∈ st.reps → repIn t = t
+hrep_inv : ∀ (g₁ g₂ : G), H.carrier (g₁ * g₂⁻¹) → repIn g₁ = repIn g₂
+rt : RightTransversal H :=
+  { reps := st.reps, rep := repIn, one_mem := ⋯, rep_mem := hrep_mem, rep_one := ⋯, rep_coset := hrep_cos,
+    rep_idem := hrep_idem, rep_inv := hrep_inv }
+inst✝ : DecidableEq G
+parentOf : G → G × G :=
+  fun t =>
+    if h : ∃ t', t' ∈ st.reps ∧ ∃ s, s ∈ gens ∧ t' * s = t then
+      let t' := Classical.choose h;
+      let s := Classical.choose ⋯;
+      (t', s)
+    else (1, 1)
+hparent_spec :
+  ∀ {t : G},
+    t ∈ st.reps → t ≠ 1 → (parentOf t).fst ∈ st.reps ∧ (parentOf t).snd ∈ gens ∧ (parentOf t).fst * (parentOf t).snd = t
+nonOne : List G := st.reps.erase 1
+hnonOne_len : nonOne.length = st.reps.length - 1
+hnonOne_nd : nonOne.Nodup
+edgeList : List (G × G) := List.map parentOf nonOne
+hedge_nd : edgeList.Nodup
+allEdges : List (G × G) := List.flatMap (fun t' => List.map (fun s => (t', s)) gens) st.reps
+hedge_sub : ∀ (e : G × G), e ∈ edgeList → e ∈ allEdges
+hedge_one : ∀ (e : G × G), e ∈ edgeList → schreierGen rt e.fst e.snd = 1
+hcnt : edgeList.length ≤ (List.filter (fun e => decide (schreierGen rt e.fst e.snd = 1)) allEdges).length
+⊢ ∀ (x : G), x ∈ rt.reps → gens = []
+SchreierTree.lean:482:21: error: unsolved goals
+case cons
+G : Type u
+inst✝¹ : MyGroup G
+H : Subgrp G
+gens : List G
+hgen : ∀ (g : G), InGen gens g
+qList : List G
+hq : ∀ (g : G), ∃ q, q ∈ qList ∧ H.carrier (g * q⁻¹)
+st : TreeState H gens
+hclosed : ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s * t⁻¹)
+repIn : G → G := fun g => if h : ∃ t, t ∈ st.reps ∧ H.carrier (g * t⁻¹) then Classical.choose h else 1
+hrepIn_spec : ∀ {g : G}, (∃ t, t ∈ st.reps ∧ H.carrier (g * t⁻¹)) → repIn g ∈ st.reps ∧ H.carrier (g * (repIn g)⁻¹)
+hclosed_inv : ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s⁻¹ * t⁻¹)
+hcov : ∀ (g : G), ∃ t, t ∈ st.reps ∧ H.carrier (g * t⁻¹)
+hrep_mem : ∀ (g : G), repIn g ∈ st.reps
+hrep_cos : ∀ (g : G), H.carrier (g * (repIn g)⁻¹)
+hrep_idem : ∀ (t : G), t ∈ st.reps → repIn t = t
+hrep_inv : ∀ (g₁ g₂ : G), H.carrier (g₁ * g₂⁻¹) → repIn g₁ = repIn g₂
+rt : RightTransversal H :=
+  { reps := st.reps, rep := repIn, one_mem := ⋯, rep_mem := hrep_mem, rep_one := ⋯, rep_coset := hrep_cos,
+    rep_idem := hrep_idem, rep_inv := hrep_inv }
+inst✝ : DecidableEq G
+parentOf : G → G × G :=
+  fun t =>
+    if h : ∃ t', t' ∈ st.reps ∧ ∃ s, s ∈ gens ∧ t' * s = t then
+      let t' := Classical.choose h;
+      let s := Classical.choose ⋯;
+      (t', s)
+    else (1, 1)
+hparent_spec :
+  ∀ {t : G},
+    t ∈ st.reps → t ≠ 1 → (parentOf t).fst ∈ st.reps ∧ (parentOf t).snd ∈ gens ∧ (parentOf t).fst * (parentOf t).snd = t
+nonOne : List G := st.reps.erase 1
+hnonOne_len : nonOne.length = st.reps.length - 1
+hnonOne_nd : nonOne.Nodup
+edgeList : List (G × G) := List.map parentOf nonOne
+hedge_nd : edgeList.Nodup
+allEdges : List (G × G) := List.flatMap (fun t' => List.map (fun s => (t', s)) gens) st.reps
+hedge_sub : ∀ (e : G × G), e ∈ edgeList → e ∈ allEdges
+hedge_one : ∀ (e : G × G), e ∈ edgeList → schreierGen rt e.fst e.snd = 1
+hcnt : edgeList.length ≤ (List.filter (fun e => decide (schreierGen rt e.fst e.snd = 1)) allEdges).length
+a : G
+as : List G
+ih :
+  List.flatMap (fun t => List.map (fun s => schreierGen rt t s) gens) rt.reps =
+    List.map (fun e => schreierGen rt e.fst e.snd) (List.flatMap (fun t' => List.map (fun s => (t', s)) gens) as)
+⊢ gens = []
+SchreierTree.lean: FAIL (1)

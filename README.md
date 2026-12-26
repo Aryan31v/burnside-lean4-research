@@ -1,8 +1,21 @@
-# Burnside Lean 4 Research (`B(2,4)` Unconditional Finiteness & Computational Tools)
+# Burnside Pure-Axiom Lean 4 Research (`B(m,2)`, `B(2,4)`, `B(m,3)` & Tools)
 
-Pure **Lean 4.37.0** formalization of Burnside exponent-4 group theory (no Mathlib, zero `sorry`, zero `sorryAx`, zero `native_decide`, zero custom axioms), alongside fast **Rust** Todd-Coxeter coset enumeration (`tc_rust`) and Knuth-Bendix rewriting (`kb_rust`) tools and immutable sequential test logs (`test1.txt`–`test651.txt`).
+Pure **Lean 4.37.0** formalization of classical Burnside finiteness theorems (no Mathlib, zero `sorry`, zero `sorryAx`, zero `native_decide`, zero compiler-trust axioms, zero custom axioms), alongside fast **Rust** Todd-Coxeter coset enumeration (`tc_rust`) and Knuth-Bendix rewriting (`kb_rust`) tools and sequential test logs (`test1.txt`–`test683.txt`).
 
 **New to Lean?** Read the human-readable mathematical write-up in [PROOF_OVERVIEW.md](PROOF_OVERVIEW.md).
+
+## Finished Pure-Axiom Results
+
+| Result | Plain-language statement | Key modules | Verified axioms |
+| --- | --- | --- | --- |
+| **`B(m,2)`** | Exponent-2 groups are abelian; any `m`-generated one has at most `2^m` elements. | `Main/BurnsideFiniteness/Exp2.lean` | `exp2_mul_comm`: none; `exp2_B_m_2_list_card`: `[propext]` |
+| **`B(2,4)`** (Burnside 1902) | Any 2-generated group where `x^4 = 1` has at most `4096` elements (proof-carrying Todd-Coxeter DAG, zero compiler trust). | `Main/BurnsideFiniteness/Exp4B24.lean`, `Exp4TCCore.lean`, `B24Cert/` | `tc_gen2_covered_of_closed`: none; `B_2_4_finite`: **`[propext]` only** |
+| **`R(2,4)`** (algebraic bound) | Lower central series stabilizes at `γ_6 = γ_7`, and every quotient `G / γ_k` is covered by length `4096`. | `Main/BurnsideFiniteness/Exp4R24.lean` | `[propext, Classical.choice, Quot.sound]` |
+| **`B(m,3)`** (Levi–van der Waerden 1933) | Full class-3 theorem (`γ_4(G) = 1`), `B(2,3) ≤ 27`, and exact cover length `3^(m + C(m,2) + C(m,3))` for any `m`-generated exponent-3 group. | `Main/BurnsideExp6/Exp3.lean`, `Exp3Class3.lean`, `Exp3Bm3.lean` | Class-3 core: **`[propext]` only**; `B_2_3_finite`, `B_m_3_finite_bound`: `[propext, Classical.choice, Quot.sound]` |
+
+### Note on `feixukeji/burnside-r-4-order`
+
+This repository is not the only Lean 4 formalization of `B(2,4)`. [`feixukeji/burnside-r-4-order`](https://github.com/feixukeji/burnside-r-4-order) proves exact `B(r,4)` orders using compiler-trust axioms. What distinguishes this package is **pure-kernel verification**: zero `native_decide`, zero compiler-trust axioms, and zero Mathlib dependency.
 
 ## Headline Result: Unconditional `B_2_4_finite` (`Exp4B24.lean`)
 
@@ -39,14 +52,15 @@ theorem B_2_4_finite :
 ## Repository Layout
 
 - `00 - Untouched/` — Problem framing notes.
-- `Lean research/Main/BurnsideFiniteness/` — 31 core + 42 certificate pure Lean 4.37.0 modules + `ROADMAP.md` + axiom audits.
-- `Lean research/Logs/` — Sequential read-only test logs (`test1.txt`–`test651.txt`).
+- `Lean research/Main/BurnsideFiniteness/` — 31 core + 42 certificate pure Lean 4.37.0 modules (`B(m,2)`, `B(2,4)`, `R(2,4)`) + `ROADMAP.md` + axiom audits.
+- `Lean research/Main/BurnsideExp6/` — Finished `B(m,3)` modules (`Exp3.lean`, `Exp3Class3.lean`, `Exp3Bm3.lean`) plus paused/archived `B(m,6)` groundwork (`PAUSED_ARCHIVE.md`).
+- `Lean research/Logs/` — Sequential read-only test logs (`test1.txt`–`test683.txt`).
 - `Lean research/reflections.md` — Per-run analysis and iteration notes.
 - `Simulation Research/Main/` — Rust engines (`tc_rust`, `kb_rust`) and Python runners.
 
 ## Honest Scope Note
 
-This repository proves **unconditional finiteness of `B(2,4)` (`|B(2,4)| ≤ 4096`, `[propext]` only)** and the pure algebraic Restricted Burnside bound **`R_2_4_order_le_4096`** in Lean 4.37.0 with zero shortcuts. It does **not** yet prove Sanov's theorem `B(m,4)` for arbitrary `m >= 3` or any new result on `B(2,5)`.
+This repository proves **unconditional finiteness of `B(m,2)` (`≤ 2^m`), `B(2,4)` (`|B(2,4)| ≤ 4096`, `[propext]` only), and `B(m,3)` (`≤ 3^(m + C(m,2) + C(m,3))`)**, plus the pure algebraic Restricted Burnside bound **`R_2_4_order_le_4096`**, all in Lean 4.37.0 with zero shortcuts. It does **not** prove `B(m,6)` (paused partial groundwork only; see [`Lean research/Main/BurnsideExp6/PAUSED_ARCHIVE.md`](Lean%20research/Main/BurnsideExp6/PAUSED_ARCHIVE.md)), Sanov's theorem `B(m,4)` for arbitrary `m >= 3`, the lower bound `|B(2,4)| ≥ 4096`, or any new result on `B(2,5)`.
 
 ## Contributing
 

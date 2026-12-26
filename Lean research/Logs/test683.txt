@@ -1,0 +1,2 @@
+=== Phase 29 - test683: Compiling Exp6HallCore.lean & AxiomAuditExp6_8.lean ===
+--- Exp6HallCore.lean ---

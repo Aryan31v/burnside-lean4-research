@@ -1,0 +1,59 @@
+Exp3Class3.lean:36:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  y⁻¹ * (y * ?c)
+in the target expression
+  z = x⁻¹
+
+case e_a.e_a.e_a
+G : Type u
+inst✝ : Exp3Group G
+x y z : G
+⊢ z = x⁻¹
+Exp3Class3.lean:40:53: error: unsolved goals
+case e_a.e_a
+G : Type u
+inst✝ : Exp3Group G
+x y z : G
+⊢ z * (y⁻¹ * (x⁻¹ * z⁻¹)) = z * (y⁻¹ * (z⁻¹ * (z * (x⁻¹ * z⁻¹))))
+Exp3Class3.lean:111:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a * ?a⁻¹
+in the target expression
+  x = y⁻¹
+
+case e_a
+G : Type u
+inst✝ : Exp3Group G
+x y : G
+⊢ x = y⁻¹
+Exp3Class3.lean:116:33: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a * ?a⁻¹
+in the target expression
+  comm y x * (y⁻¹ * y) = (comm y x)⁻¹⁻¹
+
+G : Type u
+inst✝ : Exp3Group G
+x y : G
+h : comm x y⁻¹ = conj y⁻¹ (comm y x)
+hcy : comm y x * y⁻¹ = y⁻¹ * comm y x
+⊢ comm y x * (y⁻¹ * y) = (comm y x)⁻¹⁻¹
+Exp3Class3.lean:228:29: error: Application type mismatch: The argument
+  h1
+has type
+  t⁻¹ * s⁻¹ = 1
+but is expected to have type
+  comm (comm x z) y * comm (comm x y) z = 1
+in the application
+  inv_eq_of_mul_eq_one h1
+Exp3Class3.lean:235:89: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a⁻¹⁻¹
+in the target expression
+  (comm (comm y x) z)⁻¹ = (comm (comm y x) z)⁻¹
+
+G : Type u
+inst✝ : Exp3Group G
+x y z : G
+⊢ (comm (comm y x) z)⁻¹ = (comm (comm y x) z)⁻¹
+Exp3Class3.lean:273:32: error: unsolved goals
+G : Type u
+inst✝ : Exp3Group G
+x y z w : G
+⊢ (Q4 z x w y)⁻¹ = (Q4 z x w y)⁻¹⁻¹⁻¹

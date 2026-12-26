@@ -1,0 +1,130 @@
+=== Phase 25 - test669: Compiling Quotient.lean & Exp6HallRed.lean ===
+--- Quotient.lean ---
+Quotient.lean: OK
+--- Exp6HallRed.lean ---
+Exp6HallRed.lean:99:18: error: Application type mismatch: The argument
+  h
+has type
+  List.Mem s as
+but is expected to have type
+  InGen as x
+in the application
+  ih h
+Exp6HallRed.lean:99:25: error: Tactic `rcases` failed: `x✝ : s ∈ as → ∃ i, as.get i = s` is not an inductive datatype
+Exp6HallRed.lean:103:11: error: unsolved goals
+case gen
+G : Type u
+inst✝ : Exp2Group G
+gens : List G
+x : G
+hget : ∀ (s : G), s ∈ gens → ∃ i, gens.get i = s
+s✝ : G
+hs : s✝ ∈ gens
+i : Fin gens.length
+hi : gens.get i = s✝
+⊢ gens[↑i] = s✝
+Exp6HallRed.lean:107:11: error: unsolved goals
+case inv
+G : Type u
+inst✝ : Exp2Group G
+gens : List G
+x : G
+hget : ∀ (s : G), s ∈ gens → ∃ i, gens.get i = s
+s✝ : G
+hs : s✝ ∈ gens
+i : Fin gens.length
+hi : gens.get i = s✝
+⊢ gens[↑i] = s✝
+Exp6HallRed.lean:106:23: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [evalGenList, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp6HallRed.lean:110:23: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [evalGenList, mul_one, exp2_inv_eq_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp6HallRed.lean:135:41: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Exp3Group G
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Exp6HallRed.lean:144:18: error: Application type mismatch: The argument
+  h
+has type
+  List.Mem s as
+but is expected to have type
+  InGen as x
+in the application
+  ih h
+Exp6HallRed.lean:144:25: error: Tactic `rcases` failed: `x✝ : s ∈ as → ∃ i, as.get i = s` is not an inductive datatype
+Exp6HallRed.lean:147:6: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Exp3Group G
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Exp6HallRed.lean:147:34: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Exp3Group G
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Exp6HallRed.lean:147:55: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  Exp3Group G
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Exp6HallRed.lean:135:67: error: unsolved goals
+G : Type u
+inst✝ : MyGroup G
+gens : List G
+x : G
+hx : InGen gens x
+hget : ∀ (s : G), s ∈ gens → ∃ i, gens.get i = s
+⊢ ∃ w, sorry = x
+Exp6HallRed.lean:204:8: warning: declaration uses `sorry`
+Exp6HallRed.lean:204:47: warning: Variable name `hgen` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hgen
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exp6HallRed.lean:298:19: error: unsolved goals
+case cons
+G : Type u
+inst✝ : MyGroup G
+gens : List G
+hgen : ∀ (g : G), InGen gens g
+q3 : List (QuotGroup (G3 G))
+h3len : q3.length = 3 ^ (gens.length + choose2 gens.length + choose3 gens.length)
+h3one : 1 ∈ q3
+h3cov : ∀ (q : QuotGroup (G3 G)), q ∈ q3
+rt3 : RightTransversal (G3 G).toSubgrp := rightTransversalOfQuotCover (G3 G) q3 h3one h3cov
+pickPair : QuotGroup (G2 G) × QuotGroup (G3 G) → G :=
+  fun p => if h : ∃ x, mkQuot (G2 G) x = p.fst ∧ mkQuot (G3 G) x = p.snd then Classical.choose h else 1
+a : QuotGroup (G2 G)
+as : List (QuotGroup (G2 G))
+ih :
+  as.length = 2 ^ gens.length →
+    ∀ (h2one : 1 ∈ as) (h2cov : ∀ (q : QuotGroup (G2 G)), q ∈ as),
+      let rt2 := rightTransversalOfQuotCover (G2 G) as h2one h2cov;
+      let pairs := List.flatMap (fun a => List.map (fun b => (a, b)) q3) as;
+      let T := List.map pickPair pairs;
+      pairs.length = as.length * q3.length
+h2len : (a :: as).length = 2 ^ gens.length
+h2one : 1 ∈ a :: as
+h2cov : ∀ (q : QuotGroup (G2 G)), q ∈ a :: as
+rt2 : RightTransversal (G2 G).toSubgrp := rightTransversalOfQuotCover (G2 G) (a :: as) h2one h2cov
+pairs : List (QuotGroup (G2 G) × QuotGroup (G3 G)) := List.flatMap (fun a => List.map (fun b => (a, b)) q3) (a :: as)
+T : List G := List.map pickPair pairs
+⊢ (List.map (fun a => q3.length) as).sum = as.length * q3.length
+Exp6HallRed.lean:299:75: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pairs, List.flatMap_cons, List.length_append, List.length_map, Nat.succ_mul, Nat.add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp6HallRed.lean:354:20: error(lean.unknownIdentifier): Unknown identifier `hL₂_mem`
+Exp6HallRed.lean:397:20: error(lean.unknownIdentifier): Unknown identifier `hL₃_mem`
+Exp6HallRed.lean: FAIL (1)

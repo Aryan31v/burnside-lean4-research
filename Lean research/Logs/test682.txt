@@ -1,0 +1,1422 @@
+=== Phase 29 - test682: Compiling Exp6HallCore.lean & AxiomAuditExp6_8.lean ===
+--- Exp6HallCore.lean ---
+Main/BurnsideExp6/Exp6HallCore.lean:44:9: error: unsolved goals
+case zero
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+⊢ u * 1 = 1 * u
+Main/BurnsideExp6/Exp6HallCore.lean:52:44: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+n : Nat
+ih : u * gpow (u * v) n = gpow (u * v)⁻¹ n * u
+hstep : u * (u * v) = (u * v)⁻¹ * u
+⊢ u * (u * v) * gpow (u * v) n = u * gpow (u * v) n * (u * v)
+Main/BurnsideExp6/Exp6HallCore.lean:55:60: error: Failed to rewrite using equation theorems for `gpow`
+
+Hint: Try rewriting with `BurnsideFiniteness.gpow.eq_def`
+Main/BurnsideExp6/Exp6HallCore.lean:68:8: error(lean.unknownIdentifier): Unknown identifier `gpow_mod6`
+Main/BurnsideExp6/Exp6HallCore.lean:73:29: error(lean.unknownIdentifier): Unknown identifier `gpow_mod6`
+Main/BurnsideExp6/Exp6HallCore.lean:71:41: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+x : G
+k : Nat
+hk : k < 6
+hinv_eq : x⁻¹ = gpow x 5
+⊢ gpow x (5 * k) = gpow x ((6 - k) % 6)
+Main/BurnsideExp6/Exp6HallCore.lean:88:13: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+g : G
+hg : InGen [u, v] g
+c : G := u * v
+n k : Nat
+hk : k < 6
+x✝ : 1 < 6
+hck : gpow c n = gpow c 1
+⊢ c * 1 = 1 ∨
+    c * 1 = u * v ∨
+      c * 1 = u * v * (u * v * 1) ∨
+        c * 1 = u * v * (u * v * (u * v * 1)) ∨
+          c * 1 = u * v * (u * v * (u * v * (u * v * 1))) ∨
+            c * 1 = u * v * (u * v * (u * v * (u * v * (u * v * 1)))) ∨
+              c * 1 = u ∨
+                c * 1 = u * (u * v) ∨
+                  c * 1 = u * (u * v * (u * v * 1)) ∨
+                    c * 1 = u * (u * v * (u * v * (u * v * 1))) ∨
+                      c * 1 = u * (u * v * (u * v * (u * v * (u * v * 1)))) ∨
+                        c * 1 = u * (u * v * (u * v * (u * v * (u * v * (u * v * 1)))))
+Main/BurnsideExp6/Exp6HallCore.lean:89:13: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+g : G
+hg : InGen [u, v] g
+c : G := u * v
+n k : Nat
+hk : k < 6
+x✝ : 2 < 6
+hck : gpow c n = gpow c 2
+⊢ gpow c 2 = 1 ∨
+    gpow c 2 = u * v ∨
+      gpow c 2 = gpow (u * v) 2 ∨
+        gpow c 2 = gpow (u * v) 3 ∨
+          gpow c 2 = gpow (u * v) 4 ∨
+            gpow c 2 = gpow (u * v) 5 ∨
+              gpow c 2 = u ∨
+                gpow c 2 = u * (u * v) ∨
+                  gpow c 2 = u * gpow (u * v) 2 ∨
+                    gpow c 2 = u * gpow (u * v) 3 ∨ gpow c 2 = u * gpow (u * v) 4 ∨ gpow c 2 = u * gpow (u * v) 5
+Main/BurnsideExp6/Exp6HallCore.lean:90:13: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+g : G
+hg : InGen [u, v] g
+c : G := u * v
+n k : Nat
+hk : k < 6
+x✝ : 3 < 6
+hck : gpow c n = gpow c 3
+⊢ gpow c 3 = 1 ∨
+    gpow c 3 = u * v ∨
+      gpow c 3 = gpow (u * v) 2 ∨
+        gpow c 3 = gpow (u * v) 3 ∨
+          gpow c 3 = gpow (u * v) 4 ∨
+            gpow c 3 = gpow (u * v) 5 ∨
+              gpow c 3 = u ∨
+                gpow c 3 = u * (u * v) ∨
+                  gpow c 3 = u * gpow (u * v) 2 ∨
+                    gpow c 3 = u * gpow (u * v) 3 ∨ gpow c 3 = u * gpow (u * v) 4 ∨ gpow c 3 = u * gpow (u * v) 5
+Main/BurnsideExp6/Exp6HallCore.lean:91:13: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+g : G
+hg : InGen [u, v] g
+c : G := u * v
+n k : Nat
+hk : k < 6
+x✝ : 4 < 6
+hck : gpow c n = gpow c 4
+⊢ gpow c 4 = 1 ∨
+    gpow c 4 = u * v ∨
+      gpow c 4 = gpow (u * v) 2 ∨
+        gpow c 4 = gpow (u * v) 3 ∨
+          gpow c 4 = gpow (u * v) 4 ∨
+            gpow c 4 = gpow (u * v) 5 ∨
+              gpow c 4 = u ∨
+                gpow c 4 = u * (u * v) ∨
+                  gpow c 4 = u * gpow (u * v) 2 ∨
+                    gpow c 4 = u * gpow (u * v) 3 ∨ gpow c 4 = u * gpow (u * v) 4 ∨ gpow c 4 = u * gpow (u * v) 5
+Main/BurnsideExp6/Exp6HallCore.lean:92:13: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+g : G
+hg : InGen [u, v] g
+c : G := u * v
+n k : Nat
+hk : k < 6
+x✝ : 5 < 6
+hck : gpow c n = gpow c 5
+⊢ gpow c 5 = 1 ∨
+    gpow c 5 = u * v ∨
+      gpow c 5 = gpow (u * v) 2 ∨
+        gpow c 5 = gpow (u * v) 3 ∨
+          gpow c 5 = gpow (u * v) 4 ∨
+            gpow c 5 = gpow (u * v) 5 ∨
+              gpow c 5 = u ∨
+                gpow c 5 = u * (u * v) ∨
+                  gpow c 5 = u * gpow (u * v) 2 ∨
+                    gpow c 5 = u * gpow (u * v) 3 ∨ gpow c 5 = u * gpow (u * v) 4 ∨ gpow c 5 = u * gpow (u * v) 5
+Main/BurnsideExp6/Exp6HallCore.lean:87:13: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+g : G
+hg : InGen [u, v] g
+c : G := u * v
+n k : Nat
+hk : k < 6
+x✝ : 0 < 6
+hck : gpow c n = gpow c 0
+⊢ u * 1 = 1 ∨
+    u * 1 = u * v ∨
+      u * 1 = u * v * (u * v * 1) ∨
+        u * 1 = u * v * (u * v * (u * v * 1)) ∨
+          u * 1 = u * v * (u * v * (u * v * (u * v * 1))) ∨
+            u * 1 = u * v * (u * v * (u * v * (u * v * (u * v * 1)))) ∨
+              u * 1 = u ∨
+                u * 1 = u * (u * v) ∨
+                  u * 1 = u * (u * v * (u * v * 1)) ∨
+                    u * 1 = u * (u * v * (u * v * (u * v * 1))) ∨
+                      u * 1 = u * (u * v * (u * v * (u * v * (u * v * 1)))) ∨
+                        u * 1 = u * (u * v * (u * v * (u * v * (u * v * (u * v * 1)))))
+Main/BurnsideExp6/Exp6HallCore.lean:88:13: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+g : G
+hg : InGen [u, v] g
+c : G := u * v
+n k : Nat
+hk : k < 6
+x✝ : 1 < 6
+hck : gpow c n = gpow c 1
+⊢ u * (c * 1) = 1 ∨
+    u * (c * 1) = u * v ∨
+      u * (c * 1) = u * v * (u * v * 1) ∨
+        u * (c * 1) = u * v * (u * v * (u * v * 1)) ∨
+          u * (c * 1) = u * v * (u * v * (u * v * (u * v * 1))) ∨
+            u * (c * 1) = u * v * (u * v * (u * v * (u * v * (u * v * 1)))) ∨
+              u * (c * 1) = u ∨
+                u * (c * 1) = u * (u * v) ∨
+                  u * (c * 1) = u * (u * v * (u * v * 1)) ∨
+                    u * (c * 1) = u * (u * v * (u * v * (u * v * 1))) ∨
+                      u * (c * 1) = u * (u * v * (u * v * (u * v * (u * v * 1)))) ∨
+                        u * (c * 1) = u * (u * v * (u * v * (u * v * (u * v * (u * v * 1)))))
+Main/BurnsideExp6/Exp6HallCore.lean:89:13: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+g : G
+hg : InGen [u, v] g
+c : G := u * v
+n k : Nat
+hk : k < 6
+x✝ : 2 < 6
+hck : gpow c n = gpow c 2
+⊢ u * gpow c 2 = 1 ∨
+    u * gpow c 2 = u * v ∨
+      u * gpow c 2 = gpow (u * v) 2 ∨
+        u * gpow c 2 = gpow (u * v) 3 ∨
+          u * gpow c 2 = gpow (u * v) 4 ∨
+            u * gpow c 2 = gpow (u * v) 5 ∨
+              u * gpow c 2 = u ∨
+                u * gpow c 2 = u * (u * v) ∨
+                  u * gpow c 2 = u * gpow (u * v) 2 ∨
+                    u * gpow c 2 = u * gpow (u * v) 3 ∨
+                      u * gpow c 2 = u * gpow (u * v) 4 ∨ u * gpow c 2 = u * gpow (u * v) 5
+Main/BurnsideExp6/Exp6HallCore.lean:90:13: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+g : G
+hg : InGen [u, v] g
+c : G := u * v
+n k : Nat
+hk : k < 6
+x✝ : 3 < 6
+hck : gpow c n = gpow c 3
+⊢ u * gpow c 3 = 1 ∨
+    u * gpow c 3 = u * v ∨
+      u * gpow c 3 = gpow (u * v) 2 ∨
+        u * gpow c 3 = gpow (u * v) 3 ∨
+          u * gpow c 3 = gpow (u * v) 4 ∨
+            u * gpow c 3 = gpow (u * v) 5 ∨
+              u * gpow c 3 = u ∨
+                u * gpow c 3 = u * (u * v) ∨
+                  u * gpow c 3 = u * gpow (u * v) 2 ∨
+                    u * gpow c 3 = u * gpow (u * v) 3 ∨
+                      u * gpow c 3 = u * gpow (u * v) 4 ∨ u * gpow c 3 = u * gpow (u * v) 5
+Main/BurnsideExp6/Exp6HallCore.lean:91:13: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+g : G
+hg : InGen [u, v] g
+c : G := u * v
+n k : Nat
+hk : k < 6
+x✝ : 4 < 6
+hck : gpow c n = gpow c 4
+⊢ u * gpow c 4 = 1 ∨
+    u * gpow c 4 = u * v ∨
+      u * gpow c 4 = gpow (u * v) 2 ∨
+        u * gpow c 4 = gpow (u * v) 3 ∨
+          u * gpow c 4 = gpow (u * v) 4 ∨
+            u * gpow c 4 = gpow (u * v) 5 ∨
+              u * gpow c 4 = u ∨
+                u * gpow c 4 = u * (u * v) ∨
+                  u * gpow c 4 = u * gpow (u * v) 2 ∨
+                    u * gpow c 4 = u * gpow (u * v) 3 ∨
+                      u * gpow c 4 = u * gpow (u * v) 4 ∨ u * gpow c 4 = u * gpow (u * v) 5
+Main/BurnsideExp6/Exp6HallCore.lean:92:13: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u v : G
+hu : u * u = 1
+hv : v * v = 1
+g : G
+hg : InGen [u, v] g
+c : G := u * v
+n k : Nat
+hk : k < 6
+x✝ : 5 < 6
+hck : gpow c n = gpow c 5
+⊢ u * gpow c 5 = 1 ∨
+    u * gpow c 5 = u * v ∨
+      u * gpow c 5 = gpow (u * v) 2 ∨
+        u * gpow c 5 = gpow (u * v) 3 ∨
+          u * gpow c 5 = gpow (u * v) 4 ∨
+            u * gpow c 5 = gpow (u * v) 5 ∨
+              u * gpow c 5 = u ∨
+                u * gpow c 5 = u * (u * v) ∨
+                  u * gpow c 5 = u * gpow (u * v) 2 ∨
+                    u * gpow c 5 = u * gpow (u * v) 3 ∨
+                      u * gpow c 5 = u * gpow (u * v) 4 ∨ u * gpow c 5 = u * gpow (u * v) 5
+Main/BurnsideExp6/Exp6HallCore.lean:101:24: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+v : G
+hv : v * v = 1
+g x s✝ : G
+hu : s✝ * s✝ = 1
+hg : InGen [s✝, v] g
+c : G := s✝ * v
+hmem_form : ∀ (ε : Bool) (n : Nat), (if ε = true then s✝ * gpow c n else gpow c n) ∈ dihedral12Cover s✝ v
+⊢ s✝ = s✝ * 1
+Main/BurnsideExp6/Exp6HallCore.lean:102:24: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u : G
+hu : u * u = 1
+g x s✝ : G
+hv : s✝ * s✝ = 1
+hg : InGen [u, s✝] g
+c : G := u * s✝
+hmem_form : ∀ (ε : Bool) (n : Nat), (if ε = true then u * gpow c n else gpow c n) ∈ dihedral12Cover u s✝
+⊢ s✝ = 1 * s✝ * 1
+Main/BurnsideExp6/Exp6HallCore.lean:106:19: error(lean.unknownIdentifier): Unknown identifier `u`
+Main/BurnsideExp6/Exp6HallCore.lean:106:25: error(lean.unknownIdentifier): Unknown identifier `u`
+Main/BurnsideExp6/Exp6HallCore.lean:108:19: error(lean.unknownIdentifier): Unknown identifier `v`
+Main/BurnsideExp6/Exp6HallCore.lean:108:25: error(lean.unknownIdentifier): Unknown identifier `v`
+Main/BurnsideExp6/Exp6HallCore.lean:123:12: error: Type mismatch
+  Eq.symm this
+has type
+  u * gpow (u * v)⁻¹ n1 * u = gpow (u * v) n1
+but is expected to have type
+  gpow c n1 * u = u * gpow c⁻¹ n1
+Main/BurnsideExp6/Exp6HallCore.lean:124:18: error(lean.unknownIdentifier): Unknown identifier `gpow_mod6`
+Main/BurnsideExp6/Exp6HallCore.lean:138:12: error: Type mismatch
+  Eq.symm this
+has type
+  u * gpow (u * v)⁻¹ n1 * u = gpow (u * v) n1
+but is expected to have type
+  gpow c n1 * u = u * gpow c⁻¹ n1
+Main/BurnsideExp6/Exp6HallCore.lean:139:18: error(lean.unknownIdentifier): Unknown identifier `gpow_mod6`
+Main/BurnsideExp6/Exp6HallCore.lean:159:35: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+ht : gpow t 3 = 1
+⊢ t * (t * (t * 1)) = t * t * t
+Main/BurnsideExp6/Exp6HallCore.lean:162:4: error: Tactic `apply` failed: could not unify the conclusion of `@inv_eq_of_mul_eq_one`
+  ?b = ?a⁻¹
+with the goal
+  t⁻¹ = t * t
+
+Note: The full type of `@inv_eq_of_mul_eq_one` is
+  ∀ {G : Type ?u.57} [inst : MyGroup G] {a b : G}, a * b = 1 → b = a⁻¹
+
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+ht : gpow t 3 = 1
+ht3 : t * t * t = 1
+⊢ t⁻¹ = t * t
+Main/BurnsideExp6/Exp6HallCore.lean:165:4: error: Tactic `apply` failed: could not unify the conclusion of `@inv_eq_of_mul_eq_one`
+  ?b = ?a⁻¹
+with the goal
+  (t * t)⁻¹ = t
+
+Note: The full type of `@inv_eq_of_mul_eq_one` is
+  ∀ {G : Type ?u.64} [inst : MyGroup G] {a b : G}, a * b = 1 → b = a⁻¹
+
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+ht : gpow t 3 = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+⊢ (t * t)⁻¹ = t
+Main/BurnsideExp6/Exp6HallCore.lean:171:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  t * (t * (t * u))
+in the target expression
+  u * (t * (u * (t * (t * (t * (t * (u * t))))))) = u * (t * (u * (t * (u * (t * 1)))))
+
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+ht : gpow t 3 = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+⊢ u * (t * (u * (t * (t * (t * (t * (u * t))))))) = u * (t * (u * (t * (u * (t * 1)))))
+Main/BurnsideExp6/Exp6HallCore.lean:159:55: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [gpow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main/BurnsideExp6/Exp6HallCore.lean:170:19: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [gpow, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main/BurnsideExp6/Exp6HallCore.lean:189:49: error: Type mismatch
+  Eq.symm (inv_eq_of_mul_eq_one htrip)
+has type
+  (u₀ * u₁ * u₂)⁻¹ = u₀ * u₁ * u₂
+but is expected to have type
+  u₀ * u₁ * u₂ = (u₀ * u₁ * u₂)⁻¹
+Main/BurnsideExp6/Exp6HallCore.lean:206:37: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u₀ u₁ u₂ : G
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hu0i : u₀⁻¹ = u₀
+hu1i : u₁⁻¹ = u₁
+hu2i : u₂⁻¹ = u₂
+hrev : u₀ * u₁ * u₂ = u₂ * u₁ * u₀
+hconj0 : u₀ * (u₁ * u₂) * u₀ = u₂ * u₁
+hconj1 : u₁ * (u₂ * u₁) * u₁ = u₁ * u₂
+⊢ u₀ * (u₂ * u₁) * u₀ = u₁ * u₂
+Main/BurnsideExp6/Exp6HallCore.lean:225:11: error: unsolved goals
+case zero
+G : Type u
+inst✝ : Exp6Group G
+a b : G
+h : a * b = b * a
+m n : Nat
+⊢ 1 * b = b * 1
+Main/BurnsideExp6/Exp6HallCore.lean:227:27: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  a * b
+in the target expression
+  a * (gpow a k * b) = b * (a * gpow a k)
+
+case succ
+G : Type u
+inst✝ : Exp6Group G
+a b : G
+h : a * b = b * a
+m n k : Nat
+ih : gpow a k * b = b * gpow a k
+⊢ a * (gpow a k * b) = b * (a * gpow a k)
+Main/BurnsideExp6/Exp6HallCore.lean:229:9: error: unsolved goals
+case zero
+G : Type u
+inst✝ : Exp6Group G
+a b : G
+h : a * b = b * a
+m : Nat
+h1 : ∀ (k : Nat), gpow a k * b = b * gpow a k
+⊢ gpow a m * 1 = 1 * gpow a m
+Main/BurnsideExp6/Exp6HallCore.lean:231:27: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  gpow a m * gpow b n
+in the target expression
+  gpow a m * b * gpow b n = b * gpow b n * gpow a m
+
+case succ
+G : Type u
+inst✝ : Exp6Group G
+a b : G
+h : a * b = b * a
+m : Nat
+h1 : ∀ (k : Nat), gpow a k * b = b * gpow a k
+n : Nat
+ih : gpow a m * gpow b n = gpow b n * gpow a m
+⊢ gpow a m * b * gpow b n = b * gpow b n * gpow a m
+Main/BurnsideExp6/Exp6HallCore.lean:252:2: error: Expected type must not contain free variables
+  (c2c3Cover u t).length = 216
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Main/BurnsideExp6/Exp6HallCore.lean:459:7: error: unknown tactic
+Main/BurnsideExp6/Exp6HallCore.lean:272:35: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+⊢ t * (t * (t * 1)) = t * t * t
+Main/BurnsideExp6/Exp6HallCore.lean:274:28: error: Type mismatch
+  Eq.symm (inv_eq_of_mul_eq_one ht3)
+has type
+  (t * t)⁻¹ = t
+but is expected to have type
+  t⁻¹ = t * t
+Main/BurnsideExp6/Exp6HallCore.lean:275:73: error: Type mismatch
+  ht3
+has type
+  t * t * t = 1
+but is expected to have type
+  t * (t * t) = 1
+Main/BurnsideExp6/Exp6HallCore.lean:279:36: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hxi : x⁻¹ = u₁ * u₀
+⊢ u₀ * (u₀ * u₁) = u₁
+Main/BurnsideExp6/Exp6HallCore.lean:288:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (u₀ * u₁ * u₂)⁻¹
+in the target expression
+  u₀ * u₁ * u₂ = u₂ * u₁ * u₀
+
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hi : (u₀ * u₁ * u₂)⁻¹ = u₀ * u₁ * u₂
+hu0i : u₀⁻¹ = u₀
+hu1i : u₁⁻¹ = u₁
+hu2i : u₂⁻¹ = u₂
+⊢ u₀ * u₁ * u₂ = u₂ * u₁ * u₀
+Main/BurnsideExp6/Exp6HallCore.lean:302:39: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+hcu1 : conj t u₁ = u₂
+⊢ t * x = t * (u₀ * u₁)
+Main/BurnsideExp6/Exp6HallCore.lean:312:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  t * (t * (t * u))
+in the target expression
+  t * (t * (t * (u * (t * (t * t))))) = u
+
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+⊢ t * (t * (t * (u * (t * (t * t))))) = u
+Main/BurnsideExp6/Exp6HallCore.lean:324:34: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+hcu2 : conj t u₂ = u₀
+hxy_prod : x * y = u₀ * u₂
+hu2u0 : u₂ * u₀ = x⁻¹ * y⁻¹
+⊢ t * y = t * (u₁ * u₂)
+Main/BurnsideExp6/Exp6HallCore.lean:335:11: error: unsolved goals
+case zero
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+⊢ u₀ * 1 = 1 * u₀
+Main/BurnsideExp6/Exp6HallCore.lean:336:42: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  u₀ * gpow x n
+in the target expression
+  u₀ * x * gpow x n = gpow x⁻¹ (n + 1) * u₀
+
+case succ
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+n : Nat
+ih : u₀ * gpow x n = gpow x⁻¹ n * u₀
+⊢ u₀ * x * gpow x n = gpow x⁻¹ (n + 1) * u₀
+Main/BurnsideExp6/Exp6HallCore.lean:339:11: error: unsolved goals
+case zero
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+⊢ u₀ * 1 = 1 * u₀
+Main/BurnsideExp6/Exp6HallCore.lean:340:42: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  u₀ * gpow y n
+in the target expression
+  u₀ * y * gpow y n = gpow y⁻¹ (n + 1) * u₀
+
+case succ
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+n : Nat
+ih : u₀ * gpow y n = gpow y⁻¹ n * u₀
+⊢ u₀ * y * gpow y n = gpow y⁻¹ (n + 1) * u₀
+Main/BurnsideExp6/Exp6HallCore.lean:343:11: error: unsolved goals
+case zero
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+⊢ t * 1 = 1 * t
+Main/BurnsideExp6/Exp6HallCore.lean:344:42: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  t * gpow x n
+in the target expression
+  t * x * gpow x n = gpow y (n + 1) * t
+
+case succ
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+n : Nat
+ih : t * gpow x n = gpow y n * t
+⊢ t * x * gpow x n = gpow y (n + 1) * t
+Main/BurnsideExp6/Exp6HallCore.lean:347:11: error: unsolved goals
+case zero
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+ht_gx : ∀ (n : Nat), t * gpow x n = gpow y n * t
+⊢ t * 1 = 1 * t
+Main/BurnsideExp6/Exp6HallCore.lean:348:42: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  t * gpow y n
+in the target expression
+  t * y * gpow y n = gpow (x⁻¹ * y⁻¹) (n + 1) * t
+
+case succ
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+ht_gx : ∀ (n : Nat), t * gpow x n = gpow y n * t
+n : Nat
+ih : t * gpow y n = gpow (x⁻¹ * y⁻¹) n * t
+⊢ t * y * gpow y n = gpow (x⁻¹ * y⁻¹) (n + 1) * t
+Main/BurnsideExp6/Exp6HallCore.lean:355:11: error: unsolved goals
+case zero
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+ht_gx : ∀ (n : Nat), t * gpow x n = gpow y n * t
+ht_gy : ∀ (n : Nat), t * gpow y n = gpow (x⁻¹ * y⁻¹) n * t
+NF : G → Prop := fun z => ∃ i j ε δ, z = (gpow x i * gpow y j * if ε = true then u₀ else 1) * gpow t δ
+⊢ 1 * y = y * 1
+Main/BurnsideExp6/Exp6HallCore.lean:356:40: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  x * y
+in the target expression
+  x * (gpow x n * y) = y * (x * gpow x n)
+
+case succ
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+ht_gx : ∀ (n : Nat), t * gpow x n = gpow y n * t
+ht_gy : ∀ (n : Nat), t * gpow y n = gpow (x⁻¹ * y⁻¹) n * t
+NF : G → Prop := fun z => ∃ i j ε δ, z = (gpow x i * gpow y j * if ε = true then u₀ else 1) * gpow t δ
+n : Nat
+ih : gpow x n * y = y * gpow x n
+⊢ x * (gpow x n * y) = y * (x * gpow x n)
+Main/BurnsideExp6/Exp6HallCore.lean:359:42: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+ht_gx : ∀ (n : Nat), t * gpow x n = gpow y n * t
+ht_gy : ∀ (n : Nat), t * gpow y n = gpow (x⁻¹ * y⁻¹) n * t
+NF : G → Prop := fun z => ∃ i j ε δ, z = (gpow x i * gpow y j * if ε = true then u₀ else 1) * gpow t δ
+hxy_gx_y : ∀ (n : Nat), gpow x n * y = y * gpow x n
+hxy_gx_gy : ∀ (m n : Nat), gpow x m * gpow y n = gpow y n * gpow x m
+⊢ 1 = 1 * 1 * 1 * 1
+Main/BurnsideExp6/Exp6HallCore.lean:363:15: error(lean.unknownIdentifier): Unknown identifier `gpow_succ_left`
+Main/BurnsideExp6/Exp6HallCore.lean:360:51: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+ht_gx : ∀ (n : Nat), t * gpow x n = gpow y n * t
+ht_gy : ∀ (n : Nat), t * gpow y n = gpow (x⁻¹ * y⁻¹) n * t
+NF : G → Prop := fun z => ∃ i j ε δ, z = (gpow x i * gpow y j * if ε = true then u₀ else 1) * gpow t δ
+hxy_gx_y : ∀ (n : Nat), gpow x n * y = y * gpow x n
+hxy_gx_gy : ∀ (m n : Nat), gpow x m * gpow y n = gpow y n * gpow x m
+hnf_one : NF 1
+i j : Nat
+ε : Bool
+δ : Nat
+⊢ x * (gpow x i * (gpow y j * ((if ε = true then u₀ else 1) * gpow t δ))) =
+    gpow x (i + 1) * (gpow y j * ((if ε = true then u₀ else 1) * gpow t δ))
+Main/BurnsideExp6/Exp6HallCore.lean:371:81: error(lean.unknownIdentifier): Unknown identifier `gpow_succ_left`
+Main/BurnsideExp6/Exp6HallCore.lean:371:74: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+ht_gx : ∀ (n : Nat), t * gpow x n = gpow y n * t
+ht_gy : ∀ (n : Nat), t * gpow y n = gpow (x⁻¹ * y⁻¹) n * t
+NF : G → Prop := fun z => ∃ i j ε δ, z = (gpow x i * gpow y j * if ε = true then u₀ else 1) * gpow t δ
+hxy_gx_y : ∀ (n : Nat), gpow x n * y = y * gpow x n
+hxy_gx_gy : ∀ (m n : Nat), gpow x m * gpow y n = gpow y n * gpow x m
+hnf_one : NF 1
+hnf_mul_x : ∀ {z : G}, NF z → NF (x * z)
+i j : Nat
+ε : Bool
+δ : Nat
+⊢ (gpow x i * (y * gpow y j) * if ε = true then u₀ else 1) * gpow t δ =
+    (gpow x i * gpow y (j + 1) * if ε = true then u₀ else 1) * gpow t δ
+Main/BurnsideExp6/Exp6HallCore.lean:378:16: error: Type mismatch: After simplification, term
+  hk
+ has type
+  NF z
+but is expected to have type
+  NF (1 * z)
+Main/BurnsideExp6/Exp6HallCore.lean:380:12: error(lean.unknownIdentifier): Unknown identifier `gpow_succ_left`
+Main/BurnsideExp6/Exp6HallCore.lean:389:16: error: Type mismatch: After simplification, term
+  hk
+ has type
+  NF z
+but is expected to have type
+  NF (1 * z)
+Main/BurnsideExp6/Exp6HallCore.lean:391:12: error(lean.unknownIdentifier): Unknown identifier `gpow_succ_left`
+Main/BurnsideExp6/Exp6HallCore.lean:405:73: error: unsolved goals
+case false
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+ht_gx : ∀ (n : Nat), t * gpow x n = gpow y n * t
+ht_gy : ∀ (n : Nat), t * gpow y n = gpow (x⁻¹ * y⁻¹) n * t
+NF : G → Prop := fun z => ∃ i j ε δ, z = (gpow x i * gpow y j * if ε = true then u₀ else 1) * gpow t δ
+hxy_gx_y : ∀ (n : Nat), gpow x n * y = y * gpow x n
+hxy_gx_gy : ∀ (m n : Nat), gpow x m * gpow y n = gpow y n * gpow x m
+hnf_one : NF 1
+hnf_mul_x : ∀ {z : G}, NF z → NF (x * z)
+hnf_mul_y : ∀ {z : G}, NF z → NF (y * z)
+hnf_mul_xinv : ∀ {z : G}, NF z → NF (x⁻¹ * z)
+hnf_mul_yinv : ∀ {z : G}, NF z → NF (y⁻¹ * z)
+i j δ : Nat
+hgu : u₀ * gpow x i * gpow y j = gpow x (5 * i) * gpow y (5 * j) * u₀
+⊢ u₀ * 1 = u₀
+Main/BurnsideExp6/Exp6HallCore.lean:416:31: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+ht_gx : ∀ (n : Nat), t * gpow x n = gpow y n * t
+ht_gy : ∀ (n : Nat), t * gpow y n = gpow (x⁻¹ * y⁻¹) n * t
+NF : G → Prop := fun z => ∃ i j ε δ, z = (gpow x i * gpow y j * if ε = true then u₀ else 1) * gpow t δ
+hxy_gx_y : ∀ (n : Nat), gpow x n * y = y * gpow x n
+hxy_gx_gy : ∀ (m n : Nat), gpow x m * gpow y n = gpow y n * gpow x m
+hnf_one : NF 1
+hnf_mul_x : ∀ {z : G}, NF z → NF (x * z)
+hnf_mul_y : ∀ {z : G}, NF z → NF (y * z)
+hnf_mul_xinv : ∀ {z : G}, NF z → NF (x⁻¹ * z)
+hnf_mul_yinv : ∀ {z : G}, NF z → NF (y⁻¹ * z)
+hnf_mul_u0 : ∀ {z : G}, NF z → NF (u₀ * z)
+i j δ : Nat
+⊢ 1 * gpow t δ = 1 * 1 * 1 * gpow t δ
+Main/BurnsideExp6/Exp6HallCore.lean:417:30: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+ht_gx : ∀ (n : Nat), t * gpow x n = gpow y n * t
+ht_gy : ∀ (n : Nat), t * gpow y n = gpow (x⁻¹ * y⁻¹) n * t
+NF : G → Prop := fun z => ∃ i j ε δ, z = (gpow x i * gpow y j * if ε = true then u₀ else 1) * gpow t δ
+hxy_gx_y : ∀ (n : Nat), gpow x n * y = y * gpow x n
+hxy_gx_gy : ∀ (m n : Nat), gpow x m * gpow y n = gpow y n * gpow x m
+hnf_one : NF 1
+hnf_mul_x : ∀ {z : G}, NF z → NF (x * z)
+hnf_mul_y : ∀ {z : G}, NF z → NF (y * z)
+hnf_mul_xinv : ∀ {z : G}, NF z → NF (x⁻¹ * z)
+hnf_mul_yinv : ∀ {z : G}, NF z → NF (y⁻¹ * z)
+hnf_mul_u0 : ∀ {z : G}, NF z → NF (u₀ * z)
+i j δ : Nat
+⊢ u₀ * gpow t δ = 1 * 1 * u₀ * gpow t δ
+Main/BurnsideExp6/Exp6HallCore.lean:421:66: error(lean.unknownIdentifier): Unknown identifier `gpow_succ_left`
+Main/BurnsideExp6/Exp6HallCore.lean:423:73: error(lean.unknownIdentifier): Unknown identifier `gpow_succ_left`
+Main/BurnsideExp6/Exp6HallCore.lean:430:16: error: Type mismatch: After simplification, term
+  hw
+ has type
+  NF w
+but is expected to have type
+  NF (1 * w)
+Main/BurnsideExp6/Exp6HallCore.lean:431:25: error(lean.unknownIdentifier): Unknown identifier `gpow_succ_left`
+Main/BurnsideExp6/Exp6HallCore.lean:434:16: error: Type mismatch: After simplification, term
+  hw
+ has type
+  NF w
+but is expected to have type
+  NF (1 * w)
+Main/BurnsideExp6/Exp6HallCore.lean:436:12: error(lean.unknownIdentifier): Unknown identifier `gpow_succ_left`
+Main/BurnsideExp6/Exp6HallCore.lean:456:8: error(lean.unknownIdentifier): Unknown identifier `gpow_mod6`
+Main/BurnsideExp6/Exp6HallCore.lean:258:57: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+u t : G
+hu : u * u = 1
+ht : gpow t 3 = 1
+g : G
+hg : InGen [u, t] g
+u₀ : G := u
+u₁ : G := conj t u
+u₂ : G := conj (t * t) u
+x : G := u₀ * u₁
+y : G := u₁ * u₂
+h0 : u₀ * u₀ = 1
+h1 : u₁ * u₁ = 1
+h2 : u₂ * u₂ = 1
+ht3 : t * t * t = 1
+hti : t⁻¹ = t * t
+ht2i : (t * t)⁻¹ = t
+htrip : u₀ * u₁ * u₂ * (u₀ * u₁ * u₂) = 1
+hxy : x * y = y * x
+hu0_x : u₀ * x = x⁻¹ * u₀
+hu0_y : u₀ * y = y⁻¹ * u₀
+ht_u0 : t * u₀ = u₀ * x * t
+ht_x : t * x = y * t
+ht_y : t * y = x⁻¹ * y⁻¹ * t
+hu0_gx : ∀ (n : Nat), u₀ * gpow x n = gpow x⁻¹ n * u₀
+hu0_gy : ∀ (n : Nat), u₀ * gpow y n = gpow y⁻¹ n * u₀
+ht_gx : ∀ (n : Nat), t * gpow x n = gpow y n * t
+ht_gy : ∀ (n : Nat), t * gpow y n = gpow (x⁻¹ * y⁻¹) n * t
+NF : G → Prop := fun z => ∃ i j ε δ, z = (gpow x i * gpow y j * if ε = true then u₀ else 1) * gpow t δ
+hxy_gx_y : ∀ (n : Nat), gpow x n * y = y * gpow x n
+hxy_gx_gy : ∀ (m n : Nat), gpow x m * gpow y n = gpow y n * gpow x m
+hnf_one : NF 1
+hnf_mul_x : ∀ {z : G}, NF z → NF (x * z)
+hnf_mul_y : ∀ {z : G}, NF z → NF (y * z)
+hnf_mul_xinv : ∀ {z : G}, NF z → NF (x⁻¹ * z)
+hnf_mul_yinv : ∀ {z : G}, NF z → NF (y⁻¹ * z)
+hnf_mul_u0 : ∀ {z : G}, NF z → NF (u₀ * z)
+hnf_mul_t : ∀ {z : G}, NF z → NF (t * z)
+hnf_mul_tinv : ∀ {z : G}, NF z → NF (t⁻¹ * z)
+hnf_mem : ∀ {z : G}, NF z → z ∈ c2c3Cover u t
+⊢ g ∈ c2c3Cover u t
+Main/BurnsideExp6/Exp6HallCore.lean:552:17: error: invalid 'calc' step, left-hand side is
+  x₁ * y₁ * (x₂ * y₂) : G
+but is expected to be
+  x₁ * y₁ * (x₂ * y₂) * (x₁⁻¹ * y₁⁻¹) * (x₂⁻¹ * y₂⁻¹) : G
+Main/BurnsideExp6/Exp6HallCore.lean:555:14: error: invalid 'calc' step, right-hand side is
+  x₁ * x₂ * (y₁ * y₂) : G
+but is expected to be
+  x₁ * x₂ * (y₁ * y₂) * (x₁⁻¹ * y₁⁻¹) * (x₂⁻¹ * y₂⁻¹) : G
+Main/BurnsideExp6/Exp6HallCore.lean:579:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  comm (1 * (ya * yb * (ya⁻¹ * yb⁻¹))) (xc * yc)
+in the target expression
+  comm (comm (1 * comm ya yb) (xc * yc)) (xd * yd) = 1
+
+G : Type u
+inst✝ : Exp6Group G
+hcomm_split :
+  ∀ {x₁ y₁ x₂ y₂ : G},
+    (O2 G).carrier x₁ →
+      (O3 G).carrier y₁ → (O2 G).carrier x₂ → (O3 G).carrier y₂ → comm (x₁ * y₁) (x₂ * y₂) = comm y₁ y₂
+xa ya : G
+hxa : (O2 G).carrier xa
+hya : (O3 G).carrier ya
+xb yb : G
+hxb : (O2 G).carrier xb
+hyb : (O3 G).carrier yb
+xc yc : G
+hxc : (O2 G).carrier xc
+hyc : (O3 G).carrier yc
+xd yd : G
+hxd : (O2 G).carrier xd
+hyd : (O3 G).carrier yd
+h1 : comm ya yb = 1 * comm ya yb
+⊢ comm (comm (1 * comm ya yb) (xc * yc)) (xd * yd) = 1
+Main/BurnsideExp6/Exp6HallCore.lean:643:8: error: Tactic `simp` failed with a nested error:
+(deterministic) timeout at `«Lean.Meta.acLt»`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Main/BurnsideExp6/Exp6HallCore.lean:637:54: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Main/BurnsideExp6/Exp6HallCore.lean:600:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Main/BurnsideExp6/Exp6HallCore.lean:732:11: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+N : NormalSubgrp G
+L_N : List G
+hLN : ∀ (n : G), N.carrier n → n ∈ L_N
+a : G
+gens : List G
+hgen : ∀ (g : G), InGen gens g
+hsub : ∀ (s : G), s ∈ gens → s = a ∨ N.carrier s
+T : List G := [1, a, gpow a 2, gpow a 3, gpow a 4, gpow a 5]
+k r : Nat
+hr : r < 6
+x✝ : 1 < 6
+hkr : gpow a k = gpow a 1
+⊢ a * 1 = 1 ∨
+    a * 1 = a ∨
+      a * 1 = a * (a * 1) ∨
+        a * 1 = a * (a * (a * 1)) ∨ a * 1 = a * (a * (a * (a * 1))) ∨ a * 1 = a * (a * (a * (a * (a * 1))))
+Main/BurnsideExp6/Exp6HallCore.lean:742:25: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+N : NormalSubgrp G
+L_N : List G
+hLN : ∀ (n : G), N.carrier n → n ∈ L_N
+a : G
+gens : List G
+hgen : ∀ (g : G), InGen gens g
+hsub : ∀ (s : G), s ∈ gens → s = a ∨ N.carrier s
+T : List G := [1, a, gpow a 2, gpow a 3, gpow a 4, gpow a 5]
+hT_mem : ∀ (k : Nat), gpow a k ∈ T
+g w : G
+⊢ N.carrier (1 * 1⁻¹)
+Main/BurnsideExp6/Exp6HallCore.lean:745:20: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+N : NormalSubgrp G
+L_N : List G
+hLN : ∀ (n : G), N.carrier n → n ∈ L_N
+gens : List G
+hgen : ∀ (g : G), InGen gens g
+g w s✝ : G
+hs : s✝ ∈ gens
+hsub : ∀ (s : G), s ∈ gens → s = s✝ ∨ N.carrier s
+T : List G := [1, s✝, gpow s✝ 2, gpow s✝ 3, gpow s✝ 4, gpow s✝ 5]
+hT_mem : ∀ (k : Nat), gpow s✝ k ∈ T
+⊢ N.carrier (s✝ * (s✝ * 1)⁻¹)
+Main/BurnsideExp6/Exp6HallCore.lean:746:23: error: Type mismatch: After simplification, term
+  hn
+ has type
+  N.carrier s✝
+but is expected to have type
+  N.carrier (s✝ * 1⁻¹)
+Main/BurnsideExp6/Exp6HallCore.lean:751:28: error(lean.unknownIdentifier): Unknown identifier `a`
+Main/BurnsideExp6/Exp6HallCore.lean:751:37: error(lean.unknownIdentifier): Unknown identifier `a`
+Main/BurnsideExp6/Exp6HallCore.lean:756:23: error: Type mismatch: After simplification, term
+  N.inv_mem hn
+ has type
+  N.carrier s⁻¹
+but is expected to have type
+  N.carrier (s⁻¹ * 1⁻¹)
+Main/BurnsideExp6/Exp6HallCore.lean:763:40: error: Application type mismatch: The argument
+  h2
+has type
+  N.carrier (y✝ * (gpow a k2)⁻¹)
+but is expected to have type
+  N.carrier (?m.732 * (gpow a k2)⁻¹)
+in the application
+  N.conj_mem_normal (gpow a k1) h2
+Main/BurnsideExp6/Exp6HallCore.lean:742:40: warning: This simp argument is unused:
+  N.one_mem
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [gpow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main/BurnsideExp6/Exp6HallCore.lean:745:35: warning: This simp argument is unused:
+  mul_right_inv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [gpow, N.one_mem]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main/BurnsideExp6/Exp6HallCore.lean:745:50: warning: This simp argument is unused:
+  N.one_mem
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [gpow, mul_right_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp6HallCore.lean: FAIL

@@ -1,0 +1,172 @@
+=== Phase 27 - test678: Compiling SchreierTree.lean & AxiomAuditExp6_6.lean ===
+--- SchreierTree.lean ---
+SchreierTree.lean:82:3: error: unknown tactic
+SchreierTree.lean:80:33: error: unsolved goals
+α : Type u
+inst✝ : DecidableEq α
+f : α → α
+T : List α
+hnd : T.Nodup
+hclosed : ∀ (a : α), a ∈ T → f a ∈ T
+hinj : ∀ {a b : α}, a ∈ T → b ∈ T → f a = f b → a = b
+b : α
+hb : b ∈ T
+⊢ ∃ a, a ∈ T ∧ f a = b
+SchreierTree.lean:112:56: error: invalid `▸` notation, expected result type of cast is 
+  x ∈ xs
+however, the equality 
+  heq
+of type 
+  ?m.127 = ?m.128
+does not contain the expected result type on either the left or the right hand side
+SchreierTree.lean:135:22: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hax] at hy
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SchreierTree.lean:252:7: error: unknown tactic
+SchreierTree.lean:248:11: error: unsolved goals
+case zero
+G : Type u
+inst✝ : MyGroup G
+H : Subgrp G
+gens qList : List G
+hq : ∀ (g : G), ∃ q, q ∈ qList ∧ H.carrier (g * q⁻¹)
+st : TreeState H gens
+hk : qList.length - st.reps.length ≤ 0
+t' : G
+ht' : t' ∈ st.reps
+s : G
+hs : s ∈ gens
+⊢ ∃ t, t ∈ st.reps ∧ H.carrier (t' * s * t⁻¹)
+SchreierTree.lean:247:4: error: Alternative `succ` has not been provided
+SchreierTree.lean:240:79: error: unsolved goals
+G : Type u
+inst✝ : MyGroup G
+H : Subgrp G
+gens qList : List G
+hq : ∀ (g : G), ∃ q, q ∈ qList ∧ H.carrier (g * q⁻¹)
+aux :
+  ∀ (k : Nat) (st : TreeState H gens),
+    qList.length - st.reps.length ≤ k →
+      ∃ st', ∀ (t' : G), t' ∈ st'.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st'.reps ∧ H.carrier (t' * s * t⁻¹)
+⊢ ∃ st, ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s * t⁻¹)
+SchreierTree.lean:348:68: error: don't know how to synthesize placeholder
+context:
+G : Type u
+inst✝ : MyGroup G
+H : Subgrp G
+gens : List G
+hgen : ∀ (g : G), InGen gens g
+qList : List G
+hq : ∀ (g : G), ∃ q, q ∈ qList ∧ H.carrier (g * q⁻¹)
+st : TreeState H gens
+hclosed : ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s * t⁻¹)
+repIn : G → G := ⋯
+hrepIn_spec : ∀ {g : G}, (∃ t, t ∈ st.reps ∧ H.carrier (g * t⁻¹)) → repIn g ∈ st.reps ∧ H.carrier (g * (repIn g)⁻¹)
+hclosed_inv : ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s⁻¹ * t⁻¹)
+g x x✝ y✝ : G
+a✝¹ : InGen gens x✝
+a✝ : InGen gens y✝
+ihx : ∀ (t : G), t ∈ st.reps → ∃ t', t' ∈ st.reps ∧ H.carrier (t * x✝ * t'⁻¹)
+ihy : ∀ (t : G), t ∈ st.reps → ∃ t', t' ∈ st.reps ∧ H.carrier (t * y✝ * t'⁻¹)
+t : G
+ht : t ∈ st.reps
+t₁ : G
+ht₁ : t₁ ∈ st.reps
+hc1 : H.carrier (t * x✝ * t₁⁻¹)
+t₂ : G
+ht₂ : t₂ ∈ st.reps
+hc2 : H.carrier (t₁ * y✝ * t₂⁻¹)
+hprod : H.carrier (t * x✝ * t₁⁻¹ * (t₁ * y✝ * t₂⁻¹))
+⊢ G
+SchreierTree.lean:348:64: error: don't know how to synthesize placeholder
+context:
+G : Type u
+inst✝ : MyGroup G
+H : Subgrp G
+gens : List G
+hgen : ∀ (g : G), InGen gens g
+qList : List G
+hq : ∀ (g : G), ∃ q, q ∈ qList ∧ H.carrier (g * q⁻¹)
+st : TreeState H gens
+hclosed : ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s * t⁻¹)
+repIn : G → G := ⋯
+hrepIn_spec : ∀ {g : G}, (∃ t, t ∈ st.reps ∧ H.carrier (g * t⁻¹)) → repIn g ∈ st.reps ∧ H.carrier (g * (repIn g)⁻¹)
+hclosed_inv : ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s⁻¹ * t⁻¹)
+g x x✝ y✝ : G
+a✝¹ : InGen gens x✝
+a✝ : InGen gens y✝
+ihx : ∀ (t : G), t ∈ st.reps → ∃ t', t' ∈ st.reps ∧ H.carrier (t * x✝ * t'⁻¹)
+ihy : ∀ (t : G), t ∈ st.reps → ∃ t', t' ∈ st.reps ∧ H.carrier (t * y✝ * t'⁻¹)
+t : G
+ht : t ∈ st.reps
+t₁ : G
+ht₁ : t₁ ∈ st.reps
+hc1 : H.carrier (t * x✝ * t₁⁻¹)
+t₂ : G
+ht₂ : t₂ ∈ st.reps
+hc2 : H.carrier (t₁ * y✝ * t₂⁻¹)
+hprod : H.carrier (t * x✝ * t₁⁻¹ * (t₁ * y✝ * t₂⁻¹))
+⊢ G
+SchreierTree.lean:348:45: error: don't know how to synthesize placeholder
+context:
+G : Type u
+inst✝ : MyGroup G
+H : Subgrp G
+gens : List G
+hgen : ∀ (g : G), InGen gens g
+qList : List G
+hq : ∀ (g : G), ∃ q, q ∈ qList ∧ H.carrier (g * q⁻¹)
+st : TreeState H gens
+hclosed : ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s * t⁻¹)
+repIn : G → G := ⋯
+hrepIn_spec : ∀ {g : G}, (∃ t, t ∈ st.reps ∧ H.carrier (g * t⁻¹)) → repIn g ∈ st.reps ∧ H.carrier (g * (repIn g)⁻¹)
+hclosed_inv : ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s⁻¹ * t⁻¹)
+g x x✝ y✝ : G
+a✝¹ : InGen gens x✝
+a✝ : InGen gens y✝
+ihx : ∀ (t : G), t ∈ st.reps → ∃ t', t' ∈ st.reps ∧ H.carrier (t * x✝ * t'⁻¹)
+ihy : ∀ (t : G), t ∈ st.reps → ∃ t', t' ∈ st.reps ∧ H.carrier (t * y✝ * t'⁻¹)
+t : G
+ht : t ∈ st.reps
+t₁ : G
+ht₁ : t₁ ∈ st.reps
+hc1 : H.carrier (t * x✝ * t₁⁻¹)
+t₂ : G
+ht₂ : t₂ ∈ st.reps
+hc2 : H.carrier (t₁ * y✝ * t₂⁻¹)
+hprod : H.carrier (t * x✝ * t₁⁻¹ * (t₁ * y✝ * t₂⁻¹))
+⊢ G
+SchreierTree.lean:348:25: error: don't know how to synthesize placeholder
+context:
+G : Type u
+inst✝ : MyGroup G
+H : Subgrp G
+gens : List G
+hgen : ∀ (g : G), InGen gens g
+qList : List G
+hq : ∀ (g : G), ∃ q, q ∈ qList ∧ H.carrier (g * q⁻¹)
+st : TreeState H gens
+hclosed : ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s * t⁻¹)
+repIn : G → G := ⋯
+hrepIn_spec : ∀ {g : G}, (∃ t, t ∈ st.reps ∧ H.carrier (g * t⁻¹)) → repIn g ∈ st.reps ∧ H.carrier (g * (repIn g)⁻¹)
+hclosed_inv : ∀ (t' : G), t' ∈ st.reps → ∀ (s : G), s ∈ gens → ∃ t, t ∈ st.reps ∧ H.carrier (t' * s⁻¹ * t⁻¹)
+g x x✝ y✝ : G
+a✝¹ : InGen gens x✝
+a✝ : InGen gens y✝
+ihx : ∀ (t : G), t ∈ st.reps → ∃ t', t' ∈ st.reps ∧ H.carrier (t * x✝ * t'⁻¹)
+ihy : ∀ (t : G), t ∈ st.reps → ∃ t', t' ∈ st.reps ∧ H.carrier (t * y✝ * t'⁻¹)
+t : G
+ht : t ∈ st.reps
+t₁ : G
+ht₁ : t₁ ∈ st.reps
+hc1 : H.carrier (t * x✝ * t₁⁻¹)
+t₂ : G
+ht₂ : t₂ ∈ st.reps
+hc2 : H.carrier (t₁ * y✝ * t₂⁻¹)
+hprod : H.carrier (t * x✝ * t₁⁻¹ * (t₁ * y✝ * t₂⁻¹))
+⊢ G
+SchreierTree.lean: FAIL (1)

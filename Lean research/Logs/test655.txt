@@ -1,0 +1,21 @@
+=== Phase 22 - test655: Compiling Exp6.lean & AxiomAuditExp6.lean ===
+--- Exp6.lean ---
+Exp6.lean: OK
+--- AxiomAuditExp6.lean ---
+'BurnsideExp6.exp3_xyx' depends on axioms: [propext]
+'BurnsideExp6.exp3_conj_comm' depends on axioms: [propext]
+'BurnsideExp6.exp3_comm_comm_left' depends on axioms: [propext]
+'BurnsideExp6.exp3_comm_comm_right' depends on axioms: [propext]
+'BurnsideExp6.exp3_ba_eq_ab_cinv' depends on axioms: [propext]
+'BurnsideExp6.b23List_length' does not depend on any axioms
+'BurnsideExp6.b23List_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.B_2_3_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exp6_inv_eq_pow5' does not depend on any axioms
+'BurnsideExp6.exp6_gpow_mod6' depends on axioms: [propext]
+'BurnsideExp6.exp6_sq_cube' depends on axioms: [propext]
+'BurnsideExp6.exp6_cube_sq' depends on axioms: [propext]
+'BurnsideExp6.exp6_crt_decomp' depends on axioms: [propext]
+'BurnsideExp6.exp6_crt_unique' depends on axioms: [propext]
+'BurnsideExp6.exp6_part2_inv' depends on axioms: [propext]
+'BurnsideExp6.exp6_part3_inv' depends on axioms: [propext]
+AxiomAuditExp6.lean: OK

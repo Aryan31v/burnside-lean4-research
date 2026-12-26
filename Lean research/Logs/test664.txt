@@ -1,0 +1,25 @@
+=== Phase 24 - test664: Compiling Schreier.lean ===
+Schreier.lean:134:15: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (t * s⁻¹ * t'⁻¹)⁻¹
+in the target expression
+  t * s⁻¹ * t'⁻¹ = (t' * s * t⁻¹)⁻¹
+
+G : Type u
+inst✝ : MyGroup G
+H : Subgrp G
+rt : RightTransversal H
+t s : G
+ht : t ∈ rt.reps
+t' : G := rt.rep (t * s⁻¹)
+hcos : H.carrier (t * s⁻¹ * t'⁻¹)
+hinv_eq : (t * s⁻¹ * t'⁻¹)⁻¹ = t' * s * t⁻¹
+hcos' : H.carrier (t' * s * t⁻¹)
+hrep_eq : rt.rep (t' * s) = t
+⊢ t * s⁻¹ * t'⁻¹ = (t' * s * t⁻¹)⁻¹
+Schreier.lean:218:22: error: typeclass instance problem is stuck
+  MyGroup ?m.119
+
+Note: Lean will not try to resolve this typeclass instance problem because the type argument to `MyGroup` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+Schreier.lean: FAIL (1)

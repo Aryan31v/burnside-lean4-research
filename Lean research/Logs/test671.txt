@@ -1,0 +1,33 @@
+=== Phase 25 - test671: Compiling Exp6HallRed.lean & AxiomAuditExp6_4.lean ===
+--- Exp6HallRed.lean ---
+Exp6HallRed.lean:330:10: error: typeclass instance problem is stuck
+  MyGroup ?m.75
+
+Note: Lean will not try to resolve this typeclass instance problem because the type argument to `MyGroup` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+Exp6HallRed.lean:333:4: error: Type mismatch
+  InGen.gen (List.mem_map.mpr (Exists.intro ⟨s✝, hs⟩ ⟨List.mem_attach S ⟨s✝, hs⟩, rfl⟩))
+has type
+  InGen (List.map ?m.90 S.attach) (?m.90 ⟨s✝, hs⟩)
+but is expected to have type
+  ∀ (hn : H.carrier s✝), InGen sSub✝ ⟨s✝, hn⟩
+Exp6HallRed.lean:336:4: error: Type mismatch
+  InGen.inv (List.mem_map.mpr (Exists.intro ⟨s✝, hs⟩ ⟨List.mem_attach S ⟨s✝, hs⟩, rfl⟩))
+has type
+  InGen (List.map ?m.119 S.attach) (?m.119 ⟨s✝, hs⟩)⁻¹
+but is expected to have type
+  ∀ (hn : H.carrier s✝⁻¹), InGen sSub✝ ⟨s✝⁻¹, hn⟩
+Exp6HallRed.lean:341:4: error: Type mismatch
+  InGen.mul (ihx hxn) (ihy hyn)
+has type
+  InGen
+    (List.map
+      (fun x =>
+        match x with
+        | ⟨x, hx⟩ => ⟨x, ⋯⟩)
+      S.attach)
+    (⟨x✝, hxn⟩ * ⟨y✝, hyn⟩)
+but is expected to have type
+  ∀ (hn : H.carrier (x✝ * y✝)), InGen sSub✝ ⟨x✝ * y✝, hn⟩
+Exp6HallRed.lean: FAIL (1)

@@ -1,0 +1,4 @@
+=== Phase 26 - test675: Compiling Exp6HallLemmas.lean & AxiomAuditExp6_5.lean ===
+--- Exp6HallLemmas.lean ---
+Exp6HallLemmas.lean:274:22: error: No goals to be solved
+Exp6HallLemmas.lean: FAIL (1)

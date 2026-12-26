@@ -1,0 +1,19 @@
+=== Phase 27 - test679: Compiling SchreierTree.lean & AxiomAuditExp6_6.lean ===
+--- SchreierTree.lean ---
+SchreierTree.lean: OK
+--- AxiomAuditExp6_6.lean ---
+'BurnsideExp6.nodup_map_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.nodup_inj_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.filter_length_ge_of_nodup_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exists_closed_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.schreier_tree_of_finite_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.schreier_rank_bound_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exp6_metabelian_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exp6_hall_order_of_G2_exp3_uncond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exp6_hall_order_of_G3_exp2_uncond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exp6_normal2_comm_eq_one' depends on axioms: [propext]
+'BurnsideExp6.O2' depends on axioms: [propext]
+'BurnsideExp6.O2_exp2' depends on axioms: [propext]
+'BurnsideExp6.O2_abelian' depends on axioms: [propext]
+'BurnsideExp6.O2_inter_normal3_trivial' depends on axioms: [propext]
+AxiomAuditExp6_6.lean: OK

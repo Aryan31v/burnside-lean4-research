@@ -1,0 +1,59 @@
+Exp3Bm3.lean:387:64: error: Application type mismatch: The argument
+  hq
+has type
+  q ∈ gen2 gens
+of sort `Prop` but is expected to have type
+  G
+of sort `Type u` in the application
+  gen2_pairwise_comm gens hq
+Exp3Bm3.lean:598:18: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  y3a * evalPows rest ms
+in the target expression
+  g * (gpow a m * (y2a * (y3a * (evalPows rest ms * (y2r * y3r))))) =
+    g * (gpow a m * (y2a * (evalPows rest ms * (y2r * (y3a * y3r)))))
+
+G : Type u
+inst✝ : Exp3Group G
+gens : List G
+a : G
+rest : List G
+ih :
+  ∀ (ms : List Nat),
+    (∀ (x : G), x ∈ rest → x ∈ gens) →
+      ∀ {g : G},
+        g ∈ gens →
+          ∃ y2 y3,
+            y2 ∈ powCover (gen2 gens) ∧
+              y3 ∈ powCover (gen3 gens) ∧ evalPows rest ms * g = g * evalPows rest ms * y2 * y3
+hl : ∀ (x : G), x ∈ a :: rest → x ∈ gens
+g : G
+hg : g ∈ gens
+m : Nat
+ms : List Nat
+ha : a ∈ gens
+hrest : ∀ (x : G), x ∈ rest → x ∈ gens
+y2r y3r : G
+hy2r : y2r ∈ powCover (gen2 gens)
+hy3r : y3r ∈ powCover (gen3 gens)
+hreq : evalPows rest ms * g = g * evalPows rest ms * y2r * y3r
+y2a : G
+hy2a : y2a ∈ powCover (gen2 gens)
+y3a : G
+hy3a : y3a ∈ powCover (gen3 gens)
+haeq : gpow a m * g = g * gpow a m * y2a * y3a
+hpush_y2 :
+  ∀ (l' : List G) (ms' : List Nat),
+    (∀ (x : G), x ∈ l' → x ∈ gens) →
+      ∀ {y : G},
+        y ∈ powCover (gen2 gens) → ∃ z, z ∈ powCover (gen3 gens) ∧ y * evalPows l' ms' = evalPows l' ms' * y * z
+z_cross : G
+hz_cross : z_cross ∈ powCover (gen3 gens)
+hceq : y2a * evalPows rest ms = evalPows rest ms * y2a * z_cross
+h_y2 : y2a * y2r ∈ powCover (gen2 gens)
+h_y3 : z_cross * y3a * y3r ∈ powCover (gen3 gens)
+hzc_c : ∀ (w : G), z_cross * w = w * z_cross
+hy3a_c : ∀ (w : G), y3a * w = w * y3a
+hy3r_c : ∀ (w : G), y3r * w = w * y3r
+⊢ g * (gpow a m * (y2a * (y3a * (evalPows rest ms * (y2r * y3r))))) =
+    g * (gpow a m * (y2a * (evalPows rest ms * (y2r * (y3a * y3r)))))
+Exp3Bm3.lean:745:14: error: No goals to be solved

@@ -1,0 +1,16 @@
+=== Phase 22 - test654: Compiling Exp3.lean, Exp6.lean, AxiomAuditExp6.lean ===
+--- Exp3.lean ---
+Exp3.lean: OK
+--- Exp6.lean ---
+Exp6.lean:148:2: error: Tactic `apply` failed: could not unify the conclusion of `@inv_eq_of_mul_eq_one`
+  ?b = ?a⁻¹
+with the goal
+  (gpow x 4)⁻¹ = gpow x (5 * 4 % 6)
+
+Note: The full type of `@inv_eq_of_mul_eq_one` is
+  ∀ {G : Type ?u.16} [inst : MyGroup G] {a b : G}, a * b = 1 → b = a⁻¹
+
+G : Type u
+inst✝ : Exp6Group G
+x : G
+⊢ (gpow x 4)⁻¹ = gpow x (5 * 4 % 6)

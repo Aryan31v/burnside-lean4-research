@@ -1,0 +1,31 @@
+=== Phase 25 - test673: Compiling Exp6HallRed.lean & AxiomAuditExp6_4.lean ===
+--- Exp6HallRed.lean ---
+Exp6HallRed.lean: OK
+--- AxiomAuditExp6_4.lean ---
+'BurnsideExp6.quotSetoid' does not depend on any axioms
+'BurnsideExp6.quotMyGroup' depends on axioms: [Quot.sound]
+'BurnsideExp6.quotHom_surj' depends on axioms: [Quot.sound]
+'BurnsideExp6.quotHom_ker_iff' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.quot_gpow_eq' depends on axioms: [Quot.sound]
+'BurnsideExp6.InGen_map' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.quot_gen_of_gen' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.rightTransversalOfQuotCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.rightTransversalOfQuotCover_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.quotCoverOfRightTransversal_length' depends on axioms: [propext]
+'BurnsideExp6.quotCoverOfRightTransversal_mem' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.G2' does not depend on any axioms
+'BurnsideExp6.G3' does not depend on any axioms
+'BurnsideExp6.G2_inter_G3' does not depend on any axioms
+'BurnsideExp6.quotG2_exp2Group' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.quotG3_exp3Group' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.G_mod_G2_finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.G_mod_G3_finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.G2_fgen_of_fgen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.G3_fgen_of_fgen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.hall_reduce_to_G2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.hall_reduce_to_G3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.G2_inter_G3_coset_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.hall_reduce_to_G2_inter_G3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.hall_finite_if_G2_exp3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.hall_finite_if_G3_exp2' depends on axioms: [propext, Classical.choice, Quot.sound]
+AxiomAuditExp6_4.lean: OK

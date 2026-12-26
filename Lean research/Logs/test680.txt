@@ -1,0 +1,74 @@
+=== Phase 28 - test680: Compiling O3AndSeries.lean & AxiomAuditExp6_7.lean ===
+--- O3AndSeries.lean ---
+Main/BurnsideExp6/O3AndSeries.lean:61:48: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+N : NormalSubgrp G
+h2 : ∀ (z : G), N.carrier z → z * z = 1
+x : G
+hx : N.carrier (x * x)
+hsq : x * x * (x * x) = 1
+⊢ x * (x * (x * (x * 1))) = x * (x * (x * x))
+Main/BurnsideExp6/O3AndSeries.lean:65:49: error: unsolved goals
+G : Type u
+inst✝ : Exp6Group G
+N : NormalSubgrp G
+h2 : ∀ (z : G), N.carrier z → z * z = 1
+x : G
+hx : N.carrier (x * x)
+h4 : gpow x 4 = 1
+h6 : gpow x 6 = 1
+⊢ x * (x * (x * (x * (x * (x * 1))))) = x * (x * (x * (x * (x * x))))
+Main/BurnsideExp6/O3AndSeries.lean:62:23: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [gpow, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Main/BurnsideExp6/O3AndSeries.lean:129:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  x₂ * (x₂⁻¹ * y₁)
+in the target expression
+  x₁ * (y₁ * (x₂ * y₂)) = x₁ * (x₂ * (x₂⁻¹ * (y₁ * (x₂ * y₂))))
+
+G✝ : Type u
+inst✝¹ : Exp6Group G✝
+G : Type u
+inst✝ : Exp6Group G
+a b : G
+N₁ : NormalSubgrp G
+h1 : ∀ (z : G), N₁.carrier z → gpow z 3 = 1
+ha : N₁.carrier a
+N₂ : NormalSubgrp G
+h2 : ∀ (z : G), N₂.carrier z → gpow z 3 = 1
+hb : N₂.carrier b
+u v x₁ y₁ : G
+hx₁ : N₁.carrier x₁
+hy₁ : N₂.carrier y₁
+hu : u = x₁ * y₁
+x₂ y₂ : G
+hx₂ : N₁.carrier x₂
+hy₂ : N₂.carrier y₂
+hv : v = x₂ * y₂
+⊢ x₁ * (y₁ * (x₂ * y₂)) = x₁ * (x₂ * (x₂⁻¹ * (y₁ * (x₂ * y₂))))
+Main/BurnsideExp6/O3AndSeries.lean:437:59: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  HMul { a // N.carrier a } { a // N.carrier a } ?m.19
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Main/BurnsideExp6/O3AndSeries.lean:436:7: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  MyGroup { a // N.carrier a }
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Main/BurnsideExp6/O3AndSeries.lean:437:7: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  MyGroup { a // N.carrier a }
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+Main/BurnsideExp6/O3AndSeries.lean:491:45: error: Application type mismatch: The argument
+  ih1
+has type
+  N.carrier x✝ → InGen [1] x✝
+but is expected to have type
+  InGen [1] x✝
+in the application
+  InGen.mul ih1
+O3AndSeries.lean: FAIL

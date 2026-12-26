@@ -1,0 +1,17 @@
+=== Phase 25 - test667: Compiling Quotient.lean & Exp6HallRed.lean ===
+--- Quotient.lean ---
+Quotient.lean:60:2: error(lean.unknownIdentifier): Unknown constant `Quotient.eq`
+Quotient.lean:82:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  b⁻¹ * (b * a⁻¹)
+in the target expression
+  b⁻¹ * (b * (a⁻¹ * b)) = a⁻¹ * b
+
+G : Type u
+inst✝ : MyGroup G
+N : NormalSubgrp G
+a b : G
+hab : N.carrier (a * b⁻¹)
+h1 : N.carrier (conj b⁻¹ (a * b⁻¹))
+h2 : N.carrier (conj b⁻¹ (a * b⁻¹))⁻¹
+⊢ b⁻¹ * (b * (a⁻¹ * b)) = a⁻¹ * b
+Quotient.lean: FAIL (1)

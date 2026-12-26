@@ -1,0 +1,97 @@
+=== Phase 24 - test663: Compiling Schreier.lean ===
+Schreier.lean:123:3: error: unknown tactic
+Schreier.lean:122:80: error: unsolved goals
+G : Type u
+inst✝ : MyGroup G
+H : Subgrp G
+rt : RightTransversal H
+t s : G
+ht : t ∈ rt.reps
+⊢ t * s⁻¹ * (rt.rep (t * s⁻¹))⁻¹ = (schreierGen rt (rt.rep (t * s⁻¹)) s)⁻¹
+Schreier.lean:156:5: error: unknown tactic
+Schreier.lean:153:22: error: unsolved goals
+case mul
+G : Type u
+inst✝ : MyGroup G
+H : Subgrp G
+rt : RightTransversal H
+gens : List G
+g x y : G
+hx : InGen gens x
+hy : InGen gens y
+ihx : ∀ (t : G), t ∈ rt.reps → InGen (schreierGens rt gens) (t * x * (rt.rep (t * x))⁻¹)
+ihy : ∀ (t : G), t ∈ rt.reps → InGen (schreierGens rt gens) (t * y * (rt.rep (t * y))⁻¹)
+t : G
+ht : t ∈ rt.reps
+⊢ InGen (schreierGens rt gens) (t * (x * y) * (rt.rep (t * (x * y)))⁻¹)
+Schreier.lean:220:31: error: Application type mismatch: The argument
+  h
+has type
+  List.Mem y as
+but is expected to have type
+  InGen as x
+in the application
+  ih h
+Schreier.lean:225:64: error: Application type mismatch: The argument
+  h
+has type
+  List.Mem y as
+but is expected to have type
+  InGen as x
+in the application
+  ih h
+Schreier.lean:284:7: error: unknown tactic
+Schreier.lean:282:63: error: unsolved goals
+G : Type u
+inst✝¹ : MyGroup G
+inst✝ : DecidableEq G
+H : Subgrp G
+rt : RightTransversal H
+gens : List G
+hm : gens.length ≥ 1
+hn : rt.reps.length ≥ 1
+htree : (List.filter (fun x => decide (x = 1)) (schreierGens rt gens)).length ≥ rt.reps.length - 1
+hlen : (schreierGens rt gens).length = rt.reps.length * gens.length
+hdrop : (dropOnes (schreierGens rt gens)).length + (rt.reps.length - 1) ≤ rt.reps.length * gens.length
+this : gens.length = gens.length - 1 + 1
+⊢ rt.reps.length * gens.length = (gens.length - 1) * rt.reps.length + rt.reps.length
+Schreier.lean:278:2: error: unsolved goals
+case refine_1
+G : Type u
+inst✝¹ : MyGroup G
+inst✝ : DecidableEq G
+H : Subgrp G
+rt : RightTransversal H
+gens : List G
+hm : gens.length ≥ 1
+hn : rt.reps.length ≥ 1
+htree : (List.filter (fun x => decide (x = 1)) (schreierGens rt gens)).length ≥ rt.reps.length - 1
+hlen : (schreierGens rt gens).length = rt.reps.length * gens.length
+hdrop : (dropOnes (schreierGens rt gens)).length + (rt.reps.length - 1) ≤ rt.reps.length * gens.length
+harith : rt.reps.length * gens.length = (gens.length - 1) * rt.reps.length + rt.reps.length
+⊢ (dropOnes (schreierGens rt gens)).length ≤ 1 + (gens.length - 1) * rt.reps.length
+Schreier.lean:276:59: error: unsolved goals
+case refine_2
+G : Type u
+inst✝¹ : MyGroup G
+inst✝ : DecidableEq G
+H : Subgrp G
+rt : RightTransversal H
+gens : List G
+hm : gens.length ≥ 1
+hn : rt.reps.length ≥ 1
+htree : (List.filter (fun x => decide (x = 1)) (schreierGens rt gens)).length ≥ rt.reps.length - 1
+⊢ ∀ (x : G), x ∈ dropOnes (schreierGens rt gens) → H.carrier x
+
+case refine_3
+G : Type u
+inst✝¹ : MyGroup G
+inst✝ : DecidableEq G
+H : Subgrp G
+rt : RightTransversal H
+gens : List G
+hm : gens.length ≥ 1
+hn : rt.reps.length ≥ 1
+htree : (List.filter (fun x => decide (x = 1)) (schreierGens rt gens)).length ≥ rt.reps.length - 1
+⊢ ∀ (h : G), H.carrier h → InGen gens h → InGen (dropOnes (schreierGens rt gens)) h
+Schreier.lean: FAIL (1)

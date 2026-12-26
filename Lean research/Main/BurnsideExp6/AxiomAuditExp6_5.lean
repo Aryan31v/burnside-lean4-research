@@ -1,0 +1,23 @@
+import Exp6HallLemmas
+
+#print axioms BurnsideExp6.exp6_torsion_inter_trivial
+#print axioms BurnsideExp6.exp6_involution_comm_eq_sq
+#print axioms BurnsideExp6.exp6_involution_comm_order3
+#print axioms BurnsideExp6.exp6_part2_comm_eq_sq
+#print axioms BurnsideExp6.exp6_part2_comm_order3
+#print axioms BurnsideExp6.exp6_involution_mul_inv
+#print axioms BurnsideExp6.exp6_comm_involution_sq
+#print axioms BurnsideExp6.exp6_abelian_torsion_inter_trivial
+
+#print axioms BurnsideExp6.subdirect_cover_bound
+#print axioms BurnsideExp6.exp6_hall_finite_of_23_subdirect
+#print axioms BurnsideExp6.hallExp6Order_m1
+#print axioms BurnsideExp6.hallA_eq_schreier
+#print axioms BurnsideExp6.hallExp3_eq_choose
+#print axioms BurnsideExp6.exp6_hall_order_of_G2_exp3_tree
+#print axioms BurnsideExp6.exp6_hall_order_of_G3_exp2_tree
+
+#print axioms BurnsideExp6.derivedSubgrp
+#print axioms BurnsideExp6.quotDerived_exp6Group
+#print axioms BurnsideExp6.quotDerived_comm
+#print axioms BurnsideExp6.exp6_metabelian_finite_of_comm_fgen

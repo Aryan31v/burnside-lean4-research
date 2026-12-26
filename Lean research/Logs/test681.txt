@@ -1,0 +1,26 @@
+=== Phase 28 - test681: Compiling O3AndSeries.lean & AxiomAuditExp6_7.lean ===
+--- O3AndSeries.lean ---
+O3AndSeries.lean: OK
+--- AxiomAuditExp6_7.lean ---
+'BurnsideExp6.exp6_sq_eq_one_of_normal2' depends on axioms: [propext]
+'BurnsideExp6.exp6_cube_eq_one_of_normal3' depends on axioms: [propext]
+'BurnsideExp6.exp6_normal3_mul_exp3' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.O3' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.O3_exp3' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.O2_le_of_normal2' depends on axioms: [propext]
+'BurnsideExp6.O3_le_of_normal3' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.O3_class3' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.O2_inter_O3_trivial' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.O2_O3_comm_eq_one' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.O2_quot_O2_trivial' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.O3_quot_O3_trivial' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.O2_maps_to_O2_quot_O3' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.O3_maps_to_O3_quot_O2' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.exp6_finite_of_quot_O2_O3_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exp6_finite_of_normal_exp2_quot_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exp6_finite_of_normal_exp3_quot_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exp6_finite_of_normal_metabelian_quot_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exp6_finite_of_exp23_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.hasExp23Series_of_quot_O2' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.hasExp23Series_of_quot_O3' depends on axioms: [propext, Quot.sound]
+AxiomAuditExp6_7.lean: exit=0

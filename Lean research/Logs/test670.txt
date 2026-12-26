@@ -1,0 +1,75 @@
+=== Phase 25 - test670: Compiling Exp6HallRed.lean & AxiomAuditExp6_4.lean ===
+--- Exp6HallRed.lean ---
+Exp6HallRed.lean:107:23: warning: This simp argument is unused:
+  ← List.get_eq_getElem
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [evalGenList, hi, mul_one]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp6HallRed.lean:111:23: warning: This simp argument is unused:
+  ← List.get_eq_getElem
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [evalGenList, hi, mul_one, exp2_inv_eq_self]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp6HallRed.lean:143:11: error: unsolved goals
+case gen
+G : Type u
+inst✝ : Exp3Group G
+gens : List G
+x : G
+happ : ∀ (u v : List (Fin gens.length × Bool)), evalGenWord gens (u ++ v) = evalGenWord gens u * evalGenWord gens v
+s✝ : G
+hs : s✝ ∈ gens
+i : Fin gens.length
+hi : gens.get i = s✝
+⊢ gens[↑i] = s✝
+Exp6HallRed.lean:147:11: error: unsolved goals
+case inv
+G : Type u
+inst✝ : Exp3Group G
+gens : List G
+x : G
+happ : ∀ (u v : List (Fin gens.length × Bool)), evalGenWord gens (u ++ v) = evalGenWord gens u * evalGenWord gens v
+s✝ : G
+hs : s✝ ∈ gens
+i : Fin gens.length
+hi : gens.get i = s✝
+⊢ gens[↑i]⁻¹ = s✝⁻¹
+Exp6HallRed.lean:146:23: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [evalGenWord, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp6HallRed.lean:150:23: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [evalGenWord, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp6HallRed.lean:353:43: error: Application type mismatch: The argument
+  ihx
+has type
+  ∀ (hn : (G2 G).carrier x✝), InGen sSub ⟨x✝, hn⟩
+but is expected to have type
+  InGen ?m.353 ?m.354
+in the application
+  InGen.mul ihx
+Exp6HallRed.lean:396:43: error: Application type mismatch: The argument
+  ihx
+has type
+  ∀ (hn : (G3 G).carrier x✝), InGen sSub ⟨x✝, hn⟩
+but is expected to have type
+  InGen ?m.323 ?m.324
+in the application
+  InGen.mul ihx
+Exp6HallRed.lean: FAIL (1)

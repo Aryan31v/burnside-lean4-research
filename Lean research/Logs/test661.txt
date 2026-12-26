@@ -1,0 +1,20 @@
+=== Phase 23 - test661: Compiling Exp3Bm3.lean & AxiomAuditExp6_2.lean ===
+--- Exp3Bm3.lean ---
+Exp3Bm3.lean: OK
+--- AxiomAuditExp6_2.lean ---
+'BurnsideExp6.exp3_conj_pairwise_comm' depends on axioms: [propext]
+'BurnsideExp6.exp3_comm_comm_comm_self' depends on axioms: [propext]
+'BurnsideExp6.exp3_triple_comm_left' depends on axioms: [propext]
+'BurnsideExp6.exp3_triple_skew' depends on axioms: [propext]
+'BurnsideExp6.exp3_triple_cyclic' depends on axioms: [propext]
+'BurnsideExp6.exp3_Q4_eq_one' depends on axioms: [propext]
+'BurnsideExp6.exp3_triple_central' depends on axioms: [propext]
+'BurnsideExp6.exp3_comm_comm_comm_eq_one' depends on axioms: [propext]
+'BurnsideExp6.exp3_triple_mul_left' depends on axioms: [propext]
+'BurnsideExp6.exp3_triple_mul_mid' depends on axioms: [propext]
+'BurnsideExp6.exp3_triple_mul_right' depends on axioms: [propext]
+'BurnsideExp6.b3Cover_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.b3Cover_one_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.b3Cover_closed_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.B_m_3_finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+AxiomAuditExp6_2.lean: OK

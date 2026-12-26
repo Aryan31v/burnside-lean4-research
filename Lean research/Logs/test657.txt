@@ -1,0 +1,23 @@
+Exp3Class3.lean:37:37: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a * ?a⁻¹
+in the target expression
+  x * y * (z * x⁻¹ * z⁻¹) * y⁻¹ = x * y * (x⁻¹ * x) * (z * x⁻¹ * z⁻¹) * y⁻¹
+
+G : Type u
+inst✝ : Exp3Group G
+x y z : G
+⊢ x * y * (z * x⁻¹ * z⁻¹) * y⁻¹ = x * y * (x⁻¹ * x) * (z * x⁻¹ * z⁻¹) * y⁻¹
+Exp3Class3.lean:48:63: error: unsolved goals
+G : Type u
+inst✝ : Exp3Group G
+x y z : G
+⊢ x * (y * (z * (y⁻¹ * (x⁻¹ * z⁻¹)))) = x * (y * (z * (y⁻¹ * (z⁻¹ * (x⁻¹ * (x * (z * (x⁻¹ * z⁻¹))))))))
+Exp3Class3.lean:236:21: error: Unexpected term `Eq.symm this`; expected single reference to variable
+Exp3Class3.lean:285:42: error: Application type mismatch: The argument
+  this
+has type
+  Q4 x z w y = (Q4 z x w y)⁻¹
+but is expected to have type
+  Q4 z x w y = (Q4 x z w y)⁻¹
+in the application
+  congrArg (fun u => u⁻¹) this

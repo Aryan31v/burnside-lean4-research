@@ -1,0 +1,11 @@
+=== Phase 22 - test653: Compiling Exp3.lean, Exp6.lean, AxiomAuditExp6.lean ===
+--- Exp3.lean ---
+Exp3.lean:40:3: error: unknown tactic
+Exp3.lean:32:72: error: unsolved goals
+G : Type u
+inst✝ : Exp3Group G
+x : G
+n : Nat
+hdiv : n = 3 * (n / 3) + n % 3
+hmul : ∀ (k : Nat), gpow x (3 * k) = 1
+⊢ gpow x n = gpow x (n % 3)

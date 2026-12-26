@@ -1,0 +1,215 @@
+Exp3Bm3.lean:121:25: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:121:37: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:121:60: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:121:64: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:130:27: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:130:39: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:131:38: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:131:42: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:133:51: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:134:51: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:135:34: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:136:34: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:137:23: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:138:22: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:139:54: error(lean.unknownIdentifier): Unknown identifier `a`
+Exp3Bm3.lean:289:30: error(lean.unknownIdentifier): Unknown identifier `g`
+Exp3Bm3.lean:289:49: error(lean.unknownIdentifier): Unknown identifier `g`
+Exp3Bm3.lean:290:24: error(lean.unknownIdentifier): Unknown identifier `g`
+Exp3Bm3.lean:290:34: error(lean.unknownIdentifier): Unknown identifier `g`
+Exp3Bm3.lean:290:56: error(lean.unknownIdentifier): Unknown identifier `g`
+Exp3Bm3.lean:296:33: error(lean.unknownIdentifier): Unknown identifier `g`
+Exp3Bm3.lean:296:48: error(lean.unknownIdentifier): Unknown identifier `g`
+Exp3Bm3.lean:297:35: error(lean.unknownIdentifier): Unknown identifier `g`
+Exp3Bm3.lean:392:34: error: Application type mismatch: The argument
+  gen2_pairwise_comm gens
+has type
+  ?m.56 ∈ gen2 gens → ∀ {v : G}, v ∈ gen2 gens → ?m.56 * v = v * ?m.56
+but is expected to have type
+  ∀ (x : G), x ∈ gen2 gens → ∀ (y : G), y ∈ gen2 gens → x * y = y * x
+in the application
+  @mem_powCover_mul_inv G inst✝ (gen2 gens) (gen2_pairwise_comm gens)
+Exp3Bm3.lean:394:34: error: Application type mismatch: The argument
+  gen2_pairwise_comm gens
+has type
+  ?m.79 ∈ gen2 gens → ∀ {v : G}, v ∈ gen2 gens → ?m.79 * v = v * ?m.79
+but is expected to have type
+  ∀ (x : G), x ∈ gen2 gens → ∀ (y : G), y ∈ gen2 gens → x * y = y * x
+in the application
+  @mem_powCover_mul_inv G inst✝ (gen2 gens) (gen2_pairwise_comm gens)
+Exp3Bm3.lean:413:36: error: Application type mismatch: The argument
+  gen3_pairwise_comm gens
+has type
+  ?m.278 ∈ gen3 gens → ∀ {v : G}, v ∈ gen3 gens → ?m.278 * v = v * ?m.278
+but is expected to have type
+  ∀ (x : G), x ∈ gen3 gens → ∀ (y : G), y ∈ gen3 gens → x * y = y * x
+in the application
+  @mem_powCover_mul_inv G inst✝ (gen3 gens) (gen3_pairwise_comm gens)
+Exp3Bm3.lean:416:36: error: Application type mismatch: The argument
+  gen3_pairwise_comm gens
+has type
+  ?m.310 ∈ gen3 gens → ∀ {v : G}, v ∈ gen3 gens → ?m.310 * v = v * ?m.310
+but is expected to have type
+  ∀ (x : G), x ∈ gen3 gens → ∀ (y : G), y ∈ gen3 gens → x * y = y * x
+in the application
+  @mem_powCover_mul_inv G inst✝ (gen3 gens) (gen3_pairwise_comm gens)
+Exp3Bm3.lean:427:39: error: Application type mismatch: The argument
+  gen3_pairwise_comm gens
+has type
+  ?m.438 ∈ gen3 gens → ∀ {v : G}, v ∈ gen3 gens → ?m.438 * v = v * ?m.438
+but is expected to have type
+  ∀ (x : G), x ∈ gen3 gens → ∀ (y : G), y ∈ gen3 gens → x * y = y * x
+in the application
+  @powCover_mul_mem G inst✝ (gen3 gens) (gen3_pairwise_comm gens)
+Exp3Bm3.lean:449:42: error: Application type mismatch: The argument
+  gen3_pairwise_comm gens
+has type
+  ?m.611 ∈ gen3 gens → ∀ {v : G}, v ∈ gen3 gens → ?m.611 * v = v * ?m.611
+but is expected to have type
+  ∀ (x : G), x ∈ gen3 gens → ∀ (y : G), y ∈ gen3 gens → x * y = y * x
+in the application
+  @powCover_mul_mem G inst✝ (gen3 gens) (gen3_pairwise_comm gens)
+Exp3Bm3.lean:472:29: error: Application type mismatch: The argument
+  gen3_pairwise_comm gens
+has type
+  ?m.115 ∈ gen3 gens → ∀ {v : G}, v ∈ gen3 gens → ?m.115 * v = v * ?m.115
+but is expected to have type
+  ∀ (x : G), x ∈ gen3 gens → ∀ (y : G), y ∈ gen3 gens → x * y = y * x
+in the application
+  @powCover_mul_mem G inst✝ (gen3 gens) (gen3_pairwise_comm gens)
+Exp3Bm3.lean:482:37: error: Application type mismatch: The argument
+  gen3_pairwise_comm gens
+has type
+  ?m.251 ∈ gen3 gens → ∀ {v : G}, v ∈ gen3 gens → ?m.251 * v = v * ?m.251
+but is expected to have type
+  ∀ (x : G), x ∈ gen3 gens → ∀ (y : G), y ∈ gen3 gens → x * y = y * x
+in the application
+  @powCover_mul_mem G inst✝ (gen3 gens) (gen3_pairwise_comm gens)
+Exp3Bm3.lean:512:44: error: Application type mismatch: The argument
+  gen2_pairwise_comm gens
+has type
+  ?m.270 ∈ gen2 gens → ∀ {v : G}, v ∈ gen2 gens → ?m.270 * v = v * ?m.270
+but is expected to have type
+  ∀ (x : G), x ∈ gen2 gens → ∀ (y : G), y ∈ gen2 gens → x * y = y * x
+in the application
+  @powCover_mul_mem G inst✝ (gen2 gens) (gen2_pairwise_comm gens)
+Exp3Bm3.lean:553:64: error: unsolved goals
+G : Type u
+inst✝ : Exp3Group G
+gens : List G
+a : G
+rest : List G
+ih :
+  ∀ (ms : List Nat),
+    (∀ (x : G), x ∈ rest → x ∈ gens) →
+      ∀ {g : G},
+        g ∈ gens →
+          ∃ y2 y3,
+            y2 ∈ powCover (gen2 gens) ∧
+              y3 ∈ powCover (gen3 gens) ∧ evalPows rest ms * g = g * evalPows rest ms * y2 * y3
+hl : ∀ (x : G), x ∈ a :: rest → x ∈ gens
+g : G
+hg : g ∈ gens
+m : Nat
+ms : List Nat
+ha : a ∈ gens
+hrest : ∀ (x : G), x ∈ rest → x ∈ gens
+y2r y3r : G
+hy2r : y2r ∈ powCover (gen2 gens)
+hy3r : y3r ∈ powCover (gen3 gens)
+hreq : evalPows rest ms * g = g * evalPows rest ms * y2r * y3r
+y2a : G
+hy2a : y2a ∈ powCover (gen2 gens)
+y3a : G
+hy3a : y3a ∈ powCover (gen3 gens)
+haeq : gpow a m * g = g * gpow a m * y2a * y3a
+ms' : List Nat
+a✝¹ : ∀ (x : G), x ∈ [] → x ∈ gens
+y : G
+a✝ : y ∈ powCover (gen2 gens)
+⊢ y = 1 * y
+Exp3Bm3.lean:557:49: error: unsolved goals
+G : Type u
+inst✝ : Exp3Group G
+gens : List G
+a : G
+rest : List G
+ih :
+  ∀ (ms : List Nat),
+    (∀ (x : G), x ∈ rest → x ∈ gens) →
+      ∀ {g : G},
+        g ∈ gens →
+          ∃ y2 y3,
+            y2 ∈ powCover (gen2 gens) ∧
+              y3 ∈ powCover (gen3 gens) ∧ evalPows rest ms * g = g * evalPows rest ms * y2 * y3
+hl : ∀ (x : G), x ∈ a :: rest → x ∈ gens
+g : G
+hg : g ∈ gens
+m : Nat
+ms : List Nat
+ha : a ∈ gens
+hrest : ∀ (x : G), x ∈ rest → x ∈ gens
+y2r y3r : G
+hy2r : y2r ∈ powCover (gen2 gens)
+hy3r : y3r ∈ powCover (gen3 gens)
+hreq : evalPows rest ms * g = g * evalPows rest ms * y2r * y3r
+y2a : G
+hy2a : y2a ∈ powCover (gen2 gens)
+y3a : G
+hy3a : y3a ∈ powCover (gen3 gens)
+haeq : gpow a m * g = g * gpow a m * y2a * y3a
+p : G
+ps : List G
+ihp :
+  ∀ (ms' : List Nat),
+    (∀ (x : G), x ∈ ps → x ∈ gens) →
+      ∀ {y : G},
+        y ∈ powCover (gen2 gens) → ∃ z, z ∈ powCover (gen3 gens) ∧ y * evalPows ps ms' = evalPows ps ms' * y * z
+hps : ∀ (x : G), x ∈ p :: ps → x ∈ gens
+y : G
+hy : y ∈ powCover (gen2 gens)
+⊢ y = 1 * y
+Exp3Bm3.lean:564:37: error: Application type mismatch: The argument
+  gen3_pairwise_comm gens
+has type
+  ?m.403 ∈ gen3 gens → ∀ {v : G}, v ∈ gen3 gens → ?m.403 * v = v * ?m.403
+but is expected to have type
+  ∀ (x : G), x ∈ gen3 gens → ∀ (y : G), y ∈ gen3 gens → x * y = y * x
+in the application
+  @powCover_mul_mem G inst✝ (gen3 gens) (gen3_pairwise_comm gens)
+Exp3Bm3.lean:570:48: error: Application type mismatch: The argument
+  gen3_pairwise_comm gens
+has type
+  ?m.529 ∈ gen3 gens → ∀ {v : G}, v ∈ gen3 gens → ?m.529 * v = v * ?m.529
+but is expected to have type
+  ∀ (x : G), x ∈ gen3 gens → ∀ (y : G), y ∈ gen3 gens → x * y = y * x
+in the application
+  @powCover_mul_mem G inst✝ (gen3 gens) (gen3_pairwise_comm gens)
+Exp3Bm3.lean:582:25: error: Application type mismatch: The argument
+  gen2_pairwise_comm gens
+has type
+  ?m.573 ∈ gen2 gens → ∀ {v : G}, v ∈ gen2 gens → ?m.573 * v = v * ?m.573
+but is expected to have type
+  ∀ (x : G), x ∈ gen2 gens → ∀ (y : G), y ∈ gen2 gens → x * y = y * x
+in the application
+  @powCover_mul_mem G inst✝ (gen2 gens) (gen2_pairwise_comm gens)
+Exp3Bm3.lean:686:18: error: unsolved goals
+case cons
+G : Type u
+inst✝ : Exp3Group G
+gens : List G
+f : G → List G
+k : Nat
+a : G
+r : List G
+ih : (∀ (x : G), x ∈ r → (f x).length = k) → (List.flatMap f r).length = r.length * k
+hk : ∀ (x : G), x ∈ a :: r → (f x).length = k
+⊢ k + r.length * k = r.length * k + k
+Exp3Bm3.lean:728:21: error: Application type mismatch: The argument
+  gen2_pairwise_comm gens
+has type
+  ?m.277 ∈ gen2 gens → ∀ {v : G}, v ∈ gen2 gens → ?m.277 * v = v * ?m.277
+but is expected to have type
+  ∀ (x : G), x ∈ gen2 gens → ∀ (y : G), y ∈ gen2 gens → x * y = y * x
+in the application
+  @powCover_mul_mem G inst✝ (gen2 gens) (gen2_pairwise_comm gens)

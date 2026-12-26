@@ -1,0 +1,24 @@
+=== Phase 26 - test676: Compiling Exp6HallLemmas.lean & AxiomAuditExp6_5.lean ===
+--- Exp6HallLemmas.lean ---
+Exp6HallLemmas.lean: OK
+--- AxiomAuditExp6_5.lean ---
+'BurnsideExp6.exp6_torsion_inter_trivial' depends on axioms: [propext]
+'BurnsideExp6.exp6_involution_comm_eq_sq' depends on axioms: [propext]
+'BurnsideExp6.exp6_involution_comm_order3' depends on axioms: [propext]
+'BurnsideExp6.exp6_part2_comm_eq_sq' depends on axioms: [propext]
+'BurnsideExp6.exp6_part2_comm_order3' depends on axioms: [propext]
+'BurnsideExp6.exp6_involution_mul_inv' does not depend on any axioms
+'BurnsideExp6.exp6_comm_involution_sq' depends on axioms: [propext]
+'BurnsideExp6.exp6_abelian_torsion_inter_trivial' depends on axioms: [propext]
+'BurnsideExp6.subdirect_cover_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exp6_hall_finite_of_23_subdirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.hallExp6Order_m1' does not depend on any axioms
+'BurnsideExp6.hallA_eq_schreier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.hallExp3_eq_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exp6_hall_order_of_G2_exp3_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.exp6_hall_order_of_G3_exp2_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BurnsideExp6.derivedSubgrp' does not depend on any axioms
+'BurnsideExp6.quotDerived_exp6Group' depends on axioms: [Quot.sound]
+'BurnsideExp6.quotDerived_comm' depends on axioms: [propext, Quot.sound]
+'BurnsideExp6.exp6_metabelian_finite_of_comm_fgen' depends on axioms: [propext, Classical.choice, Quot.sound]
+AxiomAuditExp6_5.lean: OK

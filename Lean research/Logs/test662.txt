@@ -1,0 +1,3 @@
+=== Phase 24 - test662: Compiling Schreier.lean ===
+input file '/home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/Main/BurnsideExp6/Schreier.lean' must be contained in root directory (/home/cryptonic/OpenBot/Agents/agent-b2ec2bbc-76f0-4321-8948-6d4383773a59/)
+Schreier.lean: FAIL (1)
