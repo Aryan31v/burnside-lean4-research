@@ -2,6 +2,8 @@
 
 Pure **Lean 4.37.0** formalization of Burnside exponent-4 group theory (no Mathlib, zero `sorry`, zero `sorryAx`, zero `native_decide`, zero custom axioms), alongside fast **Rust** Todd-Coxeter coset enumeration (`tc_rust`) and Knuth-Bendix rewriting (`kb_rust`) tools and immutable sequential test logs (`test1.txt`–`test651.txt`).
 
+**New to Lean?** Read the human-readable mathematical write-up in [PROOF_OVERVIEW.md](PROOF_OVERVIEW.md).
+
 ## Headline Result: Unconditional `B_2_4_finite` (`Exp4B24.lean`)
 
 **Burnside's Theorem (1902) for `B(2,4)` is 100% unconditionally kernel-verified in pure Lean 4.37.0:**
