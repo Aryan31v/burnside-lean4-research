@@ -1,0 +1,130 @@
+Exp4B24Exact.lean:91:14: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  x * (x * ?c)
+in the target expression
+  x * v * (x * v) * x = x * (x * (x * v * (x * v)) * x)
+
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hx : x * x = 1
+v : G := conj y x
+hv : v * v = 1
+hinv_x : x⁻¹ = x
+hinv_v : v⁻¹ = v
+hstep : x * (x * v * (x * v)) * x = v * x * (v * x)
+hinv_eq : x * v * (x * v) = v * x * (v * x)
+⊢ x * v * (x * v) * x = x * (x * (x * v * (x * v)) * x)
+Exp4B24Exact.lean:104:96: error: unexpected token ')'; expected 'by' or 'from'
+Exp4B24Exact.lean:104:13: error: Type mismatch
+  y⁻¹ * (y * (y * (x * (y⁻¹ * (y⁻¹ * (y * (y * (y * (x * (y⁻¹ * (y⁻¹ * y⁻¹)))))))))))
+has type
+  G
+but is expected to have type
+  Sort u
+Exp4B24Exact.lean:104:8: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hy4 : y * y * y * y = 1
+hxy4 : x * y * (x * y) * (x * y * (x * y)) = 1
+⊢ sorry
+Exp4B24Exact.lean:97:62: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hy4 : y * y * y * y = 1
+hxy4 : x * y * (x * y) * (x * y * (x * y)) = 1
+h1 : x * conj y x * conj (y * y) x * conj (y * y * y) x = x * y * x * y * x * y * x * (y⁻¹ * y⁻¹ * y⁻¹)
+⊢ x * conj y x * conj (y * y) x * conj (y * y * y) x = 1
+Exp4B24Exact.lean:137:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  conj (y * (y * y)) x
+in the target expression
+  conj y x0 * conj y x2 = conj y x2 * conj y x0
+
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hx : x * x = 1
+x0 : G := x
+x1 : G := conj y x
+x2 : G := conj (y * y) x
+x3 : G := conj (y * y * y) x
+hx0 : x0 * x0 = 1
+hx1 : x1 * x1 = 1
+hx2 : x2 * x2 = 1
+hx3 : x3 * x3 = 1
+h02 : x0 * x2 = x2 * x0
+this : conj y x0 * conj y x2 = conj y x2 * conj y x0
+⊢ x1 * x3 = x3 * x1
+Exp4B24Exact.lean:165:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  conj (y * y) x
+in the target expression
+  conj y x0 * conj y x1 * (conj y x0 * conj y x1) = x1 * x2 * (x1 * x2)
+
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hx : x * x = 1
+x0 : G := x
+x1 : G := conj y x
+x2 : G := conj (y * y) x
+x3 : G := conj (y * y * y) x
+hx0 : x0 * x0 = 1
+hx1 : x1 * x1 = 1
+hx2 : x2 * x2 = 1
+hx3 : x3 * x3 = 1
+h02 : x0 * x2 = x2 * x0
+h13 : x1 * x3 = x3 * x1
+hprod1 : x0 * x1 * x2 * x3 = 1
+h01_32 : x0 * x1 = x3 * x2
+h12_03 : x1 * x2 = x0 * x3
+hsq_eq : x0 * x1 * (x0 * x1) = x1 * x2 * (x1 * x2)
+⊢ conj y x0 * conj y x1 * (conj y x0 * conj y x1) = x1 * x2 * (x1 * x2)
+Exp4B24Exact.lean:191:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  conj (y * (y * y)) x
+in the target expression
+  conj y x0 * conj y x2 = conj y x2 * conj y x0
+
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hx : x * x = 1
+x0 : G := x
+x1 : G := conj y x
+x2 : G := conj (y * y) x
+x3 : G := conj (y * y * y) x
+hx0 : x0 * x0 = 1
+hx1 : x1 * x1 = 1
+hx2 : x2 * x2 = 1
+hx3 : x3 * x3 = 1
+h02 : x0 * x2 = x2 * x0
+this : conj y x0 * conj y x2 = conj y x2 * conj y x0
+⊢ x1 * x3 = x3 * x1
+Exp4B24Exact.lean:217:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  conj (y * (y * y)) x
+in the target expression
+  conj y (conj (y * y) x) = conj (y * y * y) x
+
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hx : x * x = 1
+x0 : G := x
+x1 : G := conj y x
+x2 : G := conj (y * y) x
+x3 : G := conj (y * y * y) x
+hx0 : x0 * x0 = 1
+hx1 : x1 * x1 = 1
+hx2 : x2 * x2 = 1
+hx3 : x3 * x3 = 1
+h02 : x0 * x2 = x2 * x0
+h13 : x1 * x3 = x3 * x1
+h02_sq : x0 * x2 * (x0 * x2) = 1
+hprod1 : x0 * x1 * x2 * x3 = 1
+h23_10 : x2 * x3 = x1 * x0
+hcy2 : comm x (y * y) = x0 * x2
+⊢ conj y (conj (y * y) x) = conj (y * y * y) x
+Exp4B24Exact.lean:219:2: error: 'change' tactic failed, pattern
+  x0 * x2 * (x1 * x3) = x0 * x1 * (x0 * x1)
+is not definitionally equal to target
+  x0 * x2 * (conj y x0 * x3) = comm x y * comm x y

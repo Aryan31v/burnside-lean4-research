@@ -1,0 +1,17 @@
+Phase 21 - test644: Leave-one-out check for [[a^2, b]^2, a] = 1 & backward-sliced TC proof DAG for B(2,4)
+Status: PASS
+Findings:
+1. Route A (pure algebra) leave-one-out test on min9 = ['a','b','ab','aB','aab','abb','aabb','abaB','abAb']:
+   - Dropping any of a, b, ab, aB, aab, abb, aabb diverges (>25000 cosets).
+   - Dropping abaB converges to order 8192 (holds=True).
+   - Dropping abAb converges to order 8192 (holds=False).
+   Conclusion: [[a^2, b]^2, a] = 1 requires essentially the full B(2,4) presentation.
+2. Route B (proof-carrying Todd-Coxeter DAG, tc_cert_gen.py) with backward slicing from all 4096*4 surviving edges:
+   - min9 (9 relators): live=4096, total_cosets=14817, raw_pfs=94763, sliced_pfs=85461
+     kinds: {'def': 14400, 'inv': 19424, 'ded': 4199, 'col_i': 774, 'sym': 29538, 'cong': 7804, 'col': 9278, 'rel': 13, 'trans': 31}
+   - all len<=4 (35 relators): live=4096, total_cosets=10406, raw_pfs=63674, sliced_pfs=58746
+     kinds: {'def': 10323, 'inv': 15134, 'ded': 4215, 'col': 5426, 'sym': 18071, 'cong': 4873, 'col_i': 675, 'rel': 4, 'trans': 25}
+     (ONLY 4 closed-loop relator merges and 4215 deductions!)
+Next step:
+   Write Exp4TCCore.lean (pure Lean 4.37.0, zero sorry/native_decide) and emit the
+   chunked proof-carrying B(2,4) certificate to prove unconditional B_2_4_finite (|⟨a,b⟩| ≤ 4096).

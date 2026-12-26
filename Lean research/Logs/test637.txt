@@ -1,0 +1,145 @@
+Exp4B24Exact.lean:68:43: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exp4B24Exact.lean:77:3: error: unknown tactic
+Exp4B24Exact.lean:75:61: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hx : x * x = 1
+⊢ x * conj y x * (x * conj y x) * x = x * (x * conj y x * (x * conj y x))
+Exp4B24Exact.lean:113:4: error: Type mismatch: After simplification, term
+  this
+ has type
+  conj y x0 * conj y (conj (y * y) x) = conj y (conj (y * y) x) * conj y x0
+but is expected to have type
+  conj y x * conj (y * (y * y)) x = conj (y * (y * y)) x * conj y x
+Exp4B24Exact.lean:119:41: error(lean.unknownIdentifier): Unknown identifier `inv_mul_cancel_left`
+Exp4B24Exact.lean:119:62: error(lean.unknownIdentifier): Unknown identifier `mul_inv_cancel_left`
+Exp4B24Exact.lean:117:101: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hx : x * x = 1
+x0 : G := x
+x1 : G := conj y x
+x2 : G := conj (y * y) x
+x3 : G := conj (y * y * y) x
+hx0 : x0 * x0 = 1
+hx1 : x1 * x1 = 1
+hx2 : x2 * x2 = 1
+hx3 : x3 * x3 = 1
+h02 : x0 * x2 = x2 * x0
+h13 : x1 * x3 = x3 * x1
+hy4 : y * y * y * y = 1
+⊢ x * (y * (x * (y⁻¹ * (y * (y * (x * (y⁻¹ * (y⁻¹ * (y * (y * (y * (x * (y⁻¹ * (y⁻¹ * y⁻¹)))))))))))))) =
+    x * (y * (x * (y * (x * (y * (x * (y * (y⁻¹ * (y⁻¹ * (y⁻¹ * y⁻¹))))))))))
+Exp4B24Exact.lean:149:4: error: Tactic `rfl` failed: The left-hand side
+  conj y x0 * conj y x1 * (conj y x0 * conj y x1)
+is not definitionally equal to the right-hand side
+  x1 * x2 * (x1 * x2)
+
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hx : x * x = 1
+x0 : G := x
+x1 : G := conj y x
+x2 : G := conj (y * y) x
+x3 : G := conj (y * y * y) x
+hx0 : x0 * x0 = 1
+hx1 : x1 * x1 = 1
+hx2 : x2 * x2 = 1
+hx3 : x3 * x3 = 1
+h02 : x0 * x2 = x2 * x0
+h13 : x1 * x3 = x3 * x1
+hy4 : y * y * y * y = 1
+hprod1 : x0 * x1 * x2 * x3 = 1
+h01_32 : x0 * x1 = x3 * x2
+h12_03 : x1 * x2 = x0 * x3
+hsq_eq : x0 * x1 * (x0 * x1) = x1 * x2 * (x1 * x2)
+⊢ conj y x0 * conj y x1 * (conj y x0 * conj y x1) = x1 * x2 * (x1 * x2)
+Exp4B24Exact.lean:155:5: error(lean.unknownIdentifier): Unknown identifier `mul_a_eq_conj_mul_a`
+Exp4B24Exact.lean:112:25: warning: This simp argument is unused:
+  conj_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [conj_mul] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4B24Exact.lean:148:25: warning: This simp argument is unused:
+  conj_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [conj_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4B24Exact.lean:179:4: error: Type mismatch: After simplification, term
+  this
+ has type
+  conj y x0 * conj y (conj (y * y) x) = conj y (conj (y * y) x) * conj y x0
+but is expected to have type
+  conj y x * conj (y * (y * y)) x = conj (y * (y * y)) x * conj y x
+Exp4B24Exact.lean:190:41: error(lean.unknownIdentifier): Unknown identifier `inv_mul_cancel_left`
+Exp4B24Exact.lean:190:62: error(lean.unknownIdentifier): Unknown identifier `mul_inv_cancel_left`
+Exp4B24Exact.lean:188:101: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hx : x * x = 1
+x0 : G := x
+x1 : G := conj y x
+x2 : G := conj (y * y) x
+x3 : G := conj (y * y * y) x
+hx0 : x0 * x0 = 1
+hx1 : x1 * x1 = 1
+hx2 : x2 * x2 = 1
+hx3 : x3 * x3 = 1
+h02 : x0 * x2 = x2 * x0
+h13 : x1 * x3 = x3 * x1
+h02_sq : x0 * x2 * (x0 * x2) = 1
+hy4 : y * y * y * y = 1
+⊢ x * (y * (x * (y⁻¹ * (y * (y * (x * (y⁻¹ * (y⁻¹ * (y * (y * (y * (x * (y⁻¹ * (y⁻¹ * y⁻¹)))))))))))))) =
+    x * (y * (x * (y * (x * (y * (x * (y * (y⁻¹ * (y⁻¹ * (y⁻¹ * y⁻¹))))))))))
+Exp4B24Exact.lean:205:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  comm x (y * y)
+in the target expression
+  comm (x * conj (y * y) x) y = comm x y * comm x y
+
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hx : x * x = 1
+x0 : G := x
+x1 : G := conj y x
+x2 : G := conj (y * y) x
+x3 : G := conj (y * y * y) x
+hx0 : x0 * x0 = 1
+hx1 : x1 * x1 = 1
+hx2 : x2 * x2 = 1
+hx3 : x3 * x3 = 1
+h02 : x0 * x2 = x2 * x0
+h13 : x1 * x3 = x3 * x1
+h02_sq : x0 * x2 * (x0 * x2) = 1
+hy4 : y * y * y * y = 1
+hprod1 : x0 * x1 * x2 * x3 = 1
+h23_10 : x2 * x3 = x1 * x0
+hcy2 : comm x (y * y) = x0 * x2
+⊢ comm (x * conj (y * y) x) y = comm x y * comm x y
+Exp4B24Exact.lean:178:25: warning: This simp argument is unused:
+  conj_comp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [conj_mul] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exp4B24Exact.lean:269:13: error(lean.unknownIdentifier): Unknown identifier `mul_a_eq_conj_mul_a`
+Exp4B24Exact.lean:267:85: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ comm (a * a) b * comm (a * a) b * a = a * (comm (a * a) b * comm (a * a) b) ↔
+    conj a (comm (a * a) b * comm (a * a) b) = comm (a * a) b * comm (a * a) b

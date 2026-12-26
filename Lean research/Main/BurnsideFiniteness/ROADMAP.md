@@ -40,8 +40,27 @@ Status: Pure Lean 4.37.0 kernel verification — **no Mathlib, zero `sorry`, zer
     - **`exp4_2gen_lcs5_cover_4096`**: explicit coset cover of `G` modulo `γ_6(G)` of length **exactly `4096`**.
     - **`R_2_4_order_le_4096`**: for EVERY 2-generated exponent-4 group `G` and EVERY `k : Nat`, `G / lcs G k` is covered by a list of length **`4096`**!
     - **`B_2_4_finite_of_nilpotent`**: ANY nilpotent 2-generated exponent-4 group (of ANY class `c`) has order **at most `4096`**!
+29. **`Exp4B24Exact.lean`** — **Exact Non-Modular Involution-Center Theorems** (ONLY `[propext]`, zero `Classical.choice`, zero `Quot.sound`, zero `sorry`, zero `native_decide`!):
+    - `exp4_involution_comm_conj_sq`: if `x^2 = 1`, then `x` commutes with `conj (y^2) x`.
+    - `exp4_involution_comm_sq_comm_left`: if `x^2 = 1`, then `[x, y]^2` commutes with `x` (exact in `G`).
+    - **`exp4_involution_comm_sq_comm_right`**: if `x^2 = 1`, then **`[x, y]^2` commutes with `y`** (exact 4-line proof in `G` via `x0*x1*x2*x3 = 1` and `x0↔x2, x1↔x3`!).
+    - **`exp4_inv_comm_ysq_comm_y`**: if `x^2 = 1`, then **`[[x, y^2], y] = [x, y]^2`** (exact 3-line proof in `G`!).
+    - **`exp4_comm_d8z_b_eq_cca` & `exp4_comm_d8z_a_eq_ccb`**: `[[a^2, b^2], b] = [a^2, b]^2` and `[[b^2, a^2], a] = [b^2, a]^2` (exact in `G`).
+    - `exp4_cca_sq_eq_one`, `exp4_cca_comm_asq`, `exp4_cca_comm_b`, `exp4_ccb_sq_eq_one`, `exp4_ccb_comm_bsq`, `exp4_ccb_comm_a`.
+    - **`exp4_conj_cca_eq_comm_asq_ab` & `exp4_cca_comm_a_iff`**: `[cca, a] = 1 ↔ [a^2, a * b]^2 = [a^2, b]^2` (exact in `G`).
 
-## Remaining Step for Unconditional `B_2_4_finite` / `sanov_B_m_4_finite`
+30. **`Exp4TCCore.lean`** — **Proof-Carrying Todd–Coxeter Engine for Exponent-4 Groups** (zero axioms for `tc_gen2_covered_of_closed`!):
+    - `TCGen`, `invW`, `evalW`, `evalW_append`, `evalW_invW`, `evalW_four_eq_one`.
+    - 8 O(1)-checked proof-step combinators: `tc_inv`, `tc_cong`, `tc_sym`, `tc_trans`, `tc_col`, `tc_col_i`, `tc_rel`, `tc_ded`.
+    - `tc_gen2_covered_of_closed`: closed finite list containing `1` covers all of `InGen2 a b` (zero axioms!).
+31. **`Exp4B24.lean` + `B24Cert/` (`B24Defs0..4`, `B24Pf0..19`, `B24Final`, `B24Close0..15`)** — **LANDMARK UNCONDITIONAL THEOREM: Burnside (1902) `B_2_4_finite` (`|⟨a, b⟩| ≤ 4096`)!**
+    - Proof-carrying Todd–Coxeter certificate over all 35 canonical length `≤ 4` relators `w^4 = 1`: 4,096 surviving cosets, 10,406 total cosets (10,324 used), 4 closed-loop relator merges, 4,215 relator deductions, 58,746 sliced proof nodes.
+    - **`B_2_4_finite`**: `∀ {G : Type u} [Exp4Group G] (a b : G), ∃ (xs : List G), xs.length = 4096 ∧ ∀ g : G, InGen2 a b g → g ∈ xs`.
+    - **Axiom audit (`AxiomAudit25.lean`, `test651.txt`)**: `B_2_4_finite`, `b24List_length`, `one_mem_b24List`, `b24List_closed` depend **ONLY on `[propext]`** (zero `Classical.choice`, zero `Quot.sound`, zero `sorryAx`, zero `native_decide`, zero custom axioms!). `tc_gen2_covered_of_closed` depends on **no axioms at all**.
 
-- **Path A (Sanov 1940 extension lemma, `SanovSubgrpChain.lean`)**: Prove `SanovExtPrinciple G` for `[H : normInter H a] ≥ 4` (already proved for `|H| ≤ 2`, `[H : N] ≤ 2`, and `[H : N] ≤ 3`).
-- **Path B (Nilpotency / `γ_6 = {1}` directly in `G`, `Exp4R24.lean`)**: **`R_2_4_order_le_4096` and `B_2_4_finite_of_nilpotent` are 100% proved!** To drop the nilpotent hypothesis for `B(2, 4)` (and obtain unconditional `B_2_4_finite`), we need `γ_6(G) = {1}` directly in `G` without assuming `γ_7(G) = {1}` (e.g., exact non-modular group rewriting, a finite-index subgroup argument, or Sanov 1940 finiteness).
+## Remaining Step for General `sanov_B_m_4_finite`
+
+- **Completed milestone**: **`B_2_4_finite` (`|B(2, 4)| ≤ 4096`) is 100% unconditionally proved in pure Lean 4.37.0!**
+- **Next milestone (`B(m, 4)` for general `m ≥ 3`)**:
+  - **Path A (Sanov 1940 extension lemma, `SanovSubgrpChain.lean`)**: Prove `SanovExtPrinciple G` for `[H : normInter H a] ≥ 4` (already proved for `|H| ≤ 2`, `[H : N] ≤ 2`, and `[H : N] ≤ 3`).
+  - **Path B (Wright 1961 nilpotency, `SanovLCSGen.lean`)**: Prove `γ_{3m}(G) = {1}` for every `m`-generated exponent-4 group `G`, feeding directly into `sanov_exp4_fgen_nilpotent_finite`.

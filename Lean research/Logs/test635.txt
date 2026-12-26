@@ -1,0 +1,18 @@
+Phase 20 - test635: Minimal x^4 = 1 relator set for B(2,4) (order 4096) via Todd-Coxeter
+Status: PASS
+Engine: Python HLT Todd-Coxeter (b24_probe.py)
+Result:
+- max_len=2 (4 relators): did not converge (hit 25000 cosets)
+- max_len=3 (14 relators): did not converge (hit 25000 cosets)
+- max_len=4 (35 relators): converged=True, live=4096, total_def=10404, time=0.42s
+- Filtered (33 relators): converged=True, live=4096, total_def=10404
+- Greedy minimal subset (9 relators):
+  ['a', 'b', 'ab', 'aB', 'aab', 'abb', 'aabb', 'abaB', 'abAb']
+  (each raised to the 4th power = 1)
+  converged=True, live=4096, total_def=14817
+Implication:
+  ANY 2-generated group G = <a, b> satisfying x^4 = 1 for all x in G is a quotient of
+  <a, b | a^4, b^4, (ab)^4, (aB)^4, (aab)^4, (abb)^4, (aabb)^4, (abaB)^4, (abAb)^4>,
+  which has EXACT order 4096. Therefore a kernel-verified Todd-Coxeter / Knuth-Bendix
+  certificate of this 9-relator presentation yields UNCONDITIONAL B_2_4_finite
+  (|G| <= 4096) in pure Lean 4.37.0 with zero sorry, zero native_decide, zero custom axioms!

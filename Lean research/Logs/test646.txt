@@ -1,0 +1,15 @@
+=== Phase 21 - test646: Compiling B24Pf1..19 (pure Lean 4.37.0 kernel) ===
+B24Pf1.lean ... OK (8s)
+B24Pf2.lean ... OK (9s)
+B24Pf3.lean ... OK (9s)
+B24Pf4.lean ... OK (9s)
+B24Pf5.lean ... OK (7s)
+B24Pf6.lean ... OK (8s)
+B24Pf7.lean ... OK (8s)
+B24Pf8.lean ... OK (8s)
+B24Pf9.lean ... OK (7s)
+B24Pf10.lean ... OK (7s)
+B24Pf11.lean ... OK (6s)
+B24Pf12.lean ... OK (8s)
+B24Pf13.lean ... OK (7s)
+B24Pf14.lean ... 

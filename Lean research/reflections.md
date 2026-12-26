@@ -2503,3 +2503,32 @@ Immutable logs live in `Logs/testN.txt` (`chmod 444`). This file records post-ru
   - **`B_2_4_finite_of_nilpotent`**: ANY nilpotent 2-generated exponent-4 group `G` (of ANY class `c`) has order `≤ 4096`.
 - **Axiom audits (`test634.txt`)**: All 7 theorems depend ONLY on `[propext, Classical.choice, Quot.sound]`.
 - **Remaining gap for unconditional `B_2_4_finite`**: Proving `γ_6(G) = {1}` directly in `G` without assuming nilpotency (`γ_c = {1}`), via either exact non-modular `B(2,4)` group rewriting or Sanov (1940) finiteness. Note that for any *finite* 2-group (and any nilpotent group), `B_2_4_finite_of_nilpotent` already gives the exact sharp bound `|G| ≤ 4096` unconditionally.
+
+## Phase 20 (`test635.txt`–`test643.txt`) — Exact Non-Modular Center Identities & Minimal 9-Relator `B(2,4)`
+
+- **`test635.txt` (PASS)**: Python HLT Todd-Coxeter (`b24_probe.py`) greedily reduced all length `≤ 4` `w^4 = 1` relators to a **minimal 9-relator presentation of `B(2,4)`**: `['a', 'b', 'ab', 'aB', 'aab', 'abb', 'aabb', 'abaB', 'abAb']` (each to the 4th power = 1), converging to exact order `4096` (`total_def = 14817`).
+- **`b24_struct.py` & `b24_cca_probe.py` discoveries**:
+  - In exact `B(2,4)`: `cca = [a^2, b]^2`, `ccb = [b^2, a]^2`, `caab = cca * ccb`, `[[a^2, b^2], b] = cca`, `[[b^2, a^2], a] = ccb`.
+  - In the order-64 group `⟨x, y | x^2 = 1, y^4 = 1, (xy)^4 = 1, (xy^2)^4 = 1⟩`, both `[[x, y]^2, y] = 1` and `[[x, y^2], y] = [x, y]^2` hold universally via 3–4 line elementary proofs using `x_0 x_1 x_2 x_3 = 1` and `x_0 ↔ x_2, x_1 ↔ x_3`.
+- **`test636.txt`–`test641.txt` (FAIL fixed)**: First `lake env lean` missed `LEAN_PATH=.build`; then minor `conj_comp`, `mul_assoc`, and `mul_a_eq_conj_mul_a` syntax fixes in `Exp4B24Exact.lean`.
+- **`test642.txt` (PASS)**: Compiled `Exp4B24Exact.lean` cleanly with zero warnings/errors.
+- **`test643.txt` (PASS)**: `AxiomAudit24.lean` verified ALL 12 exact theorems in `Exp4B24Exact.lean` depend **only on `[propext]`** (not even `Classical.choice` or `Quot.sound`!).
+- **Next step for unconditional `B_2_4_finite`**: Prove the single exact equation `[a^2, a * b]^2 = [a^2, b]^2` (equivalently `[cca, a] = 1`, which gives `cca, ccb ∈ Z(G)` directly in `G`), or verify a proof-carrying certificate of the 9-relator `B(2,4)` presentation.
+
+## Phase 21 (`test644.txt`–`test651.txt`) — Unconditional `B_2_4_finite` (`|B(2, 4)| ≤ 4096`) PROVED!
+
+- **`test644.txt` (PASS)**: Leave-one-out check showed `[[a^2, b]^2, a] = 1` requires essentially the full `B(2,4)` presentation (dropping `abAb` gives order 8192 where it fails). Built backward-sliced proof-carrying Todd-Coxeter DAG generator (`tc_cert_gen.py`): all 35 canonical length `≤ 4` relators `w^4 = 1` yield 4,096 surviving cosets, 10,406 total cosets (10,324 used), only **4** closed-loop relator merges, **4,215** relator deductions, and **58,746** sliced proof nodes.
+- **`test645.txt` (PASS)**: `Exp4TCCore.lean` compiled cleanly on the first try (8 O(1)-checked kernel combinators + `tc_gen2_covered_of_closed`).
+- **`test646.txt` (partial before restart)**: `B24Pf1.lean`–`B24Pf8.lean` produced valid 4.5–5.1 MB `.olean` files (after `B24Pf0.lean` in 9.1s and `B24Defs0..4.lean` in 28.6s); server restart interrupted `B24Pf14.lean` leaving `B24Pf9..13.olean` at 0 bytes.
+- **`test647.txt` (PASS)**: Recompiled `B24Pf9.lean`–`B24Pf19.lean` cleanly with full 4.2–6.2 MB `.olean` files (all 20 proof chunks = 58,746 proof nodes verified!).
+- **`test648.txt` (FAIL fixed)**: `b24List_length` hit `maxRecDepth` on `simp` + `rfl`; added `len16` helper.
+- **`test649.txt` (FAIL fixed)**: `B24Final.lean` compiled OK in 5s; `B24Close0.lean` needed `unfold l4_k; simp only [List.mem_cons, List.not_mem_nil, or_false]` and `Or.elim` trees.
+- **`test650.txt` (FAIL fixed)**: `rw [pNNN a b]` did not syntactically match `a` vs `TCGen.eval a b TCGen.a`; switched to `(pNNN a b).symm ▸ ...`.
+- **`test651.txt` (PASS)**: ALL 16 closure chunks (`B24Close0..15.lean`, 3–4s each), `Exp4B24.lean` (0s), and `AxiomAudit25.lean` PASSED with zero errors and zero warnings!
+  - `#print axioms` output:
+    - `BurnsideFiniteness.tc_gen2_covered_of_closed` — **no axioms**
+    - `BurnsideFiniteness.B24.b24List_length` — `[propext]`
+    - `BurnsideFiniteness.B24.one_mem_b24List` — `[propext]`
+    - `BurnsideFiniteness.b24List_closed` — `[propext]`
+    - **`BurnsideFiniteness.B_2_4_finite`** — **`[propext]`** (zero `Classical.choice`, zero `Quot.sound`, zero `sorryAx`, zero `native_decide`, zero custom axioms!)
+- **Result**: Burnside's (1902) theorem **`|B(2, 4)| ≤ 4096`** is now **100% unconditionally kernel-verified** in pure Lean 4.37.0 (31 verified core modules + 42 generated `B24Cert/` certificate modules).

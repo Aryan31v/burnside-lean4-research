@@ -1,0 +1,5 @@
+=== Phase 21 - test648: Compiling B24Final, B24Close0..15, Exp4B24, AxiomAudit25 ===
+B24Final.lean ... B24Cert/B24Final.lean:302:2: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+FAIL (8s)

@@ -1,0 +1,22 @@
+Exp4B24Exact.lean:108:55: error: unsolved goals
+case e_a.e_a.e_a.calc.step
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hy4 : y * y * y * y = 1
+hxy4 : x * y * (x * y) * (x * y * (x * y)) = 1
+hcan1 : y⁻¹ * (y * y) = y
+hcan2 : y⁻¹ * y⁻¹ * (y * (y * y)) = y
+⊢ y⁻¹ * (y * (y * (x * (y⁻¹ * (y⁻¹ * (y * (y * (y * (x * (y⁻¹ * (y⁻¹ * y⁻¹))))))))))) =
+    y * (x * (y * (x * (y⁻¹ * (y⁻¹ * y⁻¹)))))
+Exp4B24Exact.lean:97:62: error: unsolved goals
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hy4 : y * y * y * y = 1
+hxy4 : x * y * (x * y) * (x * y * (x * y)) = 1
+hcan1 : y⁻¹ * (y * y) = y
+hcan2 : y⁻¹ * y⁻¹ * (y * (y * y)) = y
+h1 : x * conj y x * conj (y * y) x * conj (y * y * y) x = x * y * x * y * x * y * x * (y⁻¹ * y⁻¹ * y⁻¹)
+⊢ x * conj y x * conj (y * y) x * conj (y * y * y) x = 1
+Exp4B24Exact.lean:112:92: error: unexpected token ')'; expected command

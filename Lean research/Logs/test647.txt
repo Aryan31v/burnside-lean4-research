@@ -1,0 +1,13 @@
+=== Phase 21 - test647: Compiling B24Pf9..19 (B24Pf9..13 were 0 bytes after restart) ===
+B24Pf9.lean ... OK (80s, 4989416 bytes)
+B24Pf10.lean ... OK (8s, 4594080 bytes)
+B24Pf11.lean ... OK (7s, 4851856 bytes)
+B24Pf12.lean ... OK (7s, 5304432 bytes)
+B24Pf13.lean ... OK (8s, 5190096 bytes)
+B24Pf14.lean ... OK (8s, 5104304 bytes)
+B24Pf15.lean ... OK (10s, 5517984 bytes)
+B24Pf16.lean ... OK (9s, 5385056 bytes)
+B24Pf17.lean ... OK (11s, 5643232 bytes)
+B24Pf18.lean ... OK (11s, 6221680 bytes)
+B24Pf19.lean ... OK (8s, 4251152 bytes)
+ALL B24Pf9..19 COMPILED!

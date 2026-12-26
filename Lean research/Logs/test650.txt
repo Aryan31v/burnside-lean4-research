@@ -1,0 +1,903 @@
+=== Phase 21 - test650: Compiling B24Close0..15, Exp4B24, AxiomAudit25 ===
+B24Close0.lean ... B24Cert/B24Close0.lean:19:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c0 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c0 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c0 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:19:222: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c0 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c0 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c0 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:19:461: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c0 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c0 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c0 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:19:718: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c0 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c0 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c0 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:21:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c1 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c1 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c1 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:21:240: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c1 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c1 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c1 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:21:425: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c1 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c1 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c1 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:21:737: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c1 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c1 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c1 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:23:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c2 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c2 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c2 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:23:258: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c2 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c2 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c2 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:23:461: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c2 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c2 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c2 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:23:666: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c2 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c2 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c2 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:25:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c3 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c3 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c3 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:25:204: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c3 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c3 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c3 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:25:425: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c3 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c3 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c3 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:25:883: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c3 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c3 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c3 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:27:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c4 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c4 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c4 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:27:405: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c4 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c4 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c4 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:27:592: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c4 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c4 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c4 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:27:868: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c4 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c4 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c4 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:29:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c5 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c5 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c5 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:29:423: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c5 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c5 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c5 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:29:755: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c5 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c5 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c5 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:29:1049: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c5 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c5 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c5 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:31:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c6 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c6 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c6 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:31:441: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c6 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c6 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c6 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:31:825: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c6 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c6 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c6 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:31:1011: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c6 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c6 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c6 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:33:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c7 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c7 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c7 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:33:349: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c7 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c7 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c7 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:33:806: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c7 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c7 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c7 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:33:993: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c7 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c7 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c7 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:35:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c8 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c8 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c8 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:35:209: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c8 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c8 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c8 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:35:521: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c8 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c8 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c8 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:35:869: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c8 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c8 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c8 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:37:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c9 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c9 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c9 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:37:385: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c9 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c9 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c9 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:37:646: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c9 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c9 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c9 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:37:855: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c9 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c9 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c9 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:39:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c10 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c10 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c10 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:39:299: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c10 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c10 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c10 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:39:647: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c10 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c10 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c10 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:39:1031: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c10 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c10 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c10 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:41:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c11 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c11 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c11 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:41:313: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c11 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c11 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c11 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:41:626: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c11 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c11 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c11 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:41:870: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c11 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c11 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c11 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:43:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c12 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c12 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c12 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:43:439: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c12 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c12 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c12 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:43:662: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c12 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c12 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c12 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:43:866: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c12 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c12 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c12 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:45:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c13 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c13 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c13 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:45:244: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c13 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c13 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c13 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:45:646: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c13 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c13 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c13 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:45:1087: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c13 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c13 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c13 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:47:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c14 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c14 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c14 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:47:475: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c14 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c14 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c14 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:47:718: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c14 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c14 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c14 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:47:1138: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c14 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c14 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c14 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:49:17: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c15 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c15 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c15 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:49:279: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c15 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c15 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c15 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:49:717: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c15 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c15 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c15 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:49:908: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c15 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c15 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c15 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:57:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c16 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c16 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c16 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:57:277: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c16 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c16 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c16 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:57:716: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c16 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c16 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c16 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:57:1172: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c16 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c16 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c16 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:59:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c17 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c17 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c17 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:59:242: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c17 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c17 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c17 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:59:683: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c17 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c17 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c17 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:59:925: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c17 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c17 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c17 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:61:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c18 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c18 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c18 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:61:260: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c18 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c18 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c18 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:61:465: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c18 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c18 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c18 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:61:924: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c18 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c18 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c18 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:63:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c19 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c19 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c19 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:63:461: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c19 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c19 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c19 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:63:684: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c19 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c19 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c19 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:63:943: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c19 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c19 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c19 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:65:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c20 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c20 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c20 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:65:296: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c20 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c20 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c20 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:65:577: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c20 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c20 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c20 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:65:984: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c20 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c20 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c20 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:67:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c21 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c21 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c21 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:67:314: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c21 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c21 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c21 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:67:573: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c21 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c21 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c21 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:67:907: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c21 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c21 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c21 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:69:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c22 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c22 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c22 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:69:300: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c22 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c22 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c22 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:69:577: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c22 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c22 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c22 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:69:890: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c22 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c22 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c22 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:71:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c23 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c23 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c23 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:71:403: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c23 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c23 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c23 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:71:826: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c23 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c23 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c23 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:71:1214: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c23 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c23 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c23 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:73:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c24 a b * TCGen.eval a b TCGen.a
+in the target expression
+  c24 a b * a ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c24 a b * a ∈ b24List a b
+B24Cert/B24Close0.lean:73:368: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c24 a b * TCGen.eval a b TCGen.A
+in the target expression
+  c24 a b * a⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c24 a b * a⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:73:772: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c24 a b * TCGen.eval a b TCGen.b
+in the target expression
+  c24 a b * b ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c24 a b * b ∈ b24List a b
+B24Cert/B24Close0.lean:73:994: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  c24 a b * TCGen.eval a b TCGen.B
+in the target expression
+  c24 a b * b⁻¹ ∈ b24List a b
+
+G : Type u
+inst✝ : Exp4Group G
+a b : G
+⊢ c24 a b * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:75:19: error: maximum number of errors (100; from option `maxErrors`) reached, exiting
+FAIL (1s)

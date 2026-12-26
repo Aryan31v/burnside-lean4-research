@@ -1,0 +1,8 @@
+info: burnside: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Main/BurnsideFiniteness/Exp4B24Exact.lean:26:0: error: unknown module prefix 'CoreGroup'
+
+No directory 'CoreGroup' or file 'CoreGroup.olean' in the search path entries:
+/home/cryptonic/Downloads/AI/Obsidian/Vinci-2027/01 - Knowledge/Research/Lean research/.lake/build/lib/lean
+/home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/lib/lean
+/home/cryptonic/.elan/toolchains/leanprover--lean4---v4.37.0/lib/lean

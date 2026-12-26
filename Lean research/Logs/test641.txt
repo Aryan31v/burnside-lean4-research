@@ -1,0 +1,29 @@
+Exp4B24Exact.lean:113:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  y⁻¹ * (y * y * ?c)
+in the target expression
+  y⁻¹ * (y * (y * (x * (y⁻¹ * y⁻¹)))) = y * (x * (y⁻¹ * y⁻¹))
+
+case e_a.e_a.e_a
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hy4 : y * y * y * y = 1
+hxy4 : x * y * (x * y) * (x * y * (x * y)) = 1
+hcan1 : y⁻¹ * (y * y) = y
+hcan2 : y⁻¹ * y⁻¹ * (y * (y * y)) = y
+⊢ y⁻¹ * (y * (y * (x * (y⁻¹ * y⁻¹)))) = y * (x * (y⁻¹ * y⁻¹))
+Exp4B24Exact.lean:117:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  y⁻¹ * y⁻¹ * (y * (y * y) * ?c)
+in the target expression
+  y⁻¹ * (y⁻¹ * (y * (y * (y * (x * (y⁻¹ * (y⁻¹ * y⁻¹))))))) = y * (x * (y⁻¹ * (y⁻¹ * y⁻¹)))
+
+case e_a.e_a.e_a.e_a.e_a
+G : Type u
+inst✝ : Exp4Group G
+x y : G
+hy4 : y * y * y * y = 1
+hxy4 : x * y * (x * y) * (x * y * (x * y)) = 1
+hcan1 : y⁻¹ * (y * y) = y
+hcan2 : y⁻¹ * y⁻¹ * (y * (y * y)) = y
+hstep1 : x * conj y x * conj (y * y) x = x * y * x * y * x * (y⁻¹ * y⁻¹)
+⊢ y⁻¹ * (y⁻¹ * (y * (y * (y * (x * (y⁻¹ * (y⁻¹ * y⁻¹))))))) = y * (x * (y⁻¹ * (y⁻¹ * y⁻¹)))

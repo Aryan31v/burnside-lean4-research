@@ -1,0 +1,64 @@
+=== Phase 21 - test649: Compiling B24Final, B24Close0..15, Exp4B24, AxiomAudit25 ===
+B24Final.lean ... OK (5s)
+B24Close0.lean ... B24Cert/B24Close0.lean:16:17: error: Tactic `rcases` failed: `[c1 a b, c2 a b, c3 a b, c4 a b, c5 a b, c6 a b, c7 a b, c8 a b, c9 a b, c10 a b, c11 a b,
+  c12 a b, c13 a b, c14 a b, c15 a b]` is not a free variable
+B24Cert/B24Close0.lean:53:17: error: Tactic `rcases` failed: `[c17 a b, c18 a b, c19 a b, c20 a b, c21 a b, c22 a b, c23 a b, c24 a b, c25 a b, c26 a b,
+  c27 a b, c28 a b, c29 a b, c30 a b, c31 a b]` is not a free variable
+B24Cert/B24Close0.lean:90:17: error: Tactic `rcases` failed: `[c33 a b, c35 a b, c36 a b, c37 a b, c38 a b, c39 a b, c40 a b, c41 a b, c42 a b, c45 a b,
+  c46 a b, c47 a b, c48 a b, c49 a b, c50 a b]` is not a free variable
+B24Cert/B24Close0.lean:127:17: error: Tactic `rcases` failed: `[c52 a b, c53 a b, c54 a b, c55 a b, c56 a b, c57 a b, c59 a b, c60 a b, c61 a b, c62 a b,
+  c63 a b, c64 a b, c65 a b, c67 a b, c68 a b]` is not a free variable
+B24Cert/B24Close0.lean:164:17: error: Tactic `rcases` failed: `[c70 a b, c72 a b, c73 a b, c74 a b, c75 a b, c76 a b, c77 a b, c78 a b, c79 a b, c80 a b,
+  c81 a b, c82 a b, c83 a b, c84 a b, c85 a b]` is not a free variable
+B24Cert/B24Close0.lean:201:17: error: Tactic `rcases` failed: `[c91 a b, c95 a b, c96 a b, c97 a b, c98 a b, c99 a b, c100 a b, c101 a b, c102 a b, c103 a b,
+  c104 a b, c105 a b, c106 a b, c107 a b, c108 a b]` is not a free variable
+B24Cert/B24Close0.lean:238:17: error: Tactic `rcases` failed: `[c110 a b, c111 a b, c112 a b, c115 a b, c116 a b, c117 a b, c118 a b, c119 a b, c120 a b,
+  c121 a b, c122 a b, c123 a b, c124 a b, c125 a b, c126 a b]` is not a free variable
+B24Cert/B24Close0.lean:275:17: error: Tactic `rcases` failed: `[c130 a b, c133 a b, c134 a b, c136 a b, c138 a b, c143 a b, c144 a b, c145 a b, c146 a b,
+  c147 a b, c148 a b, c149 a b, c150 a b, c151 a b, c152 a b]` is not a free variable
+B24Cert/B24Close0.lean:312:17: error: Tactic `rcases` failed: `[c154 a b, c157 a b, c162 a b, c169 a b, c173 a b, c174 a b, c175 a b, c178 a b, c179 a b,
+  c180 a b, c181 a b, c182 a b, c183 a b, c184 a b, c185 a b]` is not a free variable
+B24Cert/B24Close0.lean:349:17: error: Tactic `rcases` failed: `[c188 a b, c189 a b, c190 a b, c196 a b, c200 a b, c201 a b, c202 a b, c203 a b, c204 a b,
+  c205 a b, c206 a b, c207 a b, c208 a b, c209 a b, c210 a b]` is not a free variable
+B24Cert/B24Close0.lean:386:17: error: Tactic `rcases` failed: `[c212 a b, c213 a b, c214 a b, c215 a b, c216 a b, c218 a b, c219 a b, c220 a b, c223 a b,
+  c224 a b, c225 a b, c226 a b, c227 a b, c228 a b, c231 a b]` is not a free variable
+B24Cert/B24Close0.lean:423:17: error: Tactic `rcases` failed: `[c235 a b, c236 a b, c237 a b, c243 a b, c246 a b, c248 a b, c249 a b, c250 a b, c251 a b,
+  c252 a b, c253 a b, c256 a b, c277 a b, c289 a b, c290 a b]` is not a free variable
+B24Cert/B24Close0.lean:460:17: error: Tactic `rcases` failed: `[c292 a b, c293 a b, c294 a b, c295 a b, c296 a b, c297 a b, c299 a b, c300 a b, c301 a b,
+  c302 a b, c303 a b, c304 a b, c305 a b, c306 a b, c307 a b]` is not a free variable
+B24Cert/B24Close0.lean:497:17: error: Tactic `rcases` failed: `[c311 a b, c312 a b, c313 a b, c314 a b, c315 a b, c318 a b, c319 a b, c322 a b, c323 a b,
+  c324 a b, c330 a b, c333 a b, c335 a b, c336 a b, c337 a b]` is not a free variable
+B24Cert/B24Close0.lean:534:17: error: Tactic `rcases` failed: `[c339 a b, c342 a b, c359 a b, c368 a b, c369 a b, c370 a b, c371 a b, c372 a b, c373 a b,
+  c374 a b, c375 a b, c376 a b, c377 a b, c378 a b, c379 a b]` is not a free variable
+B24Cert/B24Close0.lean:571:17: error: Tactic `rcases` failed: `[c381 a b, c382 a b, c383 a b, c388 a b, c389 a b, c390 a b, c391 a b, c394 a b, c395 a b,
+  c398 a b, c399 a b, c405 a b, c406 a b, c407 a b, c408 a b]` is not a free variable
+B24Cert/B24Close0.lean:611:2: error: unsolved goals
+case inl.inl
+G : Type u
+inst✝ : Exp4Group G
+a b x : G
+hx : (x ∈ l4_0 a b ∨ x ∈ l4_1 a b) ∨ x ∈ l4_2 a b ∨ x ∈ l4_3 a b
+⊢ x * a ∈ b24List a b ∧ x * a⁻¹ ∈ b24List a b ∧ x * b ∈ b24List a b ∧ x * b⁻¹ ∈ b24List a b
+
+case inl.inr
+G : Type u
+inst✝ : Exp4Group G
+a b x : G
+hx : (x ∈ l4_4 a b ∨ x ∈ l4_5 a b) ∨ x ∈ l4_6 a b ∨ x ∈ l4_7 a b
+⊢ x * a ∈ b24List a b ∧ x * a⁻¹ ∈ b24List a b ∧ x * b ∈ b24List a b ∧ x * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:612:4: error: unsolved goals
+case inr.inl
+G : Type u
+inst✝ : Exp4Group G
+a b x : G
+hx : (x ∈ l4_8 a b ∨ x ∈ l4_9 a b) ∨ x ∈ l4_10 a b ∨ x ∈ l4_11 a b
+⊢ x * a ∈ b24List a b ∧ x * a⁻¹ ∈ b24List a b ∧ x * b ∈ b24List a b ∧ x * b⁻¹ ∈ b24List a b
+
+case inr.inr
+G : Type u
+inst✝ : Exp4Group G
+a b x : G
+hx : (x ∈ l4_12 a b ∨ x ∈ l4_13 a b) ∨ x ∈ l4_14 a b ∨ x ∈ l4_15 a b
+⊢ x * a ∈ b24List a b ∧ x * a⁻¹ ∈ b24List a b ∧ x * b ∈ b24List a b ∧ x * b⁻¹ ∈ b24List a b
+B24Cert/B24Close0.lean:613:2: error: No goals to be solved
+FAIL (2s)

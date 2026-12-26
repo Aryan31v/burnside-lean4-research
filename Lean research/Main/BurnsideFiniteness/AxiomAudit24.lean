@@ -1,0 +1,14 @@
+import Exp4B24Exact
+
+#print axioms BurnsideFiniteness.exp4_involution_comm_conj_sq
+#print axioms BurnsideFiniteness.exp4_involution_comm_sq_comm_left
+#print axioms BurnsideFiniteness.exp4_involution_comm_sq_comm_right
+#print axioms BurnsideFiniteness.exp4_inv_comm_ysq_comm_y
+#print axioms BurnsideFiniteness.exp4_comm_d8z_b_eq_cca
+#print axioms BurnsideFiniteness.exp4_comm_d8z_a_eq_ccb
+#print axioms BurnsideFiniteness.exp4_cca_sq_eq_one
+#print axioms BurnsideFiniteness.exp4_cca_comm_asq
+#print axioms BurnsideFiniteness.exp4_cca_comm_b
+#print axioms BurnsideFiniteness.exp4_ccb_comm_a
+#print axioms BurnsideFiniteness.exp4_conj_cca_eq_comm_asq_ab
+#print axioms BurnsideFiniteness.exp4_cca_comm_a_iff

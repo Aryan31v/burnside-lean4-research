@@ -1,0 +1,24 @@
+=== Phase 21 - test651: Compiling B24Close0..15, Exp4B24, AxiomAudit25 ===
+B24Close0.lean ... OK (4s)
+B24Close1.lean ... OK (4s)
+B24Close2.lean ... OK (3s)
+B24Close3.lean ... OK (3s)
+B24Close4.lean ... OK (4s)
+B24Close5.lean ... OK (3s)
+B24Close6.lean ... OK (3s)
+B24Close7.lean ... OK (3s)
+B24Close8.lean ... OK (3s)
+B24Close9.lean ... OK (3s)
+B24Close10.lean ... OK (3s)
+B24Close11.lean ... OK (4s)
+B24Close12.lean ... OK (3s)
+B24Close13.lean ... OK (3s)
+B24Close14.lean ... OK (3s)
+B24Close15.lean ... OK (3s)
+Exp4B24.lean ... OK (0s)
+--- AxiomAudit25.lean ---
+'BurnsideFiniteness.tc_gen2_covered_of_closed' does not depend on any axioms
+'BurnsideFiniteness.B24.b24List_length' depends on axioms: [propext]
+'BurnsideFiniteness.B24.one_mem_b24List' depends on axioms: [propext]
+'BurnsideFiniteness.b24List_closed' depends on axioms: [propext]
+'BurnsideFiniteness.B_2_4_finite' depends on axioms: [propext]

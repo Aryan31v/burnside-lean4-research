@@ -1,4 +1,7 @@
 .lake/
+.build/
+.build_b24/
+*.olean
 target/
 .venv/
 __pycache__/
