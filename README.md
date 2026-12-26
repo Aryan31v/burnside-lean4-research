@@ -27,12 +27,12 @@ theorem B_2_4_finite :
     ∃ (xs : List G), xs.length = 4096 ∧ ∀ g : G, InGen2 a b g → g ∈ xs
 ```
 
-- Audited in `Lean research/Main/BurnsideFiniteness/AxiomAudit25.lean` (`test651.txt`, EXIT=0):
+- Audited in `lean/Main/BurnsideFiniteness/AxiomAudit25.lean` (`test651.txt`, EXIT=0):
   - `B_2_4_finite`, `b24List_length`, `one_mem_b24List`, and `b24List_closed` depend **only on `[propext]`** (no `sorryAx`, no `native_decide`, no `Classical.choice`, no `Quot.sound`, no custom axioms).
   - `tc_gen2_covered_of_closed` depends on **no axioms at all**.
 - Built via a backward-sliced proof-carrying Todd-Coxeter DAG (`Exp4TCCore.lean` + `B24Cert/`).
 
-## Complete Module Summary (`Lean research/Main/BurnsideFiniteness/`)
+## Complete Module Summary (`lean/Main/BurnsideFiniteness/`)
 
 31 core modules + 42 certificate modules = **73 pure kernel-verified Lean 4.37.0 modules**:
 
@@ -44,23 +44,23 @@ theorem B_2_4_finite :
 - **`SanovLCS.lean`, `SanovLCSGen.lean`**: Hall–Witt identity, Three-Subgroup Lemma, lower central series factors, and `sanov_exp4_fgen_nilpotent_finite`.
 - **`Exp4Engel.lean`, `Exp4Class3.lean`, `Exp4Class4.lean`, `Exp4Class5Rels.lean`, `Exp4Class5HW.lean`, `Exp4Class5R2R3.lean`, `Exp4Class6.lean`**: Complete weight-5 relations `R1..R4` and weight-6 collapse `γ_6 = γ_7`.
 
-## Computational Tools (`Simulation Research/Main/`)
+## Computational Tools (`tools/`)
 
 - **`tc_rust/`**: Release-mode Rust Todd-Coxeter coset enumerator (with `--export-lean` certificate generation; verified `C5`, `C5xC5`, `Heisenberg_F5`, `B25_nilp_class3_collapse_c`, and chunked `B25_nilp_class3` of order `5^5 = 3125` in Lean 4).
 - **`kb_rust/`**: Release-mode Rust Knuth-Bendix string rewriting engine (verified `C5`, `C5xC5`, `B25_trunc_L1`, and `B27_trunc_L1` certificates in Lean 4).
 
 ## Repository Layout
 
-- `00 - Untouched/` — Problem framing notes.
-- `Lean research/Main/BurnsideFiniteness/` — 31 core + 42 certificate pure Lean 4.37.0 modules (`B(m,2)`, `B(2,4)`, `R(2,4)`) + `ROADMAP.md` + axiom audits.
-- `Lean research/Main/BurnsideExp6/` — Finished `B(m,3)` modules (`Exp3.lean`, `Exp3Class3.lean`, `Exp3Bm3.lean`) plus paused/archived `B(m,6)` groundwork (`PAUSED_ARCHIVE.md`).
-- `Lean research/Logs/` — Sequential read-only test logs (`test1.txt`–`test683.txt`).
-- `Lean research/reflections.md` — Per-run analysis and iteration notes.
-- `Simulation Research/Main/` — Rust engines (`tc_rust`, `kb_rust`) and Python runners.
+- `notes/` — Problem framing notes.
+- `lean/Main/BurnsideFiniteness/` — 31 core + 42 certificate pure Lean 4.37.0 modules (`B(m,2)`, `B(2,4)`, `R(2,4)`) + `ROADMAP.md` + axiom audits.
+- `lean/Main/BurnsideExp6/` — Finished `B(m,3)` modules (`Exp3.lean`, `Exp3Class3.lean`, `Exp3Bm3.lean`) plus paused/archived `B(m,6)` groundwork (`PAUSED_ARCHIVE.md`).
+- `lean/Logs/` — Sequential read-only test logs (`test1.txt`–`test683.txt`).
+- `lean/reflections.md` — Per-run analysis and iteration notes.
+- `tools/` — Rust engines (`tc_rust`, `kb_rust`) and Python runners.
 
 ## Honest Scope Note
 
-This repository proves **unconditional finiteness of `B(m,2)` (`≤ 2^m`), `B(2,4)` (`|B(2,4)| ≤ 4096`, `[propext]` only), and `B(m,3)` (`≤ 3^(m + C(m,2) + C(m,3))`)**, plus the pure algebraic Restricted Burnside bound **`R_2_4_order_le_4096`**, all in Lean 4.37.0 with zero shortcuts. It does **not** prove `B(m,6)` (paused partial groundwork only; see [`Lean research/Main/BurnsideExp6/PAUSED_ARCHIVE.md`](Lean%20research/Main/BurnsideExp6/PAUSED_ARCHIVE.md)), Sanov's theorem `B(m,4)` for arbitrary `m >= 3`, the lower bound `|B(2,4)| ≥ 4096`, or any new result on `B(2,5)`.
+This repository proves **unconditional finiteness of `B(m,2)` (`≤ 2^m`), `B(2,4)` (`|B(2,4)| ≤ 4096`, `[propext]` only), and `B(m,3)` (`≤ 3^(m + C(m,2) + C(m,3))`)**, plus the pure algebraic Restricted Burnside bound **`R_2_4_order_le_4096`**, all in Lean 4.37.0 with zero shortcuts. It does **not** prove `B(m,6)` (paused partial groundwork only; see [`lean/Main/BurnsideExp6/PAUSED_ARCHIVE.md`](lean/Main/BurnsideExp6/PAUSED_ARCHIVE.md)), Sanov's theorem `B(m,4)` for arbitrary `m >= 3`, the lower bound `|B(2,4)| ≥ 4096`, or any new result on `B(2,5)`.
 
 ## Contributing
 
